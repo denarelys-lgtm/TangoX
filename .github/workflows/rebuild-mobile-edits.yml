@@ -15,7 +15,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: tango-mobile-rebuild-${{ github.ref }}
+  group: tango-mobile-rebuild-${{ github.sha }}
   cancel-in-progress: false
 
 jobs:
