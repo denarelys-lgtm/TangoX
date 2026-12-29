@@ -98,7 +98,7 @@ jobs:
               raise SystemExit(0)
           source = attrs.read_text(encoding="utf-8")
           ET.fromstring(source)
-          if re.search(r'<attr\s+[^>]*name=["\\']is_done_button_visible["\\']', source):
+          if re.search(r"<attr\s+[^>]*name=['\"]is_done_button_visible['\"]", source):
               raise SystemExit(0)
           if not re.search(r"</resources>\s*$", source):
               raise SystemExit("Could not safely locate attrs.xml closing tag.")
