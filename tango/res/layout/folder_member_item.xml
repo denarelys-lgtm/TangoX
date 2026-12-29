@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/viewBackground" android:background="@color/color_error" android:layout_width="fill_parent" android:layout_height="@dimen/list_item_size">
+        <TextView android:textColor="@color/color_global_white" android:gravity="end|center" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@string/chats_folders_delete" android:paddingStart="@dimen/margin_16dp" android:paddingEnd="@dimen/margin_16dp" style="@style/Paragraph3" />
+    </FrameLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/viewForeground" android:background="?colorBackground" android:layout_width="fill_parent" android:layout_height="@dimen/list_item_size" android:foreground="?selectableItemBackground">
+        <me.tango.vip.ui.presentation.avatar.UserAvatarView android:id="@id/image" android:layout_width="56.0dip" android:layout_height="64.0dip" android:layout_marginStart="16.0dip" app:actualImageScaleType="centerCrop" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:placeholderImageScaleType="centerCrop" app:roundAsCircle="true" app:userAvatarSize="avatarSize48dp" />
+        <TextView android:textColor="?colorPrimary" android:ellipsize="marquee" android:gravity="start" android:id="@id/name" android:layout_width="0.0dip" android:layout_height="wrap_content" android:maxLines="1" android:layout_marginStart="16.0dip" android:layout_marginEnd="16.0dip" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toEndOf="@id/image" app:layout_constraintTop_toTopOf="parent" app:layout_goneMarginEnd="64.0dip" style="@style/Paragraph1" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</FrameLayout>

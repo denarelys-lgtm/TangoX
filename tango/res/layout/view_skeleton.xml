@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<me.tango.widget.shimmer.AppShimmerFrameLayout android:id="@id/shimmer" android:layout_width="fill_parent" android:layout_height="wrap_content" app:shimmer_auto_start="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <include layout="@layout/view_skeleton_header" />
+        <include layout="@layout/view_skeleton_device_item" />
+        <include layout="@layout/view_skeleton_device_item" />
+        <include layout="@layout/view_skeleton_header" />
+        <include layout="@layout/view_skeleton_device_item" />
+    </LinearLayout>
+</me.tango.widget.shimmer.AppShimmerFrameLayout>

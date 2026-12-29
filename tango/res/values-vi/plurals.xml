@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="account_temporary_expiration_days">
+        <item quantity="other">"Bạn sẽ được gỡ tạm khóa 
+ sau %d ngày nữa"</item>
+    </plurals>
+    <plurals name="add_media_packs_plural">
+        <item quantity="other">Thêm %1$d Gói nội dung</item>
+    </plurals>
+    <plurals name="attach_media_button_text">
+        <item quantity="other">Đính kèm %1$d tập tin</item>
+    </plurals>
+    <plurals name="bc_challenges_goal_diamonds_plural">
+        <item quantity="other">%d kim cương</item>
+    </plurals>
+    <plurals name="bc_challenges_goal_followers_plural">
+        <item quantity="other">%d người theo dõi</item>
+    </plurals>
+    <plurals name="bc_challenges_goal_viewers_plural">
+        <item quantity="other">%d người xem</item>
+    </plurals>
+    <plurals name="bell_notifications_new_followers">
+        <item quantity="other">%s Người theo dõi</item>
+    </plurals>
+    <plurals name="bell_notifications_new_gifts_in_posts">
+        <item quantity="other">%s Quà tặng trong Bài đăng</item>
+    </plurals>
+    <plurals name="bell_notifications_new_subscribers">
+        <item quantity="other">%s Người theo dõi</item>
+    </plurals>
+    <plurals name="blocked_countries_hint_toast">
+        <item quantity="other">Bạn có thể chọn tối đa %1$d quốc gia</item>
+    </plurals>
+    <plurals name="blocked_countries_success_days_toast">
+        <item quantity="other">Các quốc gia bị ẩn đã được cập nhật. Bạn có thể thay đổi lại sau %1$d ngày.</item>
+    </plurals>
+    <plurals name="blocked_countries_success_hours_toast">
+        <item quantity="other">Các quốc gia bị ẩn đã được cập nhật. Bạn có thể thay đổi lại sau %1$d giờ.</item>
+    </plurals>
+    <plurals name="chat_cues_photo_count_label">
+        <item quantity="other">%s ẢNH</item>
+    </plurals>
+    <plurals name="chat_cues_video_count_label">
+        <item quantity="other">%s VIDEO</item>
+    </plurals>
+    <plurals name="comment_count">
+        <item quantity="other">%s Bình luận</item>
+    </plurals>
+    <plurals name="content_pack_image">
+        <item quantity="other">%d ẢNH</item>
+    </plurals>
+    <plurals name="content_pack_select_all_max_reached_toast_plural">
+        <item quantity="other">Bạn có thể chọn tối đa %1$d Gói nội dung</item>
+    </plurals>
+    <plurals name="content_pack_video">
+        <item quantity="other">%d VIDEO</item>
+    </plurals>
+    <plurals name="creator_statistics_thumbnail_pic_count">
+        <item quantity="other">%1$d ảnh</item>
+    </plurals>
+    <plurals name="creator_statistics_thumbnail_videos_count">
+        <item quantity="other">%1$d Video</item>
+    </plurals>
+    <plurals name="custom_gifts_confirm_video_subtitle">
+        <item quantity="other">"Video của bạn vượt quá giới hạn độ dài.
+Chỉ %s giây đầu tiên sẽ được sử dụng."</item>
+    </plurals>
+    <plurals name="custom_gifts_guidelines_info_duration_limit">
+        <item quantity="other">Quà tặng có thể lên đến &lt;b>%s giây&lt;/b></item>
+    </plurals>
+    <plurals name="custom_gifts_guidelines_info_monthly_limit">
+        <item quantity="other">Còn &lt;b>%1$s/%2$s&lt;/b> quà tặng hằng tháng</item>
+    </plurals>
+    <plurals name="dating_invite_dater_coupons_title">
+        <item quantity="other">Xu được đảm bảo trong %1$d phút đầu tiên!</item>
+    </plurals>
+    <plurals name="duration_days_plural">
+        <item quantity="other">%d ngày</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="other">%d giờ</item>
+    </plurals>
+    <plurals name="duration_hours_plural">
+        <item quantity="other">%d giờ</item>
+    </plurals>
+    <plurals name="duration_minutes">
+        <item quantity="other">%d phút</item>
+    </plurals>
+    <plurals name="duration_minutes_plural">
+        <item quantity="other">%d phút</item>
+    </plurals>
+    <plurals name="duration_seconds_plural">
+        <item quantity="other">%d giây</item>
+    </plurals>
+    <plurals name="err_gallery_limit_selected">
+        <item quantity="other">Bạn chỉ có thể chọn %1$d tập tin</item>
+    </plurals>
+    <plurals name="exo_controls_fastforward_by_amount_description">
+        <item quantity="other">Tua nhanh %d giây</item>
+        <item quantity="one">Tua nhanh %d giây</item>
+    </plurals>
+    <plurals name="exo_controls_rewind_by_amount_description">
+        <item quantity="other">Tua lại %d giây</item>
+        <item quantity="one">Tua lại %d giây</item>
+    </plurals>
+    <plurals name="followed_by_your_friends">
+        <item quantity="other">Được theo dõi bởi %1$d bạn bè của bạn</item>
+    </plurals>
+    <plurals name="follower_title">
+        <item quantity="other">Người theo dõi</item>
+    </plurals>
+    <plurals name="following_title">
+        <item quantity="other">Đang theo dõi</item>
+    </plurals>
+    <plurals name="gallery_choose_at_least">
+        <item quantity="other">Chọn ít nhất %1$d tập tin</item>
+    </plurals>
+    <plurals name="hm_archived_moments_count">
+        <item quantity="other">Bạn có thêm %1$s Khoảnh khắc trong mục Lưu trữ</item>
+    </plurals>
+    <plurals name="invite_and_earn_gifters_share_subtitle">
+        <item quantity="other">Nhận %1$d%% Kim cương từ số tiền mà Người tặng quà mới được bạn mời tham gia Tango đã chi tiêu trong %2$d tháng.</item>
+    </plurals>
+    <plurals name="invite_and_earn_pitch">
+        <item quantity="other">Mời Người tặng quà và nhận %1$d%% bằng Kim cương từ khoản chi tiêu của họ trong %2$d tháng</item>
+    </plurals>
+    <plurals name="language_preferences_minimum_limit">
+        <item quantity="other">Tối Thiểu %d Ngôn Ngữ</item>
+    </plurals>
+    <plurals name="like_count">
+        <item quantity="other">%s Thích</item>
+    </plurals>
+    <plurals name="max_media_size_label_plural">
+        <item quantity="other">Chọn tối đa %d tệp</item>
+    </plurals>
+    <plurals name="max_pinned_chat_count_message_plural">
+        <item quantity="other">Bạn có thể ghim tối đa %d cuộc trò chuyện</item>
+    </plurals>
+    <plurals name="members_label_plural">
+        <item quantity="other">%s thành viên</item>
+    </plurals>
+    <plurals name="months_ago">
+        <item quantity="other">%1$d tháng</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d thông báo mới</item>
+        <item quantity="one">%d thông báo mới</item>
+    </plurals>
+    <plurals name="nickname_limitation_cooldown_days">
+        <item quantity="other">Bạn có thể thay đổi biệt danh lần nữa sau %1$d ngày</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_to_join">
+        <item quantity="other">để tham gia 1:1 · %s Xu</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_to_start">
+        <item quantity="other">để bắt đầu 1:1 · %s Xu</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_waiting">
+        <item quantity="other">Đang chờ · %s Xu</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_waiting_for_creator">
+        <item quantity="other">chờ Người sáng tạo · %s Xu</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_waiting_for_gifter">
+        <item quantity="other">chờ Người tặng quà · %s Xu</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_your_move">
+        <item quantity="other">Tới lượt bạn! · %s Xu</item>
+    </plurals>
+    <plurals name="referrals_invite_creators_subtitle">
+        <item quantity="other">Nhận %1$d%%💎 cho giao dịch mua của người tạo được giới thiệu trong %2$d tháng.</item>
+    </plurals>
+    <plurals name="referrals_invite_supporters_subtitle">
+        <item quantity="other">Nhận %1$d%%💎 cho giao dịch mua của người ủng hộ được giới thiệu trong %2$d tháng.</item>
+    </plurals>
+    <plurals name="referrals_v5_new_plural">
+        <item quantity="other">%d MỚI</item>
+    </plurals>
+    <plurals name="select_countries_plural">
+        <item quantity="other">Chọn ít nhất %1$d quốc gia</item>
+    </plurals>
+    <plurals name="send_n_messages_plural">
+        <item quantity="other">Gửi %d tin nhắn</item>
+    </plurals>
+    <plurals name="social_games_lucky_tickets_winners">
+        <item quantity="other">%1$d người chiến thắng sẽ được công bố trong %2$d ngày</item>
+    </plurals>
+    <plurals name="start_premium_exclusive_fans">
+        <item quantity="other">+%1$d người hâm mộ độc quyền</item>
+    </plurals>
+    <plurals name="start_premium_invite_limitation">
+        <item quantity="other">Bạn có thể mời tối đa %1$d người dùng Premium</item>
+    </plurals>
+    <plurals name="tc_message_select_actionbar_title_selected">
+        <item quantity="other">Đã chọn %d</item>
+    </plurals>
+    <plurals name="vip_lounge_x_crowns_required_message">
+        <item quantity="other">Cần %1$d Vương miện</item>
+    </plurals>
+    <plurals name="vip_store_item_subtitle_time_left">
+        <item quantity="other">Còn %1$d ngày</item>
+    </plurals>
+    <plurals name="vip_store_purchase_plan_duration">
+        <item quantity="other">%d ngày</item>
+    </plurals>
+    <plurals name="wheel_sticker_maximum_actions">
+        <item quantity="other">Tối đa %d hành động</item>
+    </plurals>
+    <plurals name="wheel_sticker_minimum_actions">
+        <item quantity="other">Tối thiểu %d hành động</item>
+    </plurals>
+</resources>

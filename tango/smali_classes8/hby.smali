@@ -1,0 +1,44 @@
+.class public final Lhby;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lr7y;
+
+
+# instance fields
+.field public final synthetic a:Lkpq;
+
+
+# direct methods
+.method public constructor <init>(Lkpq;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lhby;->a:Lkpq;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final get()Landroidx/fragment/app/Fragment;
+    .locals 0
+
+    iget-object p0, p0, Lhby;->a:Lkpq;
+
+    invoke-interface {p0}, Lkpq;->get()Ljava/lang/Object;
+
+    move-result-object p0
+
+    check-cast p0, Lte6;
+
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    new-instance p0, Lme/tango/cashier/v4/cashier/presentation/fragment/onboarding/OnboardingOfferFragment;
+
+    invoke-direct {p0}, Lme/tango/cashier/v4/cashier/presentation/fragment/onboarding/OnboardingOfferFragment;-><init>()V
+
+    return-object p0
+.end method

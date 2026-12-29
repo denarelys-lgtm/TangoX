@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.imageview.ShapeableImageView android:layout_gravity="center" android:id="@id/coverImage" android:background="@color/surfaceDark" android:layout_width="44.0dip" android:layout_height="44.0dip" android:scaleType="centerCrop" app:shapeAppearanceOverlay="@style/RoundedSquare" />
+    <ImageView android:layout_gravity="center|top" android:id="@id/icon" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginTop="2.0dip" app:srcCompat="@drawable/ic_sound_filled_24" />
+    <TextView android:textSize="10.0sp" android:textColor="@color/white" android:ellipsize="end" android:gravity="center" android:layout_gravity="bottom|center" android:id="@id/text" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="4.0dip" android:text="@string/video_editor_new_editor_mute_sound" android:maxLines="1" android:fontFamily="@font/lato_medium" />
+</merge>

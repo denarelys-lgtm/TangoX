@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<objectAnimator android:duration="800" android:repeatCount="infinite" android:repeatMode="reverse" android:valueFrom="@color/color_white_shader_24" android:valueTo="@color/color_white_shader_64" android:propertyName="fillColor"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

@@ -1,0 +1,77 @@
+.class public final Lcom/facebook/soloader/UnpackingSoSource$InputDso;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Ljava/io/Closeable;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/facebook/soloader/UnpackingSoSource;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "InputDso"
+.end annotation
+
+
+# instance fields
+.field private final content:Ljava/io/InputStream;
+
+.field private final dso:Lcom/facebook/soloader/UnpackingSoSource$Dso;
+
+
+# direct methods
+.method public constructor <init>(Lcom/facebook/soloader/UnpackingSoSource$Dso;Ljava/io/InputStream;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/facebook/soloader/UnpackingSoSource$InputDso;->dso:Lcom/facebook/soloader/UnpackingSoSource$Dso;
+
+    iput-object p2, p0, Lcom/facebook/soloader/UnpackingSoSource$InputDso;->content:Ljava/io/InputStream;
+
+    return-void
+.end method
+
+.method public static synthetic access$000(Lcom/facebook/soloader/UnpackingSoSource$InputDso;)Ljava/io/InputStream;
+    .locals 0
+
+    iget-object p0, p0, Lcom/facebook/soloader/UnpackingSoSource$InputDso;->content:Ljava/io/InputStream;
+
+    return-object p0
+.end method
+
+
+# virtual methods
+.method public available()I
+    .locals 0
+
+    iget-object p0, p0, Lcom/facebook/soloader/UnpackingSoSource$InputDso;->content:Ljava/io/InputStream;
+
+    invoke-virtual {p0}, Ljava/io/InputStream;->available()I
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public close()V
+    .locals 0
+
+    iget-object p0, p0, Lcom/facebook/soloader/UnpackingSoSource$InputDso;->content:Ljava/io/InputStream;
+
+    invoke-virtual {p0}, Ljava/io/InputStream;->close()V
+
+    return-void
+.end method
+
+.method public getDso()Lcom/facebook/soloader/UnpackingSoSource$Dso;
+    .locals 0
+
+    iget-object p0, p0, Lcom/facebook/soloader/UnpackingSoSource$InputDso;->dso:Lcom/facebook/soloader/UnpackingSoSource$Dso;
+
+    return-object p0
+.end method

@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView android:textAppearance="@style/Paragraph4" android:textColor="@color/white_enabled_white_shader_24_disabled" android:id="@id/tvTitle" android:tag="layout/item_default_action_v3_0" android:background="@drawable/bg_rounded_stroke_white_shader_16_1dp_ripple" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingHorizontal="12.0dip" android:paddingVertical="8.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="88.0dip" android:width="396.0dip" android:viewportWidth="396.0" android:viewportHeight="88.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="@drawable/$one_on_one_negotiation_widget_bg__0" android:pathData="M27.45,82.65L33.96,82.46L30.21,87.61L30.34,88H19.34L15.8,85.63L21.92,83.65L23.7,77.5L27.45,82.65Z" />
+    <path android:fillColor="@drawable/$one_on_one_negotiation_widget_bg__1" android:pathData="M139.01,87.71L145.82,85.23L144.94,88H133.27L133.09,83.65L139.01,87.71Z" />
+    <path android:fillColor="@drawable/$one_on_one_negotiation_widget_bg__2" android:pathData="M214.93,57.98L226.39,53.71L222.73,65.31L230.24,74.83L218.09,74.92L211.28,85.03L207.43,73.64L195.68,70.37L205.46,63.13L205.06,51.04L214.93,57.98Z" />
+    <path android:fillColor="@drawable/$one_on_one_negotiation_widget_bg__3" android:pathData="M338.05,41.23L344.46,38.85L342.39,45.29L346.64,50.64L339.82,50.74L335.97,56.39L333.8,49.95L327.29,48.17L332.71,44.1L332.52,37.26L338.05,41.23Z" />
+    <path android:fillColor="@drawable/$one_on_one_negotiation_widget_bg__4" android:pathData="M11.25,38.55L17.87,36.07L15.7,42.81L20.14,48.36L13.03,48.46L9.08,54.31L6.81,47.67L0,45.79L5.73,41.53L5.43,34.49L11.25,38.55Z" />
+    <path android:fillColor="@drawable/$one_on_one_negotiation_widget_bg__5" android:pathData="M173.57,36.47L180.38,36.27L176.43,41.72L178.7,48.17L172.18,46.08L166.85,50.25L166.75,43.41L161.13,39.64L167.64,37.46L169.52,31.02L173.57,36.47Z" />
+    <path android:fillColor="@drawable/$one_on_one_negotiation_widget_bg__6" android:pathData="M314.06,40.14L318.8,39.94L316.03,43.8L317.61,48.17L313.17,46.68L309.42,49.55V44.9L305.57,42.32L310.01,40.83L311.29,36.37L314.06,40.14Z" />
+    <path android:fillColor="@drawable/$one_on_one_negotiation_widget_bg__7" android:pathData="M393.43,38.25H396L394.52,40.24L395.31,42.62L392.94,41.82L390.87,43.41V40.93L388.79,39.44L391.16,38.65L391.95,36.27L393.43,38.25Z" />
+    <path android:fillColor="@drawable/$one_on_one_negotiation_widget_bg__8" android:pathData="M51.54,13.08L63.78,12.69L56.57,22.5L60.72,33.89L49.17,30.23L39.49,37.66L39.39,25.57L29.42,18.73L40.97,14.96L44.33,3.37L51.54,13.08Z" />
+    <path android:fillColor="@drawable/$one_on_one_negotiation_widget_bg__9" android:pathData="M218.78,14.96L225.89,14.77L221.74,20.52L224.11,27.16L217.4,24.97L211.77,29.24V22.2L205.85,18.24L212.66,16.06L214.64,9.32L218.78,14.96Z" />
+    <path android:fillColor="@drawable/$one_on_one_negotiation_widget_bg__10" android:pathData="M97.94,3.27L103.37,1.29L101.69,6.74L105.15,11.3H99.42L96.26,16.15L94.38,10.7L88.86,9.12L93.5,5.75L93.3,0L97.94,3.27Z" />
+</vector>

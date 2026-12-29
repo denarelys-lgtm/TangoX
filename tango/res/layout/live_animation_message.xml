@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView android:gravity="center" android:id="@id/big_animation_text" android:visibility="gone" android:paddingStart="69.0dip" android:paddingEnd="69.0dip" style="@style/TextAppearance_Live_Animation_Message"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />

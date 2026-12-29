@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:id="@id/rootView" android:tag="layout/fragment_view_profile_0" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.facebook.drawee.view.SimpleDraweeView android:id="@id/profile_background_vip_view" android:tag="binding_1" android:layout_width="fill_parent" android:layout_height="wrap_content" app:roundAsCircle="false" />
+    <com.google.android.material.appbar.AppBarLayout android:id="@id/app_bar_layout_profile" android:background="@color/transparent" android:layout_width="fill_parent" android:layout_height="wrap_content" app:elevation="0.0dip">
+        <com.google.android.material.appbar.CollapsingToolbarLayout android:id="@id/viewProfileToolbar" android:tag="binding_2" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layout_scrollFlags="scroll|exitUntilCollapsed" app:statusBarScrim="?colorBackground" app:titleEnabled="false" app:toolbarId="@id/toolbar">
+            <LinearLayout android:orientation="vertical" android:id="@id/toolbarContent" android:tag="binding_3" android:paddingBottom="@dimen/profile_toolbar_margin_bottom" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layout_collapseMode="parallax" app:layout_collapseParallaxMultiplier="0.0">
+                <include android:id="@id/avatar_promo" layout="@layout/view_profile_avatar_promo" />
+                <include android:id="@id/header_info" layout="@layout/view_profile_header_info" />
+                <include android:id="@id/header_statistics" layout="@layout/view_profile_header_statistics" />
+                <FrameLayout android:id="@id/header_mutual_followings" android:tag="binding_4" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="16.0dip" android:minHeight="24.0dip" />
+                <include android:id="@id/header_buttons" layout="@layout/view_profile_header_buttons" />
+                <include android:id="@id/header_complete_profile" layout="@layout/view_complete_profile_section" />
+            </LinearLayout>
+            <androidx.appcompat.widget.Toolbar android:id="@id/toolbar" android:tag="binding_5" android:layout_width="fill_parent" android:layout_height="wrap_content" app:contentInsetEnd="0.0dip" app:contentInsetStart="0.0dip" app:layout_collapseMode="pin">
+                <include android:id="@id/header_toolbar" layout="@layout/view_profile_header_toolbar" />
+            </androidx.appcompat.widget.Toolbar>
+        </com.google.android.material.appbar.CollapsingToolbarLayout>
+        <com.google.android.material.tabs.TabLayout android:id="@id/feed_tab_layout" android:background="@drawable/tablayout_line" android:layout_width="fill_parent" android:layout_height="@dimen/feed_tabs_height" android:backgroundTint="?colorStroke" app:tabGravity="fill" app:tabIndicatorColor="?colorPrimary" app:tabIndicatorFullWidth="true" app:tabIndicatorGravity="bottom" app:tabIndicatorHeight="2.0dip" app:tabMode="fixed" app:tabPaddingEnd="0.0dip" app:tabPaddingStart="0.0dip" style="@style/Widget.MaterialComponents.TabLayout" />
+    </com.google.android.material.appbar.AppBarLayout>
+    <FrameLayout android:id="@id/profile_background_vip_top_view" android:layout_width="fill_parent" android:layout_height="@dimen/profile_toolbar_height" />
+    <androidx.viewpager2.widget.ViewPager2 android:orientation="horizontal" android:id="@id/feed_view_pager" android:layout_width="fill_parent" android:layout_height="fill_parent" app:layout_behavior="@string/appbar_scrolling_view_behavior" />
+    <TextView android:textAppearance="@style/Paragraph3" android:textColor="?colorSecondary" android:layout_gravity="top" android:tag="binding_6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="64.0dip" android:text="@string/tango_guest_not_registered_label" app:layout_behavior="com.google.android.material.appbar.AppBarLayout$ScrollingViewBehavior" />
+    <com.google.android.material.button.MaterialButton android:layout_gravity="end|bottom|center" android:id="@id/fab_extra_profile_action" android:tag="binding_7" android:layout_width="56.0dip" android:layout_height="56.0dip" android:layout_marginBottom="16.0dip" android:layout_marginEnd="16.0dip" android:elevation="0.0dip" android:stateListAnimator="@animator/circle_button" app:elevation="0.0dip" app:icon="@drawable/ic_gift_32_fill_no" app:iconTint="?colorPrimary" app:layout_anchorGravity="end|bottom|center" app:layout_behavior="com.sgiggle.app.util.ShowBottomViewOnScrollBehavior" app:strokeColor="@color/color_white_shader_24" style="@style/RoundButton.Primary" />
+    <me.tango.widget.error.ErrorView android:layout_gravity="center" android:orientation="vertical" android:id="@id/error_view" android:tag="binding_8" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

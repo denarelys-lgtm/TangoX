@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape>
+            <solid android:color="?backgrounds_secondary_active" />
+        </shape>
+    </item>
+    <item>
+        <inset android:drawable="@drawable/image_stroke_grey" android:inset="42.0dip" />
+    </item>
+</layer-list>

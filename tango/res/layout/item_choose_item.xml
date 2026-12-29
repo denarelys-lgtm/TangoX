@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@drawable/choose_item_ripple" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="64.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:background="@drawable/circle_shader_alpha" android:layout_width="48.0dip" android:layout_height="48.0dip" android:layout_marginStart="16.0dip">
+        <ImageView android:layout_gravity="center" android:id="@id/itemIconView" android:layout_width="32.0dip" android:layout_height="32.0dip" android:scaleType="fitXY" android:contentDescription="@null" app:tint="@color/color_global_white" />
+    </FrameLayout>
+    <TextView android:textColor="@color/color_global_white" android:id="@id/itemTextView" android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxLines="2" android:layout_marginStart="16.0dip" android:layout_marginEnd="16.0dip" style="@style/Paragraph1" />
+</LinearLayout>

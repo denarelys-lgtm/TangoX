@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<me.tango.widget.lottie.TraceableLottieAnimationView android:id="@id/startLottieView" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="30.0dip" android:scaleType="fitXY" app:layout_constraintEnd_toEndOf="@id/container" app:layout_constraintStart_toStartOf="@id/container" app:layout_constraintTop_toTopOf="@id/container" app:lottie_autoPlay="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />

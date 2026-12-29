@@ -1,0 +1,79 @@
+.class public final Lwbv;
+.super Lgn50;
+.source "SourceFile"
+
+
+# static fields
+.field public static final V0:Lwqs;
+
+
+# instance fields
+.field public final R0:Lr23;
+
+.field public final S0:Lirb;
+
+.field public final T0:Lef80;
+
+.field public final U0:Lj530;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 3
+
+    new-instance v0, Lwqs;
+
+    sget-object v1, Lg5b0;->U1:Lg5b0;
+
+    const-string v2, "MomentsAutoPostSettingItemViewModel"
+
+    invoke-direct {v0, v1, v2}, Lwqs;-><init>(Lg5b0;Ljava/lang/String;)V
+
+    sput-object v0, Lwbv;->V0:Lwqs;
+
+    return-void
+.end method
+
+.method public constructor <init>(Lr23;Lirb;Lfbf;Lv6a;)V
+    .locals 1
+
+    sget-object p4, Lfie;->c:Lfie;
+
+    invoke-direct {p0, p4}, Lgn50;-><init>(Lt6a;)V
+
+    iput-object p1, p0, Lwbv;->R0:Lr23;
+
+    iput-object p2, p0, Lwbv;->S0:Lirb;
+
+    new-instance p1, Lvbv;
+
+    const/4 p2, 0x0
+
+    invoke-direct {p1, p2, p2, p2}, Lvbv;-><init>(ZZI)V
+
+    invoke-static {p1}, Lad3;->p(Ljava/lang/Object;)Lef80;
+
+    move-result-object p1
+
+    iput-object p1, p0, Lwbv;->T0:Lef80;
+
+    invoke-static {p1}, Lu0c;->C(Le7w;)Lj530;
+
+    move-result-object p1
+
+    iput-object p1, p0, Lwbv;->U0:Lj530;
+
+    sget-object p1, Lds10;->i1:Lds10;
+
+    new-instance p2, Lyuo;
+
+    const/4 p4, 0x0
+
+    const/16 v0, 0xc
+
+    invoke-direct {p2, p0, p4, v0}, Lyuo;-><init>(Ljava/lang/Object;Lmy9;I)V
+
+    invoke-static {p3, p1, p0, p2}, Ljvy;->o(Lfbf;Lds10;Lj7a;Lkotlin/jvm/functions/Function1;)V
+
+    return-void
+.end method

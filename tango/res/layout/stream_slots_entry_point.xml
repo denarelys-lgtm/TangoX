@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@drawable/ripple_circle_background" android:focusable="true" android:clickable="true" android:layout_width="48.0dip" android:layout_height="48.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <me.tango.widget.lottie.TraceableLottieAnimationView android:id="@id/lottie_animation" android:layout_width="fill_parent" android:layout_height="fill_parent" app:lottie_autoPlay="false" app:lottie_fileName="slots_flat_opt.lottie" app:lottie_loop="false" />
+</FrameLayout>

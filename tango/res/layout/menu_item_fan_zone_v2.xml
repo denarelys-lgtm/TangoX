@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/constraint_layout_menu_item" android:tag="layout/menu_item_fan_zone_v2_0" style="@style/ProfileMenuItemLayout"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:id="@id/text_view_fan_zone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/subscription_fan_zone" app:drawableStartCompat="@drawable/subscriber_stroke" style="@style/ProfileMenuItemTextView.Primary" />
+    <TextView android:id="@id/text_view_count" android:tag="binding_1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="16.0dip" style="@style/ProfileMenuItemTextView.Count" />
+</LinearLayout>

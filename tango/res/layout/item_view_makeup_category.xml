@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/item_view_makeup_category_0" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.facebook.drawee.view.SimpleDraweeView android:layout_gravity="center" android:id="@id/icon" android:tag="binding_1" android:background="@drawable/bg_ripple_makeup_category_item" android:padding="4.0dip" android:duplicateParentState="true" android:layout_width="64.0dip" android:layout_height="64.0dip" android:layout_marginStart="@dimen/margin_4dp" android:layout_marginEnd="@dimen/margin_4dp" app:actualImageScaleType="fitCenter" app:placeholderImage="@drawable/bg_effect_preview" app:roundAsCircle="true" />
+    <View android:layout_gravity="center_horizontal" android:id="@id/activationIndicator" android:tag="binding_2" android:background="@drawable/white_circle" android:layout_width="4.0dip" android:layout_height="4.0dip" />
+    <TextView android:textColor="@color/color_global_white" android:ellipsize="end" android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:id="@id/categoryTitle" android:tag="binding_3" android:layout_width="72.0dip" android:layout_height="wrap_content" android:lines="2" style="@style/MiscMini" />
+</LinearLayout>

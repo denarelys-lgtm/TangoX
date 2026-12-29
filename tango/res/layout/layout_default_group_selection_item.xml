@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:tag="layout/layout_default_group_selection_item_0" android:padding="@dimen/margin_8dp" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/iconImageView" android:tag="binding_1" android:layout_width="96.0dip" android:layout_height="96.0dip" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <TextView android:textColor="@color/color_global_white" android:gravity="center" android:tag="binding_2" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/iconImageView" style="@style/Headline6" />
+    <ImageView android:id="@id/stickerBadge" android:tag="binding_3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margin_12dp" android:src="@drawable/ic_gift_badge_new" android:layout_marginEnd="@dimen/margin_12dp" app:layout_constraintEnd_toEndOf="@id/iconImageView" app:layout_constraintTop_toTopOf="@id/iconImageView" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.AppCompatImageButton android:id="@id/invite_to_live_party_ai_twin" android:visibility="gone" android:layout_width="@dimen/ai_twin_invite_button_size" android:layout_height="@dimen/ai_twin_invite_button_size" android:src="@drawable/streamer_add_stroke" android:contentDescription="@string/invite_button" style="@style/CircleGlobalShaderButton"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

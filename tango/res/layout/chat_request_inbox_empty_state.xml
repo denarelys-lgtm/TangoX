@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<me.tango.widget.empty.EmptyView android:tag="layout/chat_request_inbox_empty_state_0" android:layout_width="fill_parent" android:layout_height="wrap_content" app:description="@string/no_message_requests_description" app:icon="@drawable/ic_empty_state_message_64" app:title="@string/no_message_requests"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />

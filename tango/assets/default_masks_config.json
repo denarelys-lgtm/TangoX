@@ -1,0 +1,3491 @@
+{
+  "masksCategories": [
+    {
+      "id": "earrings",
+      "localizeKey": "masks_category_earrings",
+      "masks": [
+        {
+          "id": "tg_fx_earrings_MarCocktailBrinco-d2fd66c",
+          "name": "Aqua Grace",
+          "suggestId": "tg_fx_earrings_MarCocktailBrinco",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_earrings_MarCocktailBrinco-d2fd66c.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_earrings_MarCocktailBrinco-d2fd66c_preview.png"
+        },
+        {
+          "id": "tg_fx_earrings_PerolaBrinco-cf7384d",
+          "name": "Golden Link",
+          "suggestId": "tg_fx_earrings_PerolaBrinco",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_earrings_PerolaBrinco-cf7384d.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_earrings_PerolaBrinco-cf7384d_preview.png"
+        }
+      ]
+    },
+    {
+      "id": "ears",
+      "localizeKey": "masks_category_ears",
+      "masks": [
+        {
+          "id": "tg_fx_H19_BlackCatDay-ba95cf5",
+          "name": "Catwoman",
+          "suggestId": "tg_fx_H19_BlackCatDay",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_H19_BlackCatDay-ba95cf5.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_H19_BlackCatDay-ba95cf5_preview.png"
+        },
+        {
+          "id": "tg_fx_BunnyBliss-156f13e",
+          "name": "Bunny Bliss",
+          "suggestId": "tg_fx_BunnyBliss",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_BunnyBliss-156f13e.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_BunnyBliss-156f13e_preview.png"
+        },
+        {
+          "id": "tg_fx_SpringCat-2201114",
+          "name": "Spring Cat",
+          "suggestId": "tg_fx_SpringCat",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_SpringCat-2201114.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_SpringCat-2201114_preview.png"
+        },
+        {
+          "id": "tg_fx_ElectricGlasses-156f13e",
+          "name": "Neon Kitty",
+          "suggestId": "tg_fx_ElectricGlasses",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_ElectricGlasses-156f13e.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_ElectricGlasses-156f13e_preview.png"
+        },
+        {
+          "id": "tg_fx_2_5D_BlackCat-2201114",
+          "name": "Black Cat",
+          "suggestId": "tg_fx_2_5D_BlackCat",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_2_5D_BlackCat-2201114.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_2_5D_BlackCat-2201114_preview.png"
+        },
+        {
+          "id": "tg_fx_BlackNightRabbit_makeup-d8fecd6",
+          "name": "Bunny Hop",
+          "suggestId": "tg_fx_BlackNightRabbit_makeup",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_BlackNightRabbit_makeup-d8fecd6.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_BlackNightRabbit_makeup-d8fecd6_preview.png"
+        },
+        {
+          "id": "tg_fx_BWCatEars-2201114",
+          "name": "Snow Kitty",
+          "suggestId": "tg_fx_BWCatEars",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_BWCatEars-2201114.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_BWCatEars-2201114_preview.png"
+        },
+        {
+          "id": "tg_fx_LeoEars-2201114",
+          "name": "Meow Mode",
+          "suggestId": "tg_fx_LeoEars",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_LeoEars-2201114.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_LeoEars-2201114_preview.png"
+        },
+        {
+          "id": "tg_fx_BF_RabbitWhite_01-2201114",
+          "name": "Easter Hop",
+          "suggestId": "tg_fx_BF_RabbitWhite_01",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_BF_RabbitWhite_01-2201114.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_BF_RabbitWhite_01-2201114_preview.png"
+        },
+        {
+          "id": "tg_fx_BF_RabbitWhite_02-2201114",
+          "name": "Fluffy Hop",
+          "suggestId": "tg_fx_BF_RabbitWhite_02",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_BF_RabbitWhite_02-2201114.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_BF_RabbitWhite_02-2201114_preview.png"
+        },
+        {
+          "id": "tg_fx_BF_RabbitWhite_03-2201114",
+          "name": "Spring Hop",
+          "suggestId": "tg_fx_BF_RabbitWhite_03",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_BF_RabbitWhite_03-2201114.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_BF_RabbitWhite_03-2201114_preview.png"
+        },
+        {
+          "id": "tg_fx_BF_RabbitWhite_04-2201114",
+          "name": "Party Hop",
+          "suggestId": "tg_fx_BF_RabbitWhite_04",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_BF_RabbitWhite_04-2201114.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_BF_RabbitWhite_04-2201114_preview.png"
+        },
+        {
+          "id": "tg_fx_BF_RabbitWhite_05-2201114",
+          "name": "Festive Hop",
+          "suggestId": "tg_fx_BF_RabbitWhite_05",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_BF_RabbitWhite_05-2201114.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_BF_RabbitWhite_05-2201114_preview.png"
+        },
+        {
+          "id": "tg_fx_RedCatEars_makeup-478ac12",
+          "name": "Foxy Mode",
+          "suggestId": "tg_fx_RedCatEars_makeup",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_RedCatEars_makeup-478ac12.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_RedCatEars_makeup-478ac12_preview.png"
+        },
+        {
+          "id": "tg_fx_MinnieMouse6_makeup-d8fecd6",
+          "name": "Minnie",
+          "suggestId": "tg_fx_MinnieMouse6_makeup",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_MinnieMouse6_makeup-d8fecd6.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_MinnieMouse6_makeup-d8fecd6_preview.png"
+        },
+        {
+          "id": "tg_fx_SprinkleGlasses-156f13e",
+          "name": "Groovy Cat",
+          "suggestId": "tg_fx_SprinkleGlasses",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_SprinkleGlasses-156f13e.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_SprinkleGlasses-156f13e_preview.png"
+        },
+        {
+          "id": "tg_fx_2_5D_RabbitLow_makeup-9491a6f",
+          "name": "Bunny Blush",
+          "suggestId": "tg_fx_2_5D_RabbitLow_makeup",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_2_5D_RabbitLow_makeup-9491a6f.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_2_5D_RabbitLow_makeup-9491a6f_preview.png"
+        },
+        {
+          "id": "tg_fx_Glitter_ears-954aa11",
+          "name": "Party Bear",
+          "suggestId": "tg_fx_Glitter_ears",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_Glitter_ears-954aa11.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_Glitter_ears-954aa11_preview.png"
+        },
+        {
+          "id": "tg_fx_GlamorousHare_high_makeup-478ac12",
+          "name": "Pink Bunny",
+          "suggestId": "tg_fx_GlamorousHare_high_makeup",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_GlamorousHare_high_makeup-478ac12.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_GlamorousHare_high_makeup-478ac12_preview.png"
+        }
+      ]
+    },
+    {
+      "id": "trendy",
+      "localizeKey": "masks_category_trendy",
+      "masks": [
+        {
+          "id": "tg_fx_AutumnQueen-3a0dc13",
+          "name": "Fall Glow",
+          "suggestId": "tg_fx_AutumnQueen",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_AutumnQueen-3a0dc13.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_AutumnQueen-3a0dc13_preview.png"
+        },
+        {
+          "id": "tg_fx_Diablo-9491a6f",
+          "name": "Hot Devil",
+          "suggestId": "tg_fx_Diablo",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_Diablo-9491a6f.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_Diablo-9491a6f_preview.png"
+        },
+        {
+          "id": "tg_fx_DarkKiss-f8f9182",
+          "name": "Dark Night",
+          "suggestId": "tg_fx_DarkKiss",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_DarkKiss-f8f9182.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_DarkKiss-f8f9182_preview.png"
+        },
+        {
+          "id": "tg_fx_H20_Clown_low-2201114",
+          "name": "Mad Clown",
+          "suggestId": "tg_fx_H20_Clown_low",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_H20_Clown_low-2201114.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_H20_Clown_low-2201114_preview.png"
+        },
+        {
+          "id": "tg_fx_HalloweenGirl-954aa11",
+          "name": "Pumpkin Doll",
+          "suggestId": "tg_fx_HalloweenGirl",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_HalloweenGirl-954aa11.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_HalloweenGirl-954aa11_preview.png"
+        },
+        {
+          "id": "tg_fx_DarkKing-954aa11",
+          "name": "Evil King",
+          "suggestId": "tg_fx_DarkKing",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_DarkKing-954aa11.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_DarkKing-954aa11_preview.png"
+        },
+        {
+          "id": "tg_fx_H20_BeautyHalloween-2201114",
+          "name": "Bat Blush",
+          "suggestId": "tg_fx_H20_BeautyHalloween",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_H20_BeautyHalloween-2201114.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_H20_BeautyHalloween-2201114_preview.png"
+        },
+        {
+          "id": "tg_fx_ElMuerto_girl-2201114",
+          "name": "Deadly Bloom",
+          "suggestId": "tg_fx_ElMuerto_girl",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_ElMuerto_girl-2201114.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_ElMuerto_girl-2201114_preview.png"
+        },
+        {
+          "id": "tg_fx_OctoberFestMan-7ec0186",
+          "name": "Oktoberfest",
+          "suggestId": "tg_fx_OctoberFestMan",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_OctoberFestMan-7ec0186.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_OctoberFestMan-7ec0186_preview.png"
+        },
+        {
+          "id": "tg_fx_Americanheadband-2f07f39",
+          "name": "American Chic",
+          "suggestId": "tg_fx_Americanheadband",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_Americanheadband-2f07f39.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_Americanheadband-2f07f39_preview.png"
+        },
+        {
+          "id": "tg_fx_Hearts3-478ac12",
+          "name": "Sweet Feels",
+          "suggestId": "tg_fx_Hearts3",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_Hearts3-478ac12.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_Hearts3-478ac12_preview.png"
+        },
+        {
+          "id": "tg_fx_Indian_Independence_Day_MakeUP-af740e4",
+          "name": "Face of India",
+          "suggestId": "tg_fx_Indian_Independence_Day_MakeUP",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_Indian_Independence_Day_MakeUP-af740e4.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_Indian_Independence_Day_MakeUP-af740e4_preview.png"
+        },
+        {
+          "id": "tg_fx_Emoji-478ac12",
+          "name": "Emoji Burst",
+          "suggestId": "tg_fx_Emoji",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_Emoji-478ac12.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_Emoji-478ac12_preview.png"
+        },
+        {
+          "id": "tg_fx_InternationalYogaDay-af740e4",
+          "name": "Lotus Light",
+          "suggestId": "tg_fx_InternationalYogaDay",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_InternationalYogaDay-af740e4.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_InternationalYogaDay-af740e4_preview.png"
+        },
+        {
+          "id": "tg_fx_GlassFire-2defe8a",
+          "name": "Sizzle Shades",
+          "suggestId": "tg_fx_GlassFire",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_GlassFire-2defe8a.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_GlassFire-2defe8a_preview.png"
+        },
+        {
+          "id": "tg_fx_SummerEffect2-2defe8a",
+          "name": "Sunny Vibes",
+          "suggestId": "tg_fx_SummerEffect2",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_SummerEffect2-2defe8a.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_SummerEffect2-2defe8a_preview.png"
+        },
+        {
+          "id": "tg_fx_Vogue-156f13e",
+          "name": "Neon Pop",
+          "suggestId": "tg_fx_Vogue",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_Vogue-156f13e.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_Vogue-156f13e_preview.png"
+        },
+        {
+          "id": "tg_fx_FashionHistory1980-156f13e",
+          "name": "Retro Glam",
+          "suggestId": "tg_fx_FashionHistory1980",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_FashionHistory1980-156f13e.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_FashionHistory1980-156f13e_preview.png"
+        },
+        {
+          "id": "tg_fx_Rex_Mode-2f07f39",
+          "name": "Rex Mode",
+          "suggestId": "tg_fx_Rex_Mode",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_Rex_Mode-2f07f39.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_Rex_Mode-2f07f39_preview.png"
+        },
+        {
+          "id": "tg_fx_FlowerCrown_makeup-478ac12",
+          "name": "Flower Crown",
+          "suggestId": "tg_fx_FlowerCrown_makeup",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_FlowerCrown_makeup-478ac12.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_FlowerCrown_makeup-478ac12_preview.png"
+        },
+        {
+          "id": "tg_fx_SpringGlow-954aa11",
+          "name": "Spring Glow",
+          "suggestId": "tg_fx_SpringGlow",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_SpringGlow-954aa11.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_SpringGlow-954aa11_preview.png"
+        },
+        {
+          "id": "tg_fx_Sunhat-954aa11",
+          "name": "Sunhat",
+          "suggestId": "tg_fx_Sunhat",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_Sunhat-954aa11.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_Sunhat-954aa11_preview.png"
+        },
+        {
+          "id": "tg_fx_1001Nights-188075b",
+          "name": "Bejewelled",
+          "suggestId": "tg_fx_1001Nights",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_1001Nights-188075b.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_1001Nights-188075b_preview.png"
+        },
+        {
+          "id": "tg_fx_Concubine-156f13e",
+          "name": "Emerald Veil",
+          "suggestId": "tg_fx_Concubine",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_Concubine-156f13e.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_Concubine-156f13e_preview.png"
+        },
+        {
+          "id": "tg_fx_Concubine2-c20b5e7",
+          "name": "Hijri Light",
+          "suggestId": "tg_fx_Concubine2",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_Concubine2-c20b5e7.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_Concubine2-c20b5e7_preview.png"
+        },
+        {
+          "id": "tg_fx_HeartSunglasses_V2-954aa11",
+          "name": "Love Lens",
+          "suggestId": "tg_fx_HeartSunglasses_V2",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_HeartSunglasses_V2-954aa11.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_HeartSunglasses_V2-954aa11_preview.png"
+        },
+        {
+          "id": "tg_fx_HeartsBand_makeup-88fc2cc",
+          "name": "Cupid",
+          "suggestId": "tg_fx_HeartsBand_makeup",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_HeartsBand_makeup-88fc2cc.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_HeartsBand_makeup-88fc2cc_preview.png"
+        },
+        {
+          "id": "tg_fx_LemonGirl-954aa11",
+          "name": "Citrus Craze",
+          "suggestId": "tg_fx_LemonGirl",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_LemonGirl-954aa11.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_LemonGirl-954aa11_preview.png"
+        },
+        {
+          "id": "tg_fx_StarsPatch-2201114",
+          "name": "Starry Night",
+          "suggestId": "tg_fx_StarsPatch",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_StarsPatch-2201114.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_StarsPatch-2201114_preview.png"
+        },
+        {
+          "id": "tg_fx_SnapBubblesGlasses-156f13e",
+          "name": "Retro",
+          "suggestId": "tg_fx_SnapBubblesGlasses",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_SnapBubblesGlasses-156f13e.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_SnapBubblesGlasses-156f13e_preview.png"
+        }
+      ]
+    },
+    {
+      "id": "funny",
+      "localizeKey": "masks_category_funny",
+      "masks": [
+        {
+          "id": "tg_fx_ThanksgivingBeanie-3a0dc13",
+          "name": "Gobble Gobble",
+          "suggestId": "tg_fx_ThanksgivingBeanie",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_ThanksgivingBeanie-3a0dc13.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_ThanksgivingBeanie-3a0dc13_preview.png"
+        },
+        {
+          "id": "tg_fx_ThanksgivingDayTurkey2-5a25036",
+          "name": "Turkey Hat",
+          "suggestId": "tg_fx_ThanksgivingDayTurkey2",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_ThanksgivingDayTurkey2-5a25036.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_ThanksgivingDayTurkey2-5a25036_preview.png"
+        },
+        {
+          "id": "tg_fx_HWitch2-2c842ae",
+          "name": "Wicked Witch",
+          "suggestId": "tg_fx_HWitch2",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_HWitch2-2c842ae.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_HWitch2-2c842ae_preview.png"
+        },
+        {
+          "id": "tg_fx_OKTOBERFEST19-1ba6c1c",
+          "name": "Cheers",
+          "suggestId": "tg_fx_OKTOBERFEST19",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_OKTOBERFEST19-1ba6c1c.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_OKTOBERFEST19-1ba6c1c_preview.png"
+        },
+        {
+          "id": "tg_fx_LaborDay2_female-c0ccdc5",
+          "name": "Labor Day",
+          "suggestId": "tg_fx_LaborDay2_female",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_LaborDay2_female-c0ccdc5.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_LaborDay2_female-c0ccdc5_preview.png"
+        },
+        {
+          "id": "tg_fx_PotterBirthday-81b7520",
+          "name": "Sorting Hat",
+          "suggestId": "tg_fx_PotterBirthday",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_PotterBirthday-81b7520.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_PotterBirthday-81b7520_preview.png"
+        },
+        {
+          "id": "tg_fx_SummerMood_low-2defe8a",
+          "name": "Pool Party",
+          "suggestId": "tg_fx_SummerMood_low",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_SummerMood_low-2defe8a.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_SummerMood_low-2defe8a_preview.png"
+        },
+        {
+          "id": "tg_fx_StatueOfLiberty-2f07f39",
+          "name": "Lady Liberty",
+          "suggestId": "tg_fx_StatueOfLiberty",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_StatueOfLiberty-2f07f39.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_StatueOfLiberty-2f07f39_preview.png"
+        },
+        {
+          "id": "tg_fx_IndependenceDay-2f07f39",
+          "name": "Starry Daze",
+          "suggestId": "tg_fx_IndependenceDay",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_IndependenceDay-2f07f39.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_IndependenceDay-2f07f39_preview.png"
+        },
+        {
+          "id": "tg_fx_CartoonOctopus-5e42550",
+          "name": "Ocean Buddy",
+          "suggestId": "tg_fx_CartoonOctopus",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_CartoonOctopus-5e42550.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_CartoonOctopus-5e42550_preview.png"
+        },
+        {
+          "id": "tg_fx_Nerd2-954aa11",
+          "name": "Brainy",
+          "suggestId": "tg_fx_Nerd2",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_Nerd2-954aa11.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_Nerd2-954aa11_preview.png"
+        }
+      ]
+    },
+    {
+      "id": "fantasy",
+      "localizeKey": "masks_category_fantasy",
+      "masks": [
+        {
+          "id": "tg_fx_AutumnGirl-3a0dc13",
+          "name": "Ginger Pop",
+          "suggestId": "tg_fx_AutumnGirl",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_AutumnGirl-3a0dc13.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_AutumnGirl-3a0dc13_preview.png"
+        },
+        {
+          "id": "tg_fx_H20_Vampire_low-2201114",
+          "name": "Bloody Bite",
+          "suggestId": "tg_fx_H20_Vampire_low",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_H20_Vampire_low-2201114.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_H20_Vampire_low-2201114_preview.png"
+        },
+        {
+          "id": "tg_fx_DarkQueen_Low-954aa11",
+          "name": "Evil Queen",
+          "suggestId": "tg_fx_DarkQueen_Low",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_DarkQueen_Low-954aa11.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_DarkQueen_Low-954aa11_preview.png"
+        },
+        {
+          "id": "tg_fx_Devil3-ba95cf5",
+          "name": "Red Horns",
+          "suggestId": "tg_fx_Devil3",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_Devil3-ba95cf5.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_Devil3-ba95cf5_preview.png"
+        },
+        {
+          "id": "tg_fx_H20_CorpseBride_low-954aa11",
+          "name": "Corpse Bride",
+          "suggestId": "tg_fx_H20_CorpseBride_low",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_H20_CorpseBride_low-954aa11.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_H20_CorpseBride_low-954aa11_preview.png"
+        },
+        {
+          "id": "tg_fx_HClown-954aa11",
+          "name": "Dark Knight",
+          "suggestId": "tg_fx_HClown",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_HClown-954aa11.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_HClown-954aa11_preview.png"
+        },
+        {
+          "id": "tg_fx_HBaliBeach-954aa11",
+          "name": "Spider Chic",
+          "suggestId": "tg_fx_HBaliBeach",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_HBaliBeach-954aa11.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_HBaliBeach-954aa11_preview.png"
+        },
+        {
+          "id": "tg_fx_FunnyPotter-88fc2cc",
+          "name": "Gryffindor",
+          "suggestId": "tg_fx_FunnyPotter",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_FunnyPotter-88fc2cc.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_FunnyPotter-88fc2cc_preview.png"
+        },
+        {
+          "id": "tg_fx_BrilliantGlasses2-2defe8a",
+          "name": "Rainbow Vision",
+          "suggestId": "tg_fx_BrilliantGlasses2",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_BrilliantGlasses2-2defe8a.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_BrilliantGlasses2-2defe8a_preview.png"
+        },
+        {
+          "id": "tg_fx_StarGlow-ae49e94",
+          "name": "Moonlit Glow",
+          "suggestId": "tg_fx_StarGlow",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_StarGlow-ae49e94.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_StarGlow-ae49e94_preview.png"
+        },
+        {
+          "id": "tg_fx_VinecianMask-954aa11",
+          "name": "Golden Luxe",
+          "suggestId": "tg_fx_VinecianMask",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_VinecianMask-954aa11.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_VinecianMask-954aa11_preview.png"
+        },
+        {
+          "id": "tg_fx_NightMask-88fc2cc",
+          "name": "Midnight Lace",
+          "suggestId": "tg_fx_NightMask",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_NightMask-88fc2cc.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_NightMask-88fc2cc_preview.png"
+        },
+        {
+          "id": "tg_fx_Red_Cape-9491a6f",
+          "name": "Red Cape",
+          "suggestId": "tg_fx_Red_Cape",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_Red_Cape-9491a6f.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_Red_Cape-9491a6f_preview.png"
+        },
+        {
+          "id": "tg_fx_OceanMermaid-5e42550",
+          "name": "Mermaid Queen",
+          "suggestId": "tg_fx_OceanMermaid",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_OceanMermaid-5e42550.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_OceanMermaid-5e42550_preview.png"
+        },
+        {
+          "id": "tg_fx_ArabianNight-954aa11",
+          "name": "Mystic Bazaar",
+          "suggestId": "tg_fx_ArabianNight",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_ArabianNight-954aa11.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_ArabianNight-954aa11_preview.png"
+        },
+        {
+          "id": "tg_fx_ArabicNight2-d2fd66c",
+          "name": "Arabian Nights",
+          "suggestId": "tg_fx_ArabicNight2",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_ArabicNight2-d2fd66c.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_ArabicNight2-d2fd66c_preview.png"
+        },
+        {
+          "id": "tg_fx_Catwoman-156f13e",
+          "name": "Masked Meow",
+          "suggestId": "tg_fx_Catwoman",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_Catwoman-156f13e.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_Catwoman-156f13e_preview.png"
+        },
+        {
+          "id": "tg_fx_EveningMask-156f13e",
+          "name": "Lacy",
+          "suggestId": "tg_fx_EveningMask",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_EveningMask-156f13e.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_EveningMask-156f13e_preview.png"
+        },
+        {
+          "id": "tg_fx_CarnivalMasks-c20b5e7",
+          "name": "Carnival",
+          "suggestId": "tg_fx_CarnivalMasks",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_CarnivalMasks-c20b5e7.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_CarnivalMasks-c20b5e7_preview.png"
+        },
+        {
+          "id": "tg_fx_FlowersMask-156f13e",
+          "name": "Daisy Daze",
+          "suggestId": "tg_fx_FlowersMask",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_FlowersMask-156f13e.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_FlowersMask-156f13e_preview.png"
+        },
+        {
+          "id": "tg_fx_FashionHistory1970-2201114",
+          "name": "Hippie",
+          "suggestId": "tg_fx_FashionHistory1970",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_FashionHistory1970-2201114.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_fx_FashionHistory1970-2201114_preview.png"
+        }
+      ]
+    }
+  ],
+  "filters": [
+    {
+      "id": "fine_smooth",
+      "iconUrl": "https://resources.tango.me/agoraV2/icons/demo_icon_buffing_nor.png"
+    },
+    {
+      "id": "tooth_whiten",
+      "iconUrl": "https://resources.tango.me/agoraV2/icons/beauty_skin_control_teeth_close_normal.png"
+    },
+    {
+      "id": "whiten",
+      "iconUrl": "https://resources.tango.me/agoraV2/icons/beauty_skin_control_color_close_normal.png"
+    },
+    {
+      "id": "ruddy",
+      "iconUrl": "https://resources.tango.me/agoraV2/icons/beauty_skin_control_red_close_normal.png"
+    },
+    {
+      "id": "v_face",
+      "iconUrl": "https://resources.tango.me/agoraV2/icons/demo_icon_v_nor.png"
+    },
+    {
+      "id": "cheek_thin",
+      "iconUrl": "https://resources.tango.me/agoraV2/icons/beauty_type_control_cheekthin_level_close_normal.png"
+    },
+    {
+      "id": "cheek_small",
+      "iconUrl": "https://resources.tango.me/agoraV2/icons/demo_icon_little_face_nor.png"
+    },
+    {
+      "id": "cheek_narrow",
+      "iconUrl": "https://resources.tango.me/agoraV2/icons/demo_icon_narrow_face_nor.png"
+    },
+    {
+      "id": "nose",
+      "iconUrl": "https://resources.tango.me/agoraV2/icons/beauty_type_control_thin_nose_level_close_normal.png"
+    },
+    {
+      "id": "eye_enlarge",
+      "iconUrl": "https://resources.tango.me/agoraV2/icons/beauty_type_control_enlarge_eye_level_close_normal.png"
+    },
+    {
+      "id": "eye_distance",
+      "iconUrl": "https://resources.tango.me/agoraV2/icons/demo_icon_eye_distance_nor.png"
+    },
+    {
+      "id": "mouth",
+      "iconUrl": "https://resources.tango.me/agoraV2/icons/beauty_type_control_mouth_shape_close_normal.png"
+    },
+    {
+      "id": "remove_pouch_strength",
+      "iconUrl": "https://resources.tango.me/agoraV2/icons/demo_icon_dark_circles_nor.png"
+    }
+  ],
+  "makeups": [
+    {
+      "id": "lipstick",
+      "iconUrl": "https://resources.tango.me/banuba-resources/icons/v1/elements/section/lipstick_section.png",
+      "items": [
+        {
+          "id": "lipstick1",
+          "localizeKey": "lipstick_velvet",
+          "defaultValue": "Velvet",
+          "value": 0.7,
+          "bundleUrl": "https://resources.tango.me/agoraV2/makeupBundles/mu_style_lip_01.bundle?type=normal",
+          "iconUrl": "https://resources.tango.me/banuba-resources/icons/v1/elements/lipstick/lipstick_01.png",
+          "lipType": 0,
+          "colors": [
+            [
+              0.6,
+              0.16,
+              0.16,
+              1
+            ],
+            [
+              0.84,
+              0.16,
+              0.27,
+              1
+            ],
+            [
+              0.84,
+              0.26,
+              0.16,
+              1
+            ],
+            [
+              0.6,
+              0.11,
+              0.23,
+              1
+            ],
+            [
+              0.81,
+              0.31,
+              0.22,
+              1
+            ],
+            [
+              0.87,
+              0.46,
+              0.75,
+              1
+            ],
+            [
+              0.89,
+              0.62,
+              0.81,
+              1
+            ],
+            [
+              0.93,
+              0.44,
+              0.61,
+              1
+            ],
+            [
+              0.24,
+              0.13,
+              0.53,
+              1
+            ],
+            [
+              0.67,
+              0.39,
+              0.89,
+              1
+            ],
+            [
+              0.1,
+              0.32,
+              0.57,
+              1
+            ],
+            [
+              0.16,
+              0.96,
+              0.0,
+              1
+            ],
+            [
+              0.22,
+              0.23,
+              0.25,
+              1
+            ]
+          ]
+        },
+        {
+          "id": "lipstick3",
+          "localizeKey": "lipstick_glossy_pop",
+          "defaultValue": "Glossy Pop",
+          "value": 0.7,
+          "bundleUrl": "https://resources.tango.me/agoraV2/makeupBundles/mu_style_lip_03.bundle?type=shine",
+          "iconUrl": "https://resources.tango.me/banuba-resources/icons/v1/elements/lipstick/lipstick_02.png",
+          "lipType": 2,
+          "colors": [
+            [
+              0.6,
+              0.16,
+              0.16,
+              1
+            ],
+            [
+              0.84,
+              0.16,
+              0.27,
+              1
+            ],
+            [
+              0.84,
+              0.26,
+              0.16,
+              1
+            ],
+            [
+              0.6,
+              0.11,
+              0.23,
+              1
+            ],
+            [
+              0.81,
+              0.31,
+              0.22,
+              1
+            ],
+            [
+              0.87,
+              0.46,
+              0.75,
+              1
+            ],
+            [
+              0.89,
+              0.62,
+              0.81,
+              1
+            ],
+            [
+              0.93,
+              0.44,
+              0.61,
+              1
+            ],
+            [
+              0.24,
+              0.13,
+              0.53,
+              1
+            ],
+            [
+              0.67,
+              0.39,
+              0.89,
+              1
+            ],
+            [
+              0.1,
+              0.32,
+              0.57,
+              1
+            ],
+            [
+              0.16,
+              0.96,
+              0.0,
+              1
+            ],
+            [
+              0.22,
+              0.23,
+              0.25,
+              1
+            ]
+          ]
+        },
+        {
+          "id": "lipstick4",
+          "localizeKey": "lipstick_lacquer",
+          "defaultValue": "Lacquer",
+          "value": 0.7,
+          "bundleUrl": "https://resources.tango.me/agoraV2/makeupBundles/mu_style_lip_04.bundle?type=glitter",
+          "iconUrl": "https://resources.tango.me/banuba-resources/icons/v1/elements/lipstick/lipstick_03.png",
+          "lipType": 3,
+          "colors": [
+            [
+              0.6,
+              0.16,
+              0.16,
+              1
+            ],
+            [
+              0.84,
+              0.16,
+              0.27,
+              1
+            ],
+            [
+              0.84,
+              0.26,
+              0.16,
+              1
+            ],
+            [
+              0.6,
+              0.11,
+              0.23,
+              1
+            ],
+            [
+              0.81,
+              0.31,
+              0.22,
+              1
+            ],
+            [
+              0.87,
+              0.46,
+              0.75,
+              1
+            ],
+            [
+              0.89,
+              0.62,
+              0.81,
+              1
+            ],
+            [
+              0.93,
+              0.44,
+              0.61,
+              1
+            ],
+            [
+              0.24,
+              0.13,
+              0.53,
+              1
+            ],
+            [
+              0.67,
+              0.39,
+              0.89,
+              1
+            ],
+            [
+              0.1,
+              0.32,
+              0.57,
+              1
+            ],
+            [
+              0.16,
+              0.96,
+              0.0,
+              1
+            ],
+            [
+              0.22,
+              0.23,
+              0.25,
+              1
+            ]
+          ]
+        },
+        {
+          "id": "lipstick5",
+          "localizeKey": "lipstick_ombre",
+          "defaultValue": "Ombre",
+          "value": 0.7,
+          "bundleUrl": "https://resources.tango.me/agoraV2/makeupBundles/mu_style_lip_05.bundle?type=soft",
+          "iconUrl": "https://resources.tango.me/banuba-resources/icons/v1/elements/lipstick/lipstick_04.png",
+          "lipType": 0,
+          "colors": [
+            [
+              0.6,
+              0.16,
+              0.16,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0.84,
+              0.16,
+              0.27,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0.84,
+              0.26,
+              0.16,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0.6,
+              0.11,
+              0.23,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0.81,
+              0.31,
+              0.22,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0.87,
+              0.46,
+              0.75,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0.89,
+              0.62,
+              0.81,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0.93,
+              0.44,
+              0.61,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0.24,
+              0.13,
+              0.53,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0.67,
+              0.39,
+              0.89,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0.1,
+              0.32,
+              0.57,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0.16,
+              0.96,
+              0.0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0.22,
+              0.23,
+              0.25,
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "blush",
+      "iconUrl": "https://resources.tango.me/banuba-resources/icons/v1/elements/section/blush_section.png",
+      "items": [
+        {
+          "id": "blush1",
+          "localizeKey": "blush_soft_touch",
+          "defaultValue": "Soft Touch",
+          "value": 0.7,
+          "bundleUrl": "https://resources.tango.me/agoraV2/makeupBundles/mu_style_blush_01.bundle?tex=blush_1.png",
+          "iconUrl": "https://resources.tango.me/banuba-resources/icons/v1/elements/blush/blush_01.png",
+          "colors": [
+            [
+              0.96,
+              0.44,
+              0.42,
+              1
+            ],
+            [
+              0.93,
+              0.35,
+              0.43,
+              1
+            ],
+            [
+              0.89,
+              0.26,
+              0.28,
+              1
+            ],
+            [
+              0.89,
+              0.26,
+              0.4,
+              1
+            ],
+            [
+              1,
+              0.39,
+              0.32,
+              1
+            ]
+          ]
+        },
+        {
+          "id": "blush2",
+          "localizeKey": "blush_airbrush",
+          "defaultValue": "Airbrush",
+          "value": 0.7,
+          "bundleUrl": "https://resources.tango.me/agoraV2/makeupBundles/mu_style_blush_02.bundle?tex=blush_2.png",
+          "iconUrl": "https://resources.tango.me/banuba-resources/icons/v1/elements/blush/blush_02.png",
+          "colors": [
+            [
+              0.96,
+              0.44,
+              0.42,
+              1
+            ],
+            [
+              0.93,
+              0.35,
+              0.43,
+              1
+            ],
+            [
+              0.89,
+              0.26,
+              0.28,
+              1
+            ],
+            [
+              0.89,
+              0.26,
+              0.4,
+              1
+            ],
+            [
+              1,
+              0.39,
+              0.32,
+              1
+            ]
+          ]
+        },
+        {
+          "id": "blush3",
+          "localizeKey": "blush_bomb",
+          "defaultValue": "Blush Bomb",
+          "value": 0.7,
+          "bundleUrl": "https://resources.tango.me/agoraV2/makeupBundles/mu_style_blush_03.bundle?tex=blush_3.png",
+          "iconUrl": "https://resources.tango.me/banuba-resources/icons/v1/elements/blush/blush_03.png",
+          "colors": [
+            [
+              0.96,
+              0.44,
+              0.42,
+              1
+            ],
+            [
+              0.93,
+              0.35,
+              0.43,
+              1
+            ],
+            [
+              0.89,
+              0.26,
+              0.28,
+              1
+            ],
+            [
+              0.89,
+              0.26,
+              0.4,
+              1
+            ],
+            [
+              1,
+              0.39,
+              0.32,
+              1
+            ]
+          ]
+        },
+        {
+          "id": "blush4",
+          "localizeKey": "blush_sun_kissed",
+          "defaultValue": "Sun-Kissed",
+          "value": 0.7,
+          "bundleUrl": "https://resources.tango.me/agoraV2/makeupBundles/mu_style_blush_04.bundle?tex=blush_4.png",
+          "iconUrl": "https://resources.tango.me/banuba-resources/icons/v1/elements/blush/blush_04.png",
+          "colors": [
+            [
+              0.96,
+              0.44,
+              0.42,
+              1
+            ],
+            [
+              0.93,
+              0.35,
+              0.43,
+              1
+            ],
+            [
+              0.89,
+              0.26,
+              0.28,
+              1
+            ],
+            [
+              0.89,
+              0.26,
+              0.4,
+              1
+            ],
+            [
+              1,
+              0.39,
+              0.32,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eyebrow",
+      "iconUrl": "https://resources.tango.me/banuba-resources/icons/v1/elements/section/eyebrow_section.png",
+      "items": [
+        {
+          "id": "eyebrow1",
+          "localizeKey": "eyebrow_bold_arch",
+          "defaultValue": "Bold Arch",
+          "value": 0.7,
+          "bundleUrl": "https://resources.tango.me/agoraV2/makeupBundles/mu_style_eyebrow_01.bundle?alpha=0.7",
+          "iconUrl": "https://resources.tango.me/banuba-resources/icons/v1/elements/eyebrow/eyebrow_01.png",
+          "browWarp": 1,
+          "browWarpType": 0,
+          "colors": [
+            [
+              0.2,
+              0.1,
+              0.1,
+              1
+            ],
+            [
+              0.33,
+              0.09,
+              0.18,
+              1
+            ],
+            [
+              0.28,
+              0.16,
+              0.08,
+              1
+            ],
+            [
+              0.21,
+              0.05,
+              0.02,
+              1
+            ],
+            [
+              0.31,
+              0.17,
+              0.22,
+              1
+            ],
+            [
+              0.53,
+              0.42,
+              0.2,
+              1
+            ],
+            [
+              0.74,
+              0.67,
+              0.53,
+              1
+            ]
+          ]
+        },
+        {
+          "id": "eyebrow2",
+          "localizeKey": "eyebrow_natural",
+          "defaultValue": "Natural",
+          "value": 0.7,
+          "bundleUrl": "https://resources.tango.me/agoraV2/makeupBundles/mu_style_eyebrow_01.bundle?alpha=0.7",
+          "iconUrl": "https://resources.tango.me/banuba-resources/icons/v1/elements/eyebrow/eyebrow_02.png",
+          "browWarp": 1,
+          "browWarpType": 3,
+          "colors": [
+            [
+              0.2,
+              0.1,
+              0.1,
+              1
+            ],
+            [
+              0.33,
+              0.09,
+              0.18,
+              1
+            ],
+            [
+              0.28,
+              0.16,
+              0.08,
+              1
+            ],
+            [
+              0.21,
+              0.05,
+              0.02,
+              1
+            ],
+            [
+              0.31,
+              0.17,
+              0.22,
+              1
+            ],
+            [
+              0.53,
+              0.42,
+              0.2,
+              1
+            ],
+            [
+              0.74,
+              0.67,
+              0.53,
+              1
+            ]
+          ]
+        },
+        {
+          "id": "eyebrow3",
+          "localizeKey": "eyebrow_feathered",
+          "defaultValue": "Feathered",
+          "value": 0.7,
+          "bundleUrl": "https://resources.tango.me/agoraV2/makeupBundles/mu_style_eyebrow_01.bundle?alpha=0.7",
+          "iconUrl": "https://resources.tango.me/banuba-resources/icons/v1/elements/eyebrow/eyebrow_03.png",
+          "browWarp": 1,
+          "browWarpType": 2,
+          "colors": [
+            [
+              0.2,
+              0.1,
+              0.1,
+              1
+            ],
+            [
+              0.33,
+              0.09,
+              0.18,
+              1
+            ],
+            [
+              0.28,
+              0.16,
+              0.08,
+              1
+            ],
+            [
+              0.21,
+              0.05,
+              0.02,
+              1
+            ],
+            [
+              0.31,
+              0.17,
+              0.22,
+              1
+            ],
+            [
+              0.53,
+              0.42,
+              0.2,
+              1
+            ],
+            [
+              0.74,
+              0.67,
+              0.53,
+              1
+            ]
+          ]
+        },
+        {
+          "id": "eyebrow4",
+          "localizeKey": "eyebrow_flat",
+          "defaultValue": "Flat",
+          "value": 0.7,
+          "bundleUrl": "https://resources.tango.me/agoraV2/makeupBundles/mu_style_eyebrow_01.bundle?alpha=0.7",
+          "iconUrl": "https://resources.tango.me/banuba-resources/icons/v1/elements/eyebrow/eyebrow_04.png",
+          "browWarp": 1,
+          "browWarpType": 1,
+          "colors": [
+            [
+              0.2,
+              0.1,
+              0.1,
+              1
+            ],
+            [
+              0.33,
+              0.09,
+              0.18,
+              1
+            ],
+            [
+              0.28,
+              0.16,
+              0.08,
+              1
+            ],
+            [
+              0.21,
+              0.05,
+              0.02,
+              1
+            ],
+            [
+              0.31,
+              0.17,
+              0.22,
+              1
+            ],
+            [
+              0.53,
+              0.42,
+              0.2,
+              1
+            ],
+            [
+              0.74,
+              0.67,
+              0.53,
+              1
+            ]
+          ]
+        },
+        {
+          "id": "eyebrow5",
+          "localizeKey": "eyebrow_soft_curve",
+          "defaultValue": "Soft Curve",
+          "value": 0.7,
+          "bundleUrl": "https://resources.tango.me/agoraV2/makeupBundles/mu_style_eyebrow_01.bundle?alpha=0.7",
+          "iconUrl": "https://resources.tango.me/banuba-resources/icons/v1/elements/eyebrow/eyebrow_05.png",
+          "browWarp": 1,
+          "browWarpType": 4,
+          "colors": [
+            [
+              0.2,
+              0.1,
+              0.1,
+              1
+            ],
+            [
+              0.33,
+              0.09,
+              0.18,
+              1
+            ],
+            [
+              0.28,
+              0.16,
+              0.08,
+              1
+            ],
+            [
+              0.21,
+              0.05,
+              0.02,
+              1
+            ],
+            [
+              0.31,
+              0.17,
+              0.22,
+              1
+            ],
+            [
+              0.53,
+              0.42,
+              0.2,
+              1
+            ],
+            [
+              0.74,
+              0.67,
+              0.53,
+              1
+            ]
+          ]
+        },
+        {
+          "id": "eyebrow6",
+          "localizeKey": "eyebrow_angled",
+          "defaultValue": "Angled",
+          "value": 0.7,
+          "bundleUrl": "https://resources.tango.me/agoraV2/makeupBundles/mu_style_eyebrow_01.bundle?alpha=0.7",
+          "iconUrl": "https://resources.tango.me/banuba-resources/icons/v1/elements/eyebrow/eyebrow_06.png",
+          "browWarp": 1,
+          "browWarpType": 5,
+          "colors": [
+            [
+              0.2,
+              0.1,
+              0.1,
+              1
+            ],
+            [
+              0.33,
+              0.09,
+              0.18,
+              1
+            ],
+            [
+              0.28,
+              0.16,
+              0.08,
+              1
+            ],
+            [
+              0.21,
+              0.05,
+              0.02,
+              1
+            ],
+            [
+              0.31,
+              0.17,
+              0.22,
+              1
+            ],
+            [
+              0.53,
+              0.42,
+              0.2,
+              1
+            ],
+            [
+              0.74,
+              0.67,
+              0.53,
+              1
+            ]
+          ]
+        },
+        {
+          "id": "eyebrow7",
+          "localizeKey": "eyebrow_full_definition",
+          "defaultValue": "Full Definition",
+          "value": 0.7,
+          "bundleUrl": "https://resources.tango.me/agoraV2/makeupBundles/mu_style_eyebrow_01.bundle?alpha=0.7",
+          "iconUrl": "https://resources.tango.me/banuba-resources/icons/v1/elements/eyebrow/eyebrow_07.png",
+          "browWarp": 1,
+          "browWarpType": 6,
+          "colors": [
+            [
+              0.2,
+              0.1,
+              0.1,
+              1
+            ],
+            [
+              0.33,
+              0.09,
+              0.18,
+              1
+            ],
+            [
+              0.28,
+              0.16,
+              0.08,
+              1
+            ],
+            [
+              0.21,
+              0.05,
+              0.02,
+              1
+            ],
+            [
+              0.31,
+              0.17,
+              0.22,
+              1
+            ],
+            [
+              0.53,
+              0.42,
+              0.2,
+              1
+            ],
+            [
+              0.74,
+              0.67,
+              0.53,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eyeshadow",
+      "iconUrl": "https://resources.tango.me/banuba-resources/icons/v1/elements/section/eyeshadow_section.png",
+      "items": [
+        {
+          "id": "eyeshadow1",
+          "localizeKey": "eyeshadow_nude",
+          "defaultValue": "Nude",
+          "value": 0.7,
+          "bundleUrl": "https://resources.tango.me/agoraV2/makeupBundles/mu_style_eyeshadow_01.bundle?tex=eyeshadow1_1.png",
+          "iconUrl": "https://resources.tango.me/banuba-resources/icons/v1/elements/eyeshadow/eyeshadow_01.png",
+          "colors": [
+            [
+              1,
+              0.43,
+              0.44,
+              1
+            ],
+            [
+              0.88,
+              0.32,
+              0.32,
+              1
+            ],
+            [
+              0.9,
+              0.55,
+              0.36,
+              1
+            ],
+            [
+              0.78,
+              0.24,
+              0.37,
+              1
+            ],
+            [
+              1,
+              0.42,
+              0.49,
+              1
+            ],
+            [
+              0.87,
+              0.67,
+              0,
+              1
+            ],
+            [
+              0.87,
+              0.46,
+              0.75,
+              1
+            ],
+            [
+              0.89,
+              0.62,
+              0.81,
+              1
+            ],
+            [
+              0.93,
+              0.44,
+              0.61,
+              1
+            ],
+            [
+              0.24,
+              0.13,
+              0.53,
+              1
+            ],
+            [
+              0.67,
+              0.39,
+              0.89,
+              1
+            ],
+            [
+              0.1,
+              0.32,
+              0.57,
+              1
+            ],
+            [
+              0.16,
+              0.96,
+              0.0,
+              1
+            ],
+            [
+              0.22,
+              0.23,
+              0.25,
+              1
+            ]
+          ]
+        },
+        {
+          "id": "eyeshadow2",
+          "localizeKey": "eyeshadow_smokey",
+          "defaultValue": "Smokey",
+          "value": 0.7,
+          "bundleUrl": "https://resources.tango.me/agoraV2/makeupBundles/mu_style_eyeshadow_02.bundle?tex=eyeshadow2_1.png",
+          "iconUrl": "https://resources.tango.me/banuba-resources/icons/v1/elements/eyeshadow/eyeshadow_02.png",
+          "colors": [
+            [
+              1,
+              0.72,
+              0.36,
+              1,
+              0.93,
+              0.45,
+              0.25,
+              1
+            ],
+            [
+              0.89,
+              0.61,
+              0.41,
+              1,
+              0.86,
+              0.26,
+              0.07,
+              1
+            ],
+            [
+              0.98,
+              0.75,
+              0.52,
+              1,
+              0.66,
+              0.28,
+              0.23,
+              1
+            ],
+            [
+              1,
+              0.58,
+              0.4,
+              1,
+              0.72,
+              0.38,
+              0.14,
+              1
+            ],
+            [
+              1,
+              0.62,
+              0.55,
+              1,
+              0.56,
+              0.17,
+              0.17,
+              1
+            ]
+          ]
+        },
+        {
+          "id": "eyeshadow3",
+          "localizeKey": "eyeshadow_goldie",
+          "defaultValue": "Goldie",
+          "value": 0.7,
+          "bundleUrl": "https://resources.tango.me/agoraV2/makeupBundles/mu_style_eyeshadow_03.bundle?tex=eyeshadow3_1.png",
+          "iconUrl": "https://resources.tango.me/banuba-resources/icons/v1/elements/eyeshadow/eyeshadow_03.png",
+          "colors": [
+            [
+              1,
+              0.72,
+              0.36,
+              1,
+              0.93,
+              0.45,
+              0.25,
+              1
+            ],
+            [
+              0.89,
+              0.61,
+              0.41,
+              1,
+              0.86,
+              0.26,
+              0.07,
+              1
+            ],
+            [
+              0.98,
+              0.75,
+              0.52,
+              1,
+              0.66,
+              0.28,
+              0.23,
+              1
+            ],
+            [
+              1,
+              0.58,
+              0.4,
+              1,
+              0.72,
+              0.38,
+              0.14,
+              1
+            ],
+            [
+              1,
+              0.62,
+              0.55,
+              1,
+              0.56,
+              0.17,
+              0.17,
+              1
+            ]
+          ]
+        },
+        {
+          "id": "eyeshadow4",
+          "localizeKey": "eyeshadow_cat_eye",
+          "defaultValue": "Cat Eye",
+          "value": 0.7,
+          "bundleUrl": "https://resources.tango.me/agoraV2/makeupBundles/mu_style_eyeshadow_04.bundle?tex=eyeshadow4_1.png",
+          "iconUrl": "https://resources.tango.me/banuba-resources/icons/v1/elements/eyeshadow/eyeshadow_04.png",
+          "colors": [
+            [
+              0.82,
+              0.15,
+              0.24,
+              1,
+              1,
+              0.92,
+              0.74,
+              1
+            ],
+            [
+              0.88,
+              0.32,
+              0.32,
+              1,
+              0.97,
+              0.86,
+              0.78,
+              1
+            ],
+            [
+              0.9,
+              0.55,
+              0.36,
+              1,
+              0.98,
+              0.8,
+              0.76,
+              1
+            ],
+            [
+              0.78,
+              0.24,
+              0.37,
+              1,
+              0.92,
+              0.91,
+              0.84,
+              1
+            ],
+            [
+              1,
+              0.43,
+              0.44,
+              1,
+              0.99,
+              0.78,
+              0.84,
+              1
+            ]
+          ]
+        },
+        {
+          "id": "eyeshadow5",
+          "localizeKey": "eyeshadow_classic",
+          "defaultValue": "Classic",
+          "value": 0.7,
+          "bundleUrl": "https://resources.tango.me/agoraV2/makeupBundles/mu_style_eyeshadow_05.bundle?tex=eyeshadow5_1.png",
+          "iconUrl": "https://resources.tango.me/banuba-resources/icons/v1/elements/eyeshadow/eyeshadow_05.png",
+          "colors": [
+            [
+              1,
+              0.72,
+              0.36,
+              1,
+              1,
+              0.43,
+              0.44,
+              1,
+              0.72,
+              0.38,
+              0.15,
+              1
+            ],
+            [
+              0.89,
+              0.61,
+              0.41,
+              1,
+              0.78,
+              0.24,
+              0.37,
+              1,
+              0.56,
+              0.17,
+              0.17,
+              1
+            ],
+            [
+              0.98,
+              0.75,
+              0.52,
+              1,
+              0.9,
+              0.55,
+              0.36,
+              1,
+              0.93,
+              0.45,
+              0.25,
+              1
+            ],
+            [
+              1,
+              0.58,
+              0.4,
+              1,
+              0.88,
+              0.32,
+              0.32,
+              1,
+              0.66,
+              0.28,
+              0.23,
+              1
+            ],
+            [
+              1,
+              0.62,
+              0.55,
+              1,
+              1,
+              0.42,
+              0.49,
+              1,
+              0.86,
+              0.26,
+              0.07,
+              1
+            ]
+          ]
+        },
+        {
+          "id": "eyeshadow6",
+          "localizeKey": "eyeshadow_glam",
+          "defaultValue": "Glam",
+          "value": 0.7,
+          "bundleUrl": "https://resources.tango.me/agoraV2/makeupBundles/mu_style_eyeshadow_06.bundle?tex=eyeshadow6_1.png",
+          "iconUrl": "https://resources.tango.me/banuba-resources/icons/v1/elements/eyeshadow/eyeshadow_06.png",
+          "colors": [
+            [
+              1,
+              0.43,
+              0.44,
+              1,
+              0.66,
+              0.28,
+              0.23,
+              1,
+              1,
+              0.92,
+              0.74,
+              1
+            ],
+            [
+              0.88,
+              0.32,
+              0.32,
+              1,
+              0.69,
+              0.25,
+              0.25,
+              1,
+              0.98,
+              0.8,
+              0.76,
+              1
+            ],
+            [
+              0.9,
+              0.55,
+              0.36,
+              1,
+              0.72,
+              0.38,
+              0.15,
+              1,
+              0.97,
+              0.86,
+              0.78,
+              1
+            ],
+            [
+              1,
+              0.58,
+              0.4,
+              1,
+              0.56,
+              0.17,
+              0.17,
+              1,
+              0.99,
+              0.78,
+              0.84,
+              1
+            ],
+            [
+              1,
+              0.62,
+              0.55,
+              1,
+              0.86,
+              0.26,
+              0.07,
+              1,
+              0.92,
+              0.91,
+              0.84,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eyelinear",
+      "iconUrl": "https://resources.tango.me/banuba-resources/icons/v1/elements/section/eyeliner_section.png",
+      "items": [
+        {
+          "id": "eyelinear1",
+          "localizeKey": "eyeliner_flick",
+          "defaultValue": "Flick",
+          "value": 0.7,
+          "bundleUrl": "https://resources.tango.me/agoraV2/makeupBundles/mu_style_eyeliner_01.bundle?tex=eyeliner_01.png",
+          "iconUrl": "https://resources.tango.me/banuba-resources/icons/v1/elements/eyeliner/eyeliner_01.png",
+          "colors": [
+            [
+              0.16,
+              0.1,
+              0.1,
+              1
+            ],
+            [
+              0.33,
+              0.09,
+              0.18,
+              1
+            ],
+            [
+              0.28,
+              0.16,
+              0.08,
+              1
+            ],
+            [
+              0.21,
+              0.05,
+              0.02,
+              1
+            ],
+            [
+              0.31,
+              0.17,
+              0.22,
+              1
+            ]
+          ]
+        },
+        {
+          "id": "eyelinear2",
+          "localizeKey": "eyeliner_none",
+          "defaultValue": "None",
+          "value": 0.7,
+          "bundleUrl": "https://resources.tango.me/agoraV2/makeupBundles/mu_style_eyeliner_02.bundle?tex=eyeliner_02.png",
+          "iconUrl": "https://resources.tango.me/banuba-resources/icons/v1/elements/eyeliner/eyeliner_02.png",
+          "colors": [
+            [
+              0.16,
+              0.1,
+              0.1,
+              1
+            ],
+            [
+              0.33,
+              0.09,
+              0.18,
+              1
+            ],
+            [
+              0.28,
+              0.16,
+              0.08,
+              1
+            ],
+            [
+              0.21,
+              0.05,
+              0.02,
+              1
+            ],
+            [
+              0.31,
+              0.17,
+              0.22,
+              1
+            ]
+          ]
+        },
+        {
+          "id": "eyelinear3",
+          "localizeKey": "eyeliner_bold",
+          "defaultValue": "Bold",
+          "value": 0.7,
+          "bundleUrl": "https://resources.tango.me/agoraV2/makeupBundles/mu_style_eyeliner_03.bundle?tex=eyeliner_03.png",
+          "iconUrl": "https://resources.tango.me/banuba-resources/icons/v1/elements/eyeliner/eyeliner_03.png",
+          "colors": [
+            [
+              0.16,
+              0.1,
+              0.1,
+              1
+            ],
+            [
+              0.33,
+              0.09,
+              0.18,
+              1
+            ],
+            [
+              0.28,
+              0.16,
+              0.08,
+              1
+            ],
+            [
+              0.21,
+              0.05,
+              0.02,
+              1
+            ],
+            [
+              0.31,
+              0.17,
+              0.22,
+              1
+            ]
+          ]
+        },
+        {
+          "id": "eyelinear4",
+          "localizeKey": "eyeliner_graphic",
+          "defaultValue": "Graphic",
+          "value": 0.7,
+          "bundleUrl": "https://resources.tango.me/agoraV2/makeupBundles/mu_style_eyeliner_04.bundle?tex=eyeliner_04.png",
+          "iconUrl": "https://resources.tango.me/banuba-resources/icons/v1/elements/eyeliner/eyeliner_04.png",
+          "colors": [
+            [
+              0.16,
+              0.1,
+              0.1,
+              1
+            ],
+            [
+              0.33,
+              0.09,
+              0.18,
+              1
+            ],
+            [
+              0.28,
+              0.16,
+              0.08,
+              1
+            ],
+            [
+              0.21,
+              0.05,
+              0.02,
+              1
+            ],
+            [
+              0.31,
+              0.17,
+              0.22,
+              1
+            ]
+          ]
+        },
+        {
+          "id": "eyelinear5",
+          "localizeKey": "eyeliner_winged",
+          "defaultValue": "Winged",
+          "value": 0.7,
+          "bundleUrl": "https://resources.tango.me/agoraV2/makeupBundles/mu_style_eyeliner_05.bundle?tex=eyeliner_05.png",
+          "iconUrl": "https://resources.tango.me/banuba-resources/icons/v1/elements/eyeliner/eyeliner_05.png",
+          "colors": [
+            [
+              0.16,
+              0.1,
+              0.1,
+              1
+            ],
+            [
+              0.33,
+              0.09,
+              0.18,
+              1
+            ],
+            [
+              0.28,
+              0.16,
+              0.08,
+              1
+            ],
+            [
+              0.21,
+              0.05,
+              0.02,
+              1
+            ],
+            [
+              0.31,
+              0.17,
+              0.22,
+              1
+            ]
+          ]
+        },
+        {
+          "id": "eyelinear6",
+          "localizeKey": "eyeliner_retro",
+          "defaultValue": "Retro",
+          "value": 0.7,
+          "bundleUrl": "https://resources.tango.me/agoraV2/makeupBundles/mu_style_eyeliner_06.bundle?tex=eyeliner_06.png",
+          "iconUrl": "https://resources.tango.me/banuba-resources/icons/v1/elements/eyeliner/eyeliner_06.png",
+          "colors": [
+            [
+              0.16,
+              0.1,
+              0.1,
+              1
+            ],
+            [
+              0.33,
+              0.09,
+              0.18,
+              1
+            ],
+            [
+              0.28,
+              0.16,
+              0.08,
+              1
+            ],
+            [
+              0.21,
+              0.05,
+              0.02,
+              1
+            ],
+            [
+              0.31,
+              0.17,
+              0.22,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eyelash",
+      "iconUrl": "https://resources.tango.me/banuba-resources/icons/v1/elements/section/eyelash_section.png",
+      "items": [
+        {
+          "id": "eyelash1",
+          "localizeKey": "eyelash_natural_curl",
+          "defaultValue": "Natural Curl",
+          "value": 0.7,
+          "bundleUrl": "https://resources.tango.me/agoraV2/makeupBundles/mu_style_eyelash_01.bundle?tex=lashes_1_2.png",
+          "iconUrl": "https://resources.tango.me/banuba-resources/icons/v1/elements/eyelash/eyelash_01.png",
+          "colors": [
+            [
+              0.2,
+              0.1,
+              0.1,
+              1
+            ],
+            [
+              0.33,
+              0.09,
+              0.18,
+              1
+            ],
+            [
+              0.28,
+              0.16,
+              0.08,
+              1
+            ],
+            [
+              0.21,
+              0.05,
+              0.02,
+              1
+            ],
+            [
+              0.31,
+              0.17,
+              0.22,
+              1
+            ]
+          ]
+        },
+        {
+          "id": "eyelash2",
+          "localizeKey": "eyelash_soft_volume",
+          "defaultValue": "Soft Volume",
+          "value": 0.7,
+          "bundleUrl": "https://resources.tango.me/agoraV2/makeupBundles/mu_style_eyelash_02.bundle?tex=lashes_2_2.png",
+          "iconUrl": "https://resources.tango.me/banuba-resources/icons/v1/elements/eyelash/eyelash_02.png",
+          "colors": [
+            [
+              0.2,
+              0.1,
+              0.1,
+              1
+            ],
+            [
+              0.33,
+              0.09,
+              0.18,
+              1
+            ],
+            [
+              0.28,
+              0.16,
+              0.08,
+              1
+            ],
+            [
+              0.21,
+              0.05,
+              0.02,
+              1
+            ],
+            [
+              0.31,
+              0.17,
+              0.22,
+              1
+            ]
+          ]
+        },
+        {
+          "id": "eyelash3",
+          "localizeKey": "eyelash_lifted",
+          "defaultValue": "Lifted",
+          "value": 0.7,
+          "bundleUrl": "https://resources.tango.me/agoraV2/makeupBundles/mu_style_eyelash_03.bundle?tex=lashes_3_2.png",
+          "iconUrl": "https://resources.tango.me/banuba-resources/icons/v1/elements/eyelash/eyelash_03.png",
+          "colors": [
+            [
+              0.2,
+              0.1,
+              0.1,
+              1
+            ],
+            [
+              0.33,
+              0.09,
+              0.18,
+              1
+            ],
+            [
+              0.28,
+              0.16,
+              0.08,
+              1
+            ],
+            [
+              0.21,
+              0.05,
+              0.02,
+              1
+            ],
+            [
+              0.31,
+              0.17,
+              0.22,
+              1
+            ]
+          ]
+        },
+        {
+          "id": "eyelash4",
+          "localizeKey": "eyelash_defined",
+          "defaultValue": "Defined",
+          "value": 0.7,
+          "bundleUrl": "https://resources.tango.me/agoraV2/makeupBundles/mu_style_eyelash_04.bundle?tex=lashes_4_2.png",
+          "iconUrl": "https://resources.tango.me/banuba-resources/icons/v1/elements/eyelash/eyelash_04.png",
+          "colors": [
+            [
+              0.2,
+              0.1,
+              0.1,
+              1
+            ],
+            [
+              0.33,
+              0.09,
+              0.18,
+              1
+            ],
+            [
+              0.28,
+              0.16,
+              0.08,
+              1
+            ],
+            [
+              0.21,
+              0.05,
+              0.02,
+              1
+            ],
+            [
+              0.31,
+              0.17,
+              0.22,
+              1
+            ]
+          ]
+        },
+        {
+          "id": "eyelash5",
+          "localizeKey": "eyelash_doll_eyes",
+          "defaultValue": "Doll Eyes",
+          "value": 0.7,
+          "bundleUrl": "https://resources.tango.me/agoraV2/makeupBundles/mu_style_eyelash_05.bundle?tex=lashes_5_2.png",
+          "iconUrl": "https://resources.tango.me/banuba-resources/icons/v1/elements/eyelash/eyelash_05.png",
+          "colors": [
+            [
+              0.2,
+              0.1,
+              0.1,
+              1
+            ],
+            [
+              0.33,
+              0.09,
+              0.18,
+              1
+            ],
+            [
+              0.28,
+              0.16,
+              0.08,
+              1
+            ],
+            [
+              0.21,
+              0.05,
+              0.02,
+              1
+            ],
+            [
+              0.31,
+              0.17,
+              0.22,
+              1
+            ]
+          ]
+        },
+        {
+          "id": "eyelash6",
+          "localizeKey": "eyelash_full_fan",
+          "defaultValue": "Full Fan",
+          "value": 0.7,
+          "bundleUrl": "https://resources.tango.me/agoraV2/makeupBundles/mu_style_eyelash_06.bundle?tex=lashes_6_2.png",
+          "iconUrl": "https://resources.tango.me/banuba-resources/icons/v1/elements/eyelash/eyelash_06.png",
+          "colors": [
+            [
+              0.2,
+              0.1,
+              0.1,
+              1
+            ],
+            [
+              0.33,
+              0.09,
+              0.18,
+              1
+            ],
+            [
+              0.28,
+              0.16,
+              0.08,
+              1
+            ],
+            [
+              0.21,
+              0.05,
+              0.02,
+              1
+            ],
+            [
+              0.31,
+              0.17,
+              0.22,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "contactlens",
+      "iconUrl": "https://resources.tango.me/banuba-resources/icons/v1/elements/section/lens_section.png",
+      "items": [
+        {
+          "id": "contactlens1",
+          "localizeKey": "contactlens_pure_tone",
+          "defaultValue": "Pure Tone",
+          "value": 0.7,
+          "bundleUrl": "https://resources.tango.me/agoraV2/makeupBundles/mu_style_eyepupil_01.bundle?tex=lenses_1_1.png&alpha=0.2",
+          "iconUrl": "https://resources.tango.me/banuba-resources/icons/v1/elements/lens/lens_01.png",
+          "colors": [
+            [
+              0.33,
+              0.13,
+              0.06,
+              1
+            ],
+            [
+              0.61,
+              0.18,
+              0.25,
+              1
+            ],
+            [
+              0.73,
+              0.51,
+              0.11,
+              1
+            ],
+            [
+              0.13,
+              0.72,
+              0.72,
+              1
+            ],
+            [
+              0.39,
+              0.64,
+              0.43,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              1
+            ],
+            [
+              0.42,
+              0,
+              0.49,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "id": "contactlens3",
+          "localizeKey": "contactlens_golden_glint",
+          "defaultValue": "Golden Glint",
+          "value": 0.7,
+          "bundleUrl": "https://resources.tango.me/agoraV2/makeupBundles/mu_style_eyepupil_03.bundle?tex=lenses_2_1.png&alpha=0.3",
+          "iconUrl": "https://resources.tango.me/banuba-resources/icons/v1/elements/lens/lens_02.png",
+          "colors": [
+            [
+              1,
+              1,
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "id": "contactlens4",
+          "localizeKey": "contactlens_sapphire_ink",
+          "defaultValue": "Sapphire Ink",
+          "value": 0.7,
+          "bundleUrl": "https://resources.tango.me/agoraV2/makeupBundles/mu_style_eyepupil_04.bundle?tex=lenses_3_1.png&alpha=0.3",
+          "iconUrl": "https://resources.tango.me/banuba-resources/icons/v1/elements/lens/lens_03.png",
+          "colors": [
+            [
+              1,
+              1,
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "id": "contactlens5",
+          "localizeKey": "contactlens_warm_glint",
+          "defaultValue": "Warm Glint",
+          "value": 0.7,
+          "bundleUrl": "https://resources.tango.me/agoraV2/makeupBundles/mu_style_eyepupil_05.bundle?tex=lenses_4_1.png&alpha=0.3",
+          "iconUrl": "https://resources.tango.me/banuba-resources/icons/v1/elements/lens/lens_04.png",
+          "colors": [
+            [
+              1,
+              1,
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "id": "contactlens6",
+          "localizeKey": "contactlens_kiwi_pop",
+          "defaultValue": "Kiwi Pop",
+          "value": 0.7,
+          "bundleUrl": "https://resources.tango.me/agoraV2/makeupBundles/mu_style_eyepupil_06.bundle?tex=lenses_5_1.png&alpha=0.3",
+          "iconUrl": "https://resources.tango.me/banuba-resources/icons/v1/elements/lens/lens_05.png",
+          "colors": [
+            [
+              1,
+              1,
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "id": "contactlens7",
+          "localizeKey": "contactlens_silver_mist",
+          "defaultValue": "Silver Mist",
+          "value": 0.7,
+          "bundleUrl": "https://resources.tango.me/agoraV2/makeupBundles/mu_style_eyepupil_07.bundle?tex=lenses_6_1.png&alpha=0.3",
+          "iconUrl": "https://resources.tango.me/banuba-resources/icons/v1/elements/lens/lens_06.png",
+          "colors": [
+            [
+              1,
+              1,
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "id": "contactlens8",
+          "localizeKey": "contactlens_amber_glow",
+          "defaultValue": "Amber Glow",
+          "value": 0.7,
+          "bundleUrl": "https://resources.tango.me/agoraV2/makeupBundles/mu_style_eyepupil_08.bundle?tex=lenses_7_1.png&alpha=0.3",
+          "iconUrl": "https://resources.tango.me/banuba-resources/icons/v1/elements/lens/lens_07.png",
+          "colors": [
+            [
+              1,
+              1,
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "id": "contactlens9",
+          "localizeKey": "contactlens_blue_dew",
+          "defaultValue": "Blue Dew",
+          "value": 0.7,
+          "bundleUrl": "https://resources.tango.me/agoraV2/makeupBundles/mu_style_eyepupil_09.bundle?tex=lenses_8_1.png&alpha=0.3",
+          "iconUrl": "https://resources.tango.me/banuba-resources/icons/v1/elements/lens/lens_08.png",
+          "colors": [
+            [
+              1,
+              1,
+              1,
+              0
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "lightings": [
+    {
+      "id": "tg_studio_light_Daylight-727ea72",
+      "name": "Day Light",
+      "suggestId": "tg_studio_light_Daylight",
+      "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_studio_light_Daylight-727ea72.zip",
+      "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_studio_light_Daylight-727ea72_preview.png"
+    },
+    {
+      "id": "tg_studio_light_Neon_Studio_Lighting-727ea72",
+      "name": "Neon Light",
+      "suggestId": "tg_studio_light_Neon_Studio_Lighting",
+      "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_studio_light_Neon_Studio_Lighting-727ea72.zip",
+      "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_studio_light_Neon_Studio_Lighting-727ea72_preview.png"
+    },
+    {
+      "id": "tg_studio_light_Theatrical_Dramatic-727ea72",
+      "name": "Theatrical Light",
+      "suggestId": "tg_studio_light_Theatrical_Dramatic",
+      "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_studio_light_Theatrical_Dramatic-727ea72.zip",
+      "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_studio_light_Theatrical_Dramatic-727ea72_preview.png"
+    }
+  ],
+  "backgrounds_v2": [
+    {
+      "id": "360",
+      "localizeKey": "backgrounds_category_360",
+      "defaultValue": "360\u00b0",
+      "items": [
+        {
+          "id": "tg_bg360_Aurora_View-ddf9e3f",
+          "name": "Aurora View",
+          "suggestId": "tg_bg360_Aurora_View",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg360_Aurora_View-ddf9e3f.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg360_Aurora_View-ddf9e3f_preview.png"
+        },
+        {
+          "id": "tg_bg360_Sun_Drift-ddf9e3f",
+          "name": "Sun Drift",
+          "suggestId": "tg_bg360_Sun_Drift",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg360_Sun_Drift-ddf9e3f.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg360_Sun_Drift-ddf9e3f_preview.png"
+        },
+        {
+          "id": "tg_bg360_Tropic_Bay-ddf9e3f",
+          "name": "Tropic Bay",
+          "suggestId": "tg_bg360_Tropic_Bay",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg360_Tropic_Bay-ddf9e3f.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg360_Tropic_Bay-ddf9e3f_preview.png"
+        }
+      ]
+    },
+    {
+      "id": "live",
+      "localizeKey": "backgrounds_category_live",
+      "defaultValue": "Live",
+      "items": [
+        {
+          "id": "tg_bg_anim_Rainy_Street-e4b1f8e",
+          "name": "Rainy Street",
+          "suggestId": "tg_bg_anim_Rainy_Street",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_anim_Rainy_Street-e4b1f8e.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_anim_Rainy_Street-e4b1f8e_preview.png"
+        }
+      ]
+    },
+    {
+      "id": "glow",
+      "localizeKey": "backgrounds_category_glow",
+      "defaultValue": "Glow",
+      "items": [
+        {
+          "id": "tg_bg_glow_Cosmic_Light-53d2f69",
+          "name": "Cosmic Light",
+          "suggestId": "tg_bg_glow_Cosmic_Light",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_glow_Cosmic_Light-53d2f69.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_glow_Cosmic_Light-53d2f69_preview.png"
+        },
+        {
+          "id": "tg_bg_glow_Divin_Aura-53d2f69",
+          "name": "Divin Aura",
+          "suggestId": "tg_bg_glow_Divin_Aura",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_glow_Divin_Aura-53d2f69.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_glow_Divin_Aura-53d2f69_preview.png"
+        }
+      ]
+    },
+    {
+      "id": "patterns",
+      "localizeKey": "backgrounds_category_patterns",
+      "defaultValue": "Patterns",
+      "items": [
+        {
+          "id": "tg_bg_BG_Cherry_Pop-e4b1f8e",
+          "name": "Cherry Pop",
+          "suggestId": "tg_bg_BG_Cherry_Pop",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Cherry_Pop-e4b1f8e.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Cherry_Pop-e4b1f8e_preview.png"
+        },
+        {
+          "id": "tg_bg_BG_Love_Clouds-e4b1f8e",
+          "name": "Love Clouds",
+          "suggestId": "tg_bg_BG_Love_Clouds",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Love_Clouds-e4b1f8e.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Love_Clouds-e4b1f8e_preview.png"
+        },
+        {
+          "id": "tg_bg_BG_Luminous_Love-e4b1f8e",
+          "name": "Luminous Love",
+          "suggestId": "tg_bg_BG_Luminous_Love",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Luminous_Love-e4b1f8e.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Luminous_Love-e4b1f8e_preview.png"
+        },
+        {
+          "id": "tg_bg_BG_Neon_Clouds-e4b1f8e",
+          "name": "Neon Clouds",
+          "suggestId": "tg_bg_BG_Neon_Clouds",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Neon_Clouds-e4b1f8e.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Neon_Clouds-e4b1f8e_preview.png"
+        },
+        {
+          "id": "tg_bg_BG_Neon_Sweethearts-e4b1f8e",
+          "name": "Neon Sweet",
+          "suggestId": "tg_bg_BG_Neon_Sweethearts",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Neon_Sweethearts-e4b1f8e.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Neon_Sweethearts-e4b1f8e_preview.png"
+        },
+        {
+          "id": "tg_bg_BG_Strawberry_Fields-e4b1f8e",
+          "name": "Strawberry",
+          "suggestId": "tg_bg_BG_Strawberry_Fields",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Strawberry_Fields-e4b1f8e.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Strawberry_Fields-e4b1f8e_preview.png"
+        }
+      ]
+    },
+    {
+      "id": "blur",
+      "localizeKey": "backgrounds_category_blur",
+      "defaultValue": "Blur",
+      "items": [
+        {
+          "id": "tg_bg_blur-533b908",
+          "name": "Blur",
+          "suggestId": "tg_bg_blur",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_blur-533b908.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_blur-533b908_preview.png"
+        },
+        {
+          "id": "tg_bg_Rain-9491a6f",
+          "name": "Rainy Blur",
+          "suggestId": "tg_bg_Rain",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_Rain-9491a6f.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_Rain-9491a6f_preview.png"
+        }
+      ]
+    },
+    {
+      "id": "tango_style",
+      "localizeKey": "backgrounds_category_tango_style",
+      "defaultValue": "Tango style",
+      "items": [
+        {
+          "id": "tg_bg_BG_Neon_Room-e4b1f8e",
+          "name": "Neon Room",
+          "suggestId": "tg_bg_BG_Neon_Room",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Neon_Room-e4b1f8e.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Neon_Room-e4b1f8e_preview.png"
+        },
+        {
+          "id": "tg_bg_BG_Neon_Pattern-e4b1f8e",
+          "name": "Neon Pattern",
+          "suggestId": "tg_bg_BG_Neon_Pattern",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Neon_Pattern-e4b1f8e.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Neon_Pattern-e4b1f8e_preview.png"
+        },
+        {
+          "id": "tg_bg_BG_Rhythm-e4b1f8e",
+          "name": "Rhythm",
+          "suggestId": "tg_bg_BG_Rhythm",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Rhythm-e4b1f8e.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Rhythm-e4b1f8e_preview.png"
+        },
+        {
+          "id": "tg_bg_BG_Rhythm_Pattern-e4b1f8e",
+          "name": "Rhythm Pattern",
+          "suggestId": "tg_bg_BG_Rhythm_Pattern",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Rhythm_Pattern-e4b1f8e.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Rhythm_Pattern-e4b1f8e_preview.png"
+        },
+        {
+          "id": "tg_bg_BG_Golden_Pattern-e4b1f8e",
+          "name": "Golden Pattern",
+          "suggestId": "tg_bg_BG_Golden_Pattern",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Golden_Pattern-e4b1f8e.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Golden_Pattern-e4b1f8e_preview.png"
+        },
+        {
+          "id": "tg_bg_BG_Pink_Kiss-e4b1f8e",
+          "name": "Pink Kiss",
+          "suggestId": "tg_bg_BG_Pink_Kiss",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Pink_Kiss-e4b1f8e.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Pink_Kiss-e4b1f8e_preview.png"
+        },
+        {
+          "id": "tg_bg_BG_Comics_Kiss-e4b1f8e",
+          "name": "Comics Kiss",
+          "suggestId": "tg_bg_BG_Comics_Kiss",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Comics_Kiss-e4b1f8e.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Comics_Kiss-e4b1f8e_preview.png"
+        },
+        {
+          "id": "tg_bg_BG_Stage_Lights-e4b1f8e",
+          "name": "Stage Lights",
+          "suggestId": "tg_bg_BG_Stage_Lights",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Stage_Lights-e4b1f8e.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Stage_Lights-e4b1f8e_preview.png"
+        },
+        {
+          "id": "tg_bg_BG_Cloud_Swirls-e4b1f8e",
+          "name": "Cloud Swirls",
+          "suggestId": "tg_bg_BG_Cloud_Swirls",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Cloud_Swirls-e4b1f8e.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Cloud_Swirls-e4b1f8e_preview.png"
+        },
+        {
+          "id": "tg_bg_BG_Pink_Swirls-e4b1f8e",
+          "name": "Pink Swirls",
+          "suggestId": "tg_bg_BG_Pink_Swirls",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Pink_Swirls-e4b1f8e.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Pink_Swirls-e4b1f8e_preview.png"
+        }
+      ]
+    },
+    {
+      "id": "anime",
+      "localizeKey": "backgrounds_category_anime",
+      "defaultValue": "Anime",
+      "items": [
+        {
+          "id": "tg_bg_BG_Japanese_Spring-e4b1f8e",
+          "name": "Japan Spring",
+          "suggestId": "tg_bg_BG_Japanese_Spring",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Japanese_Spring-e4b1f8e.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Japanese_Spring-e4b1f8e_preview.png"
+        },
+        {
+          "id": "tg_bg_BG_Sakura_Bloom-e4b1f8e",
+          "name": "Sakura Bloom",
+          "suggestId": "tg_bg_BG_Sakura_Bloom",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Sakura_Bloom-e4b1f8e.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Sakura_Bloom-e4b1f8e_preview.png"
+        },
+        {
+          "id": "tg_bg_BG_City_Sunset-e4b1f8e",
+          "name": "City Sunset",
+          "suggestId": "tg_bg_BG_City_Sunset",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_City_Sunset-e4b1f8e.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_City_Sunset-e4b1f8e_preview.png"
+        },
+        {
+          "id": "tg_bg_BG_Lakeside_House-e4b1f8e",
+          "name": "Lakeside House",
+          "suggestId": "tg_bg_BG_Lakeside_House",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Lakeside_House-e4b1f8e.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Lakeside_House-e4b1f8e_preview.png"
+        },
+        {
+          "id": "tg_bg_BG_Ocean_Sunset-e4b1f8e",
+          "name": "Ocean Sunset",
+          "suggestId": "tg_bg_BG_Ocean_Sunset",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Ocean_Sunset-e4b1f8e.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Ocean_Sunset-e4b1f8e_preview.png"
+        },
+        {
+          "id": "tg_bg_BG_Meadow-e4b1f8e",
+          "name": "Meadow",
+          "suggestId": "tg_bg_BG_Meadow",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Meadow-e4b1f8e.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Meadow-e4b1f8e_preview.png"
+        }
+      ]
+    },
+    {
+      "id": "animal_print",
+      "localizeKey": "backgrounds_category_animal_print",
+      "defaultValue": "Animal Print",
+      "items": [
+        {
+          "id": "tg_bg_BG_Leopard_Print-e4b1f8e",
+          "name": "Leopard Print",
+          "suggestId": "tg_bg_BG_Leopard_Print",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Leopard_Print-e4b1f8e.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Leopard_Print-e4b1f8e_preview.png"
+        },
+        {
+          "id": "tg_bg_BG_Cartoonish_Leopard-e4b1f8e",
+          "name": "Cartoonish Leopard",
+          "suggestId": "tg_bg_BG_Cartoonish_Leopard",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Cartoonish_Leopard-e4b1f8e.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Cartoonish_Leopard-e4b1f8e_preview.png"
+        },
+        {
+          "id": "tg_bg_BG_Snake_Skin-e4b1f8e",
+          "name": "Snake Skin",
+          "suggestId": "tg_bg_BG_Snake_Skin",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Snake_Skin-e4b1f8e.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Snake_Skin-e4b1f8e_preview.png"
+        },
+        {
+          "id": "tg_bg_BG_Blue_Zebra-e4b1f8e",
+          "name": "Blue Zebra",
+          "suggestId": "tg_bg_BG_Blue_Zebra",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Blue_Zebra-e4b1f8e.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Blue_Zebra-e4b1f8e_preview.png"
+        },
+        {
+          "id": "tg_bg_BG_Animal_Love-e4b1f8e",
+          "name": "Animal Love",
+          "suggestId": "tg_bg_BG_Animal_Love",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Animal_Love-e4b1f8e.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Animal_Love-e4b1f8e_preview.png"
+        }
+      ]
+    },
+    {
+      "id": "nature",
+      "localizeKey": "backgrounds_category_nature",
+      "defaultValue": "Nature",
+      "items": [
+        {
+          "id": "tg_bg_BG_Desert-e4b1f8e",
+          "name": "Desert",
+          "suggestId": "tg_bg_BG_Desert",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Desert-e4b1f8e.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Desert-e4b1f8e_preview.png"
+        },
+        {
+          "id": "tg_bg_BG_Forest-e4b1f8e",
+          "name": "Forest",
+          "suggestId": "tg_bg_BG_Forest",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Forest-e4b1f8e.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Forest-e4b1f8e_preview.png"
+        },
+        {
+          "id": "tg_bg_BG_Sea-e4b1f8e",
+          "name": "Sea",
+          "suggestId": "tg_bg_BG_Sea",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Sea-e4b1f8e.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Sea-e4b1f8e_preview.png"
+        },
+        {
+          "id": "tg_bg_BG_Grove-e4b1f8e",
+          "name": "Grove",
+          "suggestId": "tg_bg_BG_Grove",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Grove-e4b1f8e.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Grove-e4b1f8e_preview.png"
+        },
+        {
+          "id": "tg_bg_BG_Jungle-e4b1f8e",
+          "name": "Jungle",
+          "suggestId": "tg_bg_BG_Jungle",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Jungle-e4b1f8e.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Jungle-e4b1f8e_preview.png"
+        }
+      ]
+    },
+    {
+      "id": "scenery",
+      "localizeKey": "backgrounds_category_scenery",
+      "defaultValue": "Scenery",
+      "items": [
+        {
+          "id": "tg_bg_BG_Outdoor_Tropical_Shower-e4b1f8e",
+          "name": "Outdoor Tropical Shower",
+          "suggestId": "tg_bg_BG_Outdoor_Tropical_Shower",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Outdoor_Tropical_Shower-e4b1f8e.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Outdoor_Tropical_Shower-e4b1f8e_preview.png"
+        },
+        {
+          "id": "tg_bg_BG_Sunset_Beach-e4b1f8e",
+          "name": "Sunset Beach",
+          "suggestId": "tg_bg_BG_Sunset_Beach",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Sunset_Beach-e4b1f8e.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Sunset_Beach-e4b1f8e_preview.png"
+        }
+      ]
+    },
+    {
+      "id": "rooms",
+      "localizeKey": "backgrounds_category_rooms",
+      "defaultValue": "Rooms",
+      "items": [
+        {
+          "id": "tg_bg_BG_Hanging_Chair-e4b1f8e",
+          "name": "Hanging Chair",
+          "suggestId": "tg_bg_BG_Hanging_Chair",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Hanging_Chair-e4b1f8e.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Hanging_Chair-e4b1f8e_preview.png"
+        },
+        {
+          "id": "tg_bg_BG_Blue_Armchair-e4b1f8e",
+          "name": "Blue Armchair",
+          "suggestId": "tg_bg_BG_Blue_Armchair",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Blue_Armchair-e4b1f8e.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Blue_Armchair-e4b1f8e_preview.png"
+        },
+        {
+          "id": "tg_bg_BG_White_Canopy-e4b1f8e",
+          "name": "White Canopy",
+          "suggestId": "tg_bg_BG_White_Canopy",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_White_Canopy-e4b1f8e.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_White_Canopy-e4b1f8e_preview.png"
+        },
+        {
+          "id": "tg_bg_BG_Lavender_Bedroom-e4b1f8e",
+          "name": "Lavender Bedroom",
+          "suggestId": "tg_bg_BG_Lavender_Bedroom",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Lavender_Bedroom-e4b1f8e.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Lavender_Bedroom-e4b1f8e_preview.png"
+        },
+        {
+          "id": "tg_bg_BG_Wardrobe-e4b1f8e",
+          "name": "Wardrobe",
+          "suggestId": "tg_bg_BG_Wardrobe",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Wardrobe-e4b1f8e.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Wardrobe-e4b1f8e_preview.png"
+        },
+        {
+          "id": "tg_bg_BG_Balcony_with_Sea_View-e4b1f8e",
+          "name": "Balcony with Sea View",
+          "suggestId": "tg_bg_BG_Balcony_with_Sea_View",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Balcony_with_Sea_View-e4b1f8e.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Balcony_with_Sea_View-e4b1f8e_preview.png"
+        },
+        {
+          "id": "tg_bg_BG_Canopy_Bed_Interior-e4b1f8e",
+          "name": "Canopy Bed Interior",
+          "suggestId": "tg_bg_BG_Canopy_Bed_Interior",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Canopy_Bed_Interior-e4b1f8e.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Canopy_Bed_Interior-e4b1f8e_preview.png"
+        },
+        {
+          "id": "tg_bg_BG_Dimly_Lit_Bedroom-e4b1f8e",
+          "name": "Dimly Lit Bedroom",
+          "suggestId": "tg_bg_BG_Dimly_Lit_Bedroom",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Dimly_Lit_Bedroom-e4b1f8e.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Dimly_Lit_Bedroom-e4b1f8e_preview.png"
+        },
+        {
+          "id": "tg_bg_BG_Gothic_Interior-e4b1f8e",
+          "name": "Gothic Interior",
+          "suggestId": "tg_bg_BG_Gothic_Interior",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Gothic_Interior-e4b1f8e.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Gothic_Interior-e4b1f8e_preview.png"
+        },
+        {
+          "id": "tg_bg_BG_Loft_with_Fireplace-e4b1f8e",
+          "name": "Loft with Fireplace",
+          "suggestId": "tg_bg_BG_Loft_with_Fireplace",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Loft_with_Fireplace-e4b1f8e.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Loft_with_Fireplace-e4b1f8e_preview.png"
+        },
+        {
+          "id": "tg_bg_BG_Lounge_with_Lingerie-e4b1f8e",
+          "name": "Lounge with Lingerie",
+          "suggestId": "tg_bg_BG_Lounge_with_Lingerie",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Lounge_with_Lingerie-e4b1f8e.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Lounge_with_Lingerie-e4b1f8e_preview.png"
+        },
+        {
+          "id": "tg_bg_BG_Luxurious_Bathroom-e4b1f8e",
+          "name": "Luxurious Bathroom",
+          "suggestId": "tg_bg_BG_Luxurious_Bathroom",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Luxurious_Bathroom-e4b1f8e.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Luxurious_Bathroom-e4b1f8e_preview.png"
+        },
+        {
+          "id": "tg_bg_BG_Neon_Lounge-e4b1f8e",
+          "name": "Neon Lounge",
+          "suggestId": "tg_bg_BG_Neon_Lounge",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Neon_Lounge-e4b1f8e.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Neon_Lounge-e4b1f8e_preview.png"
+        },
+        {
+          "id": "tg_bg_BG_Pastel_Floral_Background-e4b1f8e",
+          "name": "Pastel Floral Background",
+          "suggestId": "tg_bg_BG_Pastel_Floral_Background",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Pastel_Floral_Background-e4b1f8e.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Pastel_Floral_Background-e4b1f8e_preview.png"
+        },
+        {
+          "id": "tg_bg_BG_Romantic_Velvet_Corner-e4b1f8e",
+          "name": "Romantic Velvet Corner",
+          "suggestId": "tg_bg_BG_Romantic_Velvet_Corner",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Romantic_Velvet_Corner-e4b1f8e.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Romantic_Velvet_Corner-e4b1f8e_preview.png"
+        },
+        {
+          "id": "tg_bg_BG_Room_with_Large_Mirror-e4b1f8e",
+          "name": "Room with Large Mirror",
+          "suggestId": "tg_bg_BG_Room_with_Large_Mirror",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Room_with_Large_Mirror-e4b1f8e.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Room_with_Large_Mirror-e4b1f8e_preview.png"
+        },
+        {
+          "id": "tg_bg_BG_Satin_Bed_with_Rose_Petals-e4b1f8e",
+          "name": "Satin Bed with Rose Petals",
+          "suggestId": "tg_bg_BG_Satin_Bed_with_Rose_Petals",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Satin_Bed_with_Rose_Petals-e4b1f8e.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/tg_bg_BG_Satin_Bed_with_Rose_Petals-e4b1f8e_preview.png"
+        }
+      ]
+    }
+  ],
+  "makeup_looks_v2": [
+    {
+      "id": "looks",
+      "iconUrl": "https://resources.tango.me/banuba-resources/icons/v1/elements/section/look_section.png",
+      "items": [
+        {
+          "id": "Classic-727ea72",
+          "localizeKey": "look_category_classic",
+          "defaultValue": "Classic",
+          "items": [
+            {
+              "id": "RomanticPink",
+              "colors": [
+                0.78,
+                0.42,
+                0.5,
+                1.0,
+                0.91,
+                0.64,
+                0.64,
+                1.0,
+                0.98,
+                0.85,
+                0.87,
+                1.0,
+                0.824,
+                0.412,
+                0.596,
+                1.0
+              ]
+            },
+            {
+              "id": "FreshPeach",
+              "colors": [
+                1.0,
+                0.63,
+                0.48,
+                1.0,
+                1.0,
+                0.85,
+                0.73,
+                1.0,
+                1.0,
+                0.9,
+                0.71,
+                1.0,
+                1.0,
+                0.5,
+                0.31,
+                1.0
+              ]
+            },
+            {
+              "id": "ModernMuse",
+              "colors": [
+                0.0,
+                0.0,
+                0.02,
+                1.0,
+                0.6,
+                0.37,
+                0.34,
+                1.0,
+                0.4,
+                0.28,
+                0.25,
+                1.0,
+                0.78,
+                0.36,
+                0.44,
+                1.0
+              ]
+            }
+          ],
+          "suggestId": "Classic",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/Classic-727ea72.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/Classic-727ea72_preview.png"
+        },
+        {
+          "id": "Bright-727ea72",
+          "localizeKey": "look_category_bright",
+          "defaultValue": "Bright",
+          "items": [
+            {
+              "id": "PinkAccent",
+              "colors": [
+                0.76,
+                0.55,
+                0.58,
+                1.0,
+                0.99,
+                0.35,
+                0.39,
+                1.0,
+                0.57,
+                0.33,
+                0.7,
+                1.0,
+                0.91,
+                0.351,
+                0.39,
+                1.0
+              ]
+            },
+            {
+              "id": "DesertSunset",
+              "colors": [
+                0.96,
+                0.55,
+                0.71,
+                1.0,
+                0.86,
+                0.33,
+                0.13,
+                1.0,
+                0.57,
+                0.33,
+                0.7,
+                1.0,
+                0.91,
+                0.45,
+                0.39,
+                1.0
+              ]
+            },
+            {
+              "id": "SweetNectar",
+              "colors": [
+                0.57,
+                0.29,
+                0.53,
+                1.0,
+                0.87,
+                0.48,
+                0.6,
+                1.0,
+                0.84,
+                0.43,
+                0.17,
+                1.0,
+                0.86,
+                0.39,
+                0.66,
+                1.0
+              ]
+            }
+          ],
+          "suggestId": "Bright",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/Bright-727ea72.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/Bright-727ea72_preview.png"
+        },
+        {
+          "id": "Extravagant-727ea72",
+          "localizeKey": "look_category_extravagant",
+          "defaultValue": "Extravagant",
+          "items": [
+            {
+              "id": "SunnyDay",
+              "colors": [
+                0.57,
+                0.29,
+                0.53,
+                1.0,
+                0.2,
+                0.64,
+                0.88,
+                1.0,
+                0.93,
+                0.82,
+                0.11,
+                1.0,
+                0.86,
+                0.59,
+                0.66,
+                1.0
+              ]
+            },
+            {
+              "id": "TropicalCoctail",
+              "colors": [
+                0.73,
+                0.27,
+                0.4,
+                1.0,
+                0.79,
+                0.95,
+                0.19,
+                1.0,
+                0.65,
+                0.29,
+                0.27,
+                1.0,
+                0.86,
+                0.39,
+                0.46,
+                1.0
+              ]
+            },
+            {
+              "id": "PetalsOfDreams",
+              "colors": [
+                0.96,
+                0.54,
+                0.86,
+                1.0,
+                0.96,
+                0.93,
+                0.33,
+                1.0,
+                0.86,
+                0.33,
+                0.13,
+                1.0,
+                0.98,
+                0.5,
+                0.53,
+                1.0
+              ]
+            }
+          ],
+          "suggestId": "Extravagant",
+          "bundleUrl": "https://resources.tango.me/banuba-resources/effects/Extravagant-727ea72.zip",
+          "iconUrl": "https://resources.tango.me/banuba-resources/effects/Extravagant-727ea72_preview.png"
+        }
+      ]
+    }
+  ],
+  "autobeauty": [
+    {
+      "id": "auto_beauty",
+      "iconUrl": "https://resources.tango.me/banuba-resources/icons/beauty_type_auto.png"
+    }
+  ]
+}

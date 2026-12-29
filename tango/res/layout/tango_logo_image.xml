@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/tangLogoImage" android:layout_width="wrap_content" android:layout_height="@dimen/registration_cloud_logo_height" android:layout_marginTop="@dimen/registration_cloud_logo_margin_top" android:contentDescription="@null" app:layout_constraintEnd_toStartOf="@id/tangLogoLabelImage" app:layout_constraintHorizontal_chainStyle="packed" app:layout_constraintStart_toStartOf="@id/startGuideline" app:layout_constraintTop_toTopOf="parent" app:srcCompat="@drawable/ic_tango_logo" />
+    <ImageView android:id="@id/tangLogoLabelImage" android:layout_width="wrap_content" android:layout_height="wrap_content" android:contentDescription="@null" android:layout_marginStart="@dimen/margin_2dp" app:layout_constraintBottom_toBottomOf="@id/tangLogoImage" app:layout_constraintEnd_toEndOf="@id/endGuideline" app:layout_constraintStart_toEndOf="@id/tangLogoImage" app:layout_constraintTop_toTopOf="@id/tangLogoImage" app:srcCompat="@drawable/ic_tango_logo_text" app:tint="?colorPrimary" />
+</merge>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/tcnn_root" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:gravity="end|center" android:id="@id/tcnn_hide_text" android:background="@color/color_white_shader_24" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@string/tcnn_hide" android:paddingStart="28.0dip" android:paddingEnd="28.0dip" style="@style/Tcnn_Hide" />
+    <ImageView android:layout_gravity="end|center" android:id="@id/tcnn_hide_icon" android:background="@drawable/tcnn_swipe_delete_button_bg" android:padding="@dimen/margin_4dp" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="@dimen/margin_32dp" app:srcCompat="@drawable/ic_delete_white" style="@style/Tcnn_Hide" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/tcnn_recycler" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margin_4dp" android:layout_marginBottom="@dimen/margin_4dp" />
+</FrameLayout>

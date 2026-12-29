@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:height="@dimen/radiobutton_small_size" android:width="@dimen/radiobutton_small_size">
+        <shape android:shape="oval">
+            <stroke android:width="@dimen/radiobutton_ring_thickness" android:color="@color/color_white_shader_24" />
+        </shape>
+    </item>
+</layer-list>

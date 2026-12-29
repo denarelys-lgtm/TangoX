@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/carouselItemRoot" android:layout_width="wrap_content" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.button.MaterialButton android:layout_gravity="center" android:id="@id/textLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lines="1" android:shadowColor="#47000000" android:shadowDx="0.0" android:shadowDy="0.0" android:shadowRadius="8.0" style="@style/LargeButton.Tertiary.Global" />
+    <com.google.android.material.button.MaterialButton android:textColor="@color/color_label_cta" android:layout_gravity="center" android:id="@id/actionButton" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lines="1" android:paddingStart="32.0dip" android:paddingEnd="32.0dip" app:icon="@drawable/ic_stream_btn" app:iconGravity="textStart" app:iconPadding="8.0dip" app:iconSize="24.0dip" app:iconTint="@color/color_label_cta" style="@style/LargeButton.Primary" />
+</FrameLayout>

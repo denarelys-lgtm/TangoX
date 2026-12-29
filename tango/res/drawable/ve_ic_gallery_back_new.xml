@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@drawable/ve_ic_gallery_arrow_back" android:state_activated="false" />
+    <item android:drawable="@drawable/ve_ic_gallery_cross_white" />
+</selector>

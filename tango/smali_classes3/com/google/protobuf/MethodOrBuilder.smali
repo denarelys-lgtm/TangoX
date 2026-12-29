@@ -1,0 +1,61 @@
+.class public interface abstract Lcom/google/protobuf/MethodOrBuilder;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lzwu;
+
+
+# virtual methods
+.method public abstract synthetic getDefaultInstanceForType()Lcom/google/protobuf/MessageLite;
+.end method
+
+.method public abstract getName()Ljava/lang/String;
+.end method
+
+.method public abstract getNameBytes()Lbl5;
+.end method
+
+.method public abstract getOptions(I)Lcom/google/protobuf/Option;
+.end method
+
+.method public abstract getOptionsCount()I
+.end method
+
+.method public abstract getOptionsList()Ljava/util/List;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/util/List<",
+            "Lcom/google/protobuf/Option;",
+            ">;"
+        }
+    .end annotation
+.end method
+
+.method public abstract getRequestStreaming()Z
+.end method
+
+.method public abstract getRequestTypeUrl()Ljava/lang/String;
+.end method
+
+.method public abstract getRequestTypeUrlBytes()Lbl5;
+.end method
+
+.method public abstract getResponseStreaming()Z
+.end method
+
+.method public abstract getResponseTypeUrl()Ljava/lang/String;
+.end method
+
+.method public abstract getResponseTypeUrlBytes()Lbl5;
+.end method
+
+.method public abstract getSyntax()Leja0;
+.end method
+
+.method public abstract getSyntaxValue()I
+.end method
+
+.method public abstract synthetic isInitialized()Z
+.end method

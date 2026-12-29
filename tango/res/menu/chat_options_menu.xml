@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:icon="@drawable/ai_summary_flat_stroke" android:id="@id/aiSummary" android:title="@string/ai_summary_v3_title" app:showAsAction="never" />
+    <item android:icon="@drawable/ic_icon_attach_new" android:id="@id/mediaLibrary" android:title="@string/chat_media" app:showAsAction="never" />
+    <item android:icon="@drawable/ic_tab_profile" android:id="@id/viewProfile" android:title="@string/nc_action_view_profile" app:showAsAction="never" />
+    <item android:icon="@drawable/ic_share_32dp" android:id="@id/shareProfile" android:title="@string/profile_menu_share" app:showAsAction="never" />
+    <item android:icon="@drawable/ic_payment_services_32" android:id="@id/transferCoins" android:title="@string/transfer_coins" app:showAsAction="never" />
+    <item android:icon="@drawable/ic_volume_off_black" android:id="@id/muteChat" android:title="@string/chat_list_menu_mute" app:showAsAction="never" />
+    <item android:icon="@drawable/ic_delete_black" android:id="@id/deleteChat" android:title="@string/chat_list_delete_chat" app:showAsAction="never" />
+    <item android:icon="@drawable/ic_option_report" android:id="@id/reportUser" android:title="@string/report_user" app:showAsAction="never" />
+    <item android:icon="@drawable/ic_block_user" android:id="@id/blockUser" android:title="@string/block" app:showAsAction="never" />
+</menu>

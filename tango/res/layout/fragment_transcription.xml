@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="8.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:layout_gravity="top" android:orientation="horizontal" android:id="@id/local_transcription" android:background="@drawable/captions_bg" android:padding="@dimen/margin_8dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.facebook.drawee.view.SimpleDraweeView android:id="@id/local_avatar" android:layout_width="24.0dip" android:layout_height="24.0dip" app:placeholderImage="@drawable/ic_avatar_placeholder_with_bg_light" app:placeholderImageScaleType="fitXY" app:roundAsCircle="true" />
+        <TextView android:textColor="@color/color_global_white" android:gravity="bottom" android:id="@id/local_transcription_message" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="225.0dip" android:maxLines="2" android:layout_marginStart="8.0dip" style="@style/Paragraph2" />
+    </LinearLayout>
+    <LinearLayout android:layout_gravity="top" android:orientation="horizontal" android:id="@id/remote_transcription" android:background="@drawable/captions_bg" android:padding="@dimen/margin_8dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margin_2dp">
+        <com.facebook.drawee.view.SimpleDraweeView android:id="@id/remote_avatar" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginEnd="8.0dip" app:placeholderImage="@drawable/ic_avatar_placeholder_with_bg_light" app:placeholderImageScaleType="centerCrop" app:roundAsCircle="true" />
+        <ProgressBar android:id="@id/progress_loading" android:padding="2.0dip" android:visibility="gone" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginEnd="@dimen/margin_8dp" android:indeterminateTint="@color/color_global_white" />
+        <TextView android:textColor="@color/color_global_white" android:gravity="bottom" android:id="@id/remote_transcription_message" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="225.0dip" android:maxLines="2" style="@style/Paragraph2" />
+    </LinearLayout>
+</LinearLayout>

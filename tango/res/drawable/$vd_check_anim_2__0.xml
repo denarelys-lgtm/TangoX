@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:name="check_icon_1" android:height="32.0dip" android:width="32.0dip" android:viewportWidth="32.0" android:viewportHeight="32.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:name="3" android:fillColor="#ffffffff" android:pathData="M 14.672 21.421 C 14.98 21.698 15.007 22.172 14.73 22.48 L 14.713 22.5 C 14.436 22.809 13.962 22.835 13.654 22.559 C 13.345 22.283 13.319 21.808 13.595 21.5 L 13.613 21.48 C 13.889 21.171 14.363 21.145 14.672 21.421 Z" android:strokeWidth="1.0" android:fillAlpha="0.0" android:fillType="evenOdd" />
+    <path android:name="1" android:fillColor="#ffffffff" android:pathData="M 7.468 15.36 C 7.76 15.066 8.235 15.065 8.528 15.357 L 8.589 15.417 C 8.883 15.709 8.885 16.184 8.593 16.478 C 8.301 16.772 7.826 16.773 7.532 16.482 L 7.472 16.421 C 7.178 16.129 7.176 15.654 7.468 15.36 Z" android:strokeWidth="1.0" android:fillType="evenOdd" />
+</vector>

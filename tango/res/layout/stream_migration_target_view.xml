@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:tag="layout/stream_migration_target_view_0" android:background="@drawable/bg_stream_migration_target" android:paddingTop="@dimen/margin_16dp" android:paddingBottom="@dimen/margin_16dp" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/margin_8dp" android:paddingEnd="@dimen/margin_8dp" android:layout_marginStart="@dimen/margin_8dp" android:layout_marginEnd="@dimen/margin_8dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textColor="@color/color_primary_stream_migration" android:id="@id/title" android:tag="binding_1" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/Headline4" />
+    <TextView android:textColor="?colorSecondary" android:id="@id/viewersCountText" android:tag="binding_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" style="@style/MiscMini" />
+    <ImageView android:id="@id/viewersIcon" android:tag="binding_3" android:layout_width="24.0dip" android:layout_height="24.0dip" app:tint="?globalSilver" />
+    <TextView android:textColor="?colorSecondary" android:id="@id/moderationKind" android:tag="binding_4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" style="@style/MiscMini" />
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <ImageView android:id="@id/moderationIcon1" android:tag="binding_5" android:layout_width="24.0dip" android:layout_height="24.0dip" app:tint="?globalSilver" />
+        <TextView android:textColor="?colorSecondary" android:tag="binding_6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="+" />
+        <ImageView android:id="@id/moderationIcon2" android:tag="binding_7" android:layout_width="24.0dip" android:layout_height="24.0dip" app:tint="?globalSilver" />
+    </LinearLayout>
+</LinearLayout>

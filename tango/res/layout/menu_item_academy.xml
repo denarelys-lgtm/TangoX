@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="start|center" android:orientation="horizontal" android:tag="layout/menu_item_academy_0" style="@style/ProfileMenuItemLayout"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/academyIcon" android:layout_width="32.0dip" android:layout_height="32.0dip" android:src="@drawable/academy_stroke" app:tint="?colorPrimary" />
+    <TextView android:textAppearance="@style/Paragraph1" android:textColor="?colorPrimary" android:id="@id/academyTitle" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/pref_academy" android:layout_weight="1.0" android:layout_marginStart="@dimen/margin_16dp" />
+    <ImageView android:id="@id/academy_new_badge" android:tag="binding_1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_gift_badge_new_v2" android:layout_marginStart="@dimen/margin_16dp" />
+</LinearLayout>

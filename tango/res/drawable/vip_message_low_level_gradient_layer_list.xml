@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@id/backgroundGradient" android:drawable="@drawable/vip_message_bg" />
+    <item android:id="@id/foregroundGradient" android:drawable="@drawable/vip_live_conversation_message_fg" />
+</layer-list>

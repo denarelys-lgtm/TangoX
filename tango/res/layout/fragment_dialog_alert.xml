@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/alertParentView" style="?alertParentViewStyle"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:id="@id/alertTitleText" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="?alertTitleTextStyle" />
+    <TextView android:id="@id/alertDescriptionText" android:layout_marginTop="16.0dip" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/alertTitleText" style="?alertDescriptionTextStyle" />
+    <androidx.constraintlayout.widget.Guideline android:orientation="vertical" android:id="@id/midGuideline" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintGuide_percent="0.5" />
+    <TextView android:id="@id/alertNegativeButton" android:layout_marginTop="24.0dip" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/midGuideline" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/alertDescriptionText" style="?alertNegativeBtnStyle" />
+    <TextView android:id="@id/alertPositiveButton" android:layout_marginTop="24.0dip" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toEndOf="@id/midGuideline" app:layout_constraintTop_toBottomOf="@id/alertDescriptionText" style="?alertPositiveBtnStyle" />
+    <TextView android:id="@id/alertOkayButton" android:visibility="gone" android:layout_marginTop="24.0dip" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintHorizontal_bias="0.0" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/alertDescriptionText" app:layout_constraintVertical_bias="1.0" style="?alertPositiveBtnStyle" />
+</androidx.constraintlayout.widget.ConstraintLayout>

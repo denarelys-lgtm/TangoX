@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<me.tango.widget.wheel.WheelSectorView android:id="@id/sectorContainer" android:layout_width="wrap_content" android:layout_height="wrap_content" app:evenSectorColor="@color/color_black_shader_64" app:sectorRotation="0" app:winEndColor="@color/color_lucky_wheel_win_end" app:winStartColor="@color/color_lucky_wheel_win_start"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/margin_20dp">
+        <ImageView android:layout_width="@dimen/margin_24dp" android:layout_height="@dimen/margin_24dp" android:src="@drawable/ic_snake_pit" />
+        <ImageView android:id="@id/textCoinsAmountImageView" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/LuckyWheelSegmentText" />
+        <ImageView android:id="@id/textSnakePitImageView" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </LinearLayout>
+</me.tango.widget.wheel.WheelSectorView>

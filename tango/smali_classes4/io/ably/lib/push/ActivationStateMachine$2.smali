@@ -1,0 +1,113 @@
+.class Lio/ably/lib/push/ActivationStateMachine$2;
+.super Landroid/content/BroadcastReceiver;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lio/ably/lib/push/ActivationStateMachine;->invokeCustomDeregistration(Lio/ably/lib/rest/DeviceDetails;)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = null
+.end annotation
+
+
+# instance fields
+.field final synthetic this$0:Lio/ably/lib/push/ActivationStateMachine;
+
+.field final synthetic val$device:Lio/ably/lib/rest/DeviceDetails;
+
+
+# direct methods
+.method public constructor <init>(Lio/ably/lib/push/ActivationStateMachine;Lio/ably/lib/rest/DeviceDetails;)V
+    .locals 0
+
+    iput-object p1, p0, Lio/ably/lib/push/ActivationStateMachine$2;->this$0:Lio/ably/lib/push/ActivationStateMachine;
+
+    iput-object p2, p0, Lio/ably/lib/push/ActivationStateMachine$2;->val$device:Lio/ably/lib/rest/DeviceDetails;
+
+    invoke-direct {p0}, Landroid/content/BroadcastReceiver;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public onReceive(Landroid/content/Context;Landroid/content/Intent;)V
+    .locals 3
+
+    invoke-static {p2}, Lio/ably/lib/util/IntentUtils;->getErrorInfo(Landroid/content/Intent;)Lio/ably/lib/types/ErrorInfo;
+
+    move-result-object p1
+
+    iget-object p2, p0, Lio/ably/lib/push/ActivationStateMachine$2;->val$device:Lio/ably/lib/rest/DeviceDetails;
+
+    const-string v0, "AblyActivation"
+
+    if-nez p1, :cond_0
+
+    new-instance p1, Ljava/lang/StringBuilder;
+
+    const-string v1, "custom deregistration for "
+
+    invoke-direct {p1, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget-object p2, p2, Lio/ably/lib/rest/DeviceDetails;->id:Ljava/lang/String;
+
+    invoke-virtual {p1, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-static {v0, p1}, Lio/ably/lib/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    iget-object p0, p0, Lio/ably/lib/push/ActivationStateMachine$2;->this$0:Lio/ably/lib/push/ActivationStateMachine;
+
+    new-instance p1, Lio/ably/lib/push/ActivationStateMachine$Deregistered;
+
+    invoke-direct {p1}, Lio/ably/lib/push/ActivationStateMachine$Deregistered;-><init>()V
+
+    invoke-virtual {p0, p1}, Lio/ably/lib/push/ActivationStateMachine;->handleEvent(Lio/ably/lib/push/ActivationStateMachine$Event;)Z
+
+    return-void
+
+    :cond_0
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    const-string v2, "error from custom deregisterer for "
+
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget-object p2, p2, Lio/ably/lib/rest/DeviceDetails;->id:Ljava/lang/String;
+
+    invoke-virtual {v1, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string p2, ": "
+
+    invoke-virtual {v1, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p1}, Lio/ably/lib/types/ErrorInfo;->toString()Ljava/lang/String;
+
+    move-result-object p2
+
+    invoke-virtual {v1, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p2
+
+    invoke-static {v0, p2}, Lio/ably/lib/util/Log;->e(Ljava/lang/String;Ljava/lang/String;)I
+
+    iget-object p0, p0, Lio/ably/lib/push/ActivationStateMachine$2;->this$0:Lio/ably/lib/push/ActivationStateMachine;
+
+    new-instance p2, Lio/ably/lib/push/ActivationStateMachine$DeregistrationFailed;
+
+    invoke-direct {p2, p1}, Lio/ably/lib/push/ActivationStateMachine$DeregistrationFailed;-><init>(Lio/ably/lib/types/ErrorInfo;)V
+
+    invoke-virtual {p0, p2}, Lio/ably/lib/push/ActivationStateMachine;->handleEvent(Lio/ably/lib/push/ActivationStateMachine$Event;)Z
+
+    return-void
+.end method

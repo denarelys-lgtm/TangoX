@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView android:id="@id/card" android:layout_width="wrap_content" android:layout_height="wrap_content" app:cardCornerRadius="?buttons_round" app:cardElevation="0.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/linear_layout" android:layout_width="wrap_content" android:layout_height="40.0dip" android:paddingHorizontal="@dimen/margin_12dp">
+        <ImageView android:id="@id/leading" android:visibility="gone" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginEnd="@dimen/margin_4dp" />
+        <TextView android:id="@id/label" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/head_head_xs" />
+        <TextView android:id="@id/counter" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/margin_4dp" style="@style/head_head_xs" />
+        <ImageView android:id="@id/trailing" android:visibility="gone" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginStart="@dimen/margin_4dp" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

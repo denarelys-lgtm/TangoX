@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:tag="layout/item_feed_list_preview_0" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <me.tango.widget.card.OutlineClipCardView android:id="@id/live_preview_container" android:clipChildren="true" android:layout_width="65.0dip" android:layout_height="92.0dip" android:foreground="@drawable/bg_stroke_rounded_12" android:elevation="0.0dip" app:cardCornerRadius="@dimen/margin_12dp" app:cardElevation="0.0dip" app:cardUseCompatPadding="false" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent">
+        <me.tango.feed.presentation.view.MinimalisticExoPlayerView android:id="@id/preview_player" android:tag="binding_1" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" app:player_layout_id="@layout/simple_exoplayer_view" app:resize_mode="fixed_width" app:surface_type="texture_view" app:use_controller="false" />
+        <FrameLayout android:id="@id/preview_player_tango_container" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <com.facebook.drawee.view.SimpleDraweeView android:id="@id/nsfw_cover" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <TextView android:textColor="@color/color_global_white" android:layout_gravity="center" android:id="@id/nsfw_label" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/nsfw" style="@style/Headline5" />
+    </me.tango.widget.card.OutlineClipCardView>
+    <View android:id="@id/preview_live_status" android:background="@drawable/ic_live_badge" android:layout_width="@dimen/item_feed_list_header_live_badge_width" android:layout_height="18.0dip" app:layout_constraintBottom_toTopOf="@id/live_preview_container" app:layout_constraintEnd_toEndOf="@id/live_preview_container" app:layout_constraintStart_toStartOf="@id/live_preview_container" app:layout_constraintTop_toTopOf="@id/live_preview_container" />
+</androidx.constraintlayout.widget.ConstraintLayout>

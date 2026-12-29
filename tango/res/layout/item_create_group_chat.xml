@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.button.MaterialButton android:ellipsize="end" android:id="@id/button_create_group_chat" android:tag="layout/item_create_group_chat_0" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/item_create_group_chat_margin" android:text="@string/сreate_group_chat" android:maxLines="2" app:icon="@drawable/ic_users_bold" app:iconGravity="textStart" app:iconPadding="@dimen/item_create_group_chat_icon_padding" app:iconSize="@dimen/item_create_group_chat_icon_size" app:iconTint="?colorPrimary" style="@style/LargeButton.Secondary"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />

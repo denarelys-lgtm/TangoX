@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:tag="layout/item_live_notifications_switch_all_0" android:paddingTop="@dimen/margin_8dp" android:paddingBottom="@dimen/margin_8dp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/margin_16dp" android:paddingEnd="@dimen/margin_16dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:id="@id/switchAllBox" android:tag="binding_1" android:layout_width="0.0dip" android:layout_height="wrap_content" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <TextView android:id="@id/switchAllText" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/notifications_settings_live_broadcast_switch_all" android:layout_weight="1.0" style="@style/NotifierName" />
+        <androidx.appcompat.widget.SwitchCompat android:id="@id/switchAllEnable" android:tag="binding_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:thumb="@drawable/notification_switch_thumb" android:layout_marginStart="@dimen/margin_24dp" app:track="@drawable/notification_switch_track" />
+    </LinearLayout>
+    <View android:id="@id/switchAllSeparator" android:background="?colorStroke" android:layout_width="0.0dip" android:layout_height="1.0dip" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/switchAllBox" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/selection_background" android:background="@drawable/selected_gift_bg" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/giftItemRoot" android:layout_width="fill_parent" android:layout_height="@dimen/gift_drawer_item_height" android:minWidth="@dimen/gift_drawer_min_width" android:layout_marginVertical="6.0dip">
+        <me.tango.gift_drawer.CropCornerFrameLayout android:id="@id/gift_image_container" android:padding="@dimen/margin_4dp" android:layout_width="@dimen/gift_drawer_item_image_size" android:layout_height="@dimen/gift_drawer_item_image_size" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+            <me.tango.android.biganimation.view.BigAnimationView android:id="@id/gift_animated_image" android:layout_width="fill_parent" android:layout_height="fill_parent" app:viewPort="parent" />
+            <com.facebook.drawee.view.SimpleDraweeView android:id="@id/gift_image" android:layout_width="fill_parent" android:layout_height="fill_parent" app:actualImageScaleType="fitCenter" app:placeholderImage="@drawable/ic_gift_32_fill_yes_tetriary" />
+            <ImageView android:layout_gravity="end|center|top" android:id="@id/gift_badge" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:contentDescription="@null" />
+        </me.tango.gift_drawer.CropCornerFrameLayout>
+        <ImageView android:id="@id/selection_sign" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginTop="-2.0dip" android:src="@drawable/ic_minus_circle" android:layout_marginStart="-4.0dip" app:layout_constraintStart_toStartOf="@id/gift_image_container" app:layout_constraintTop_toTopOf="@id/gift_image_container" />
+        <ImageView android:id="@id/gift_collected_checkbox" android:visibility="invisible" android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/ic_check_filled" app:layout_constraintBottom_toBottomOf="@id/gift_image_container" app:layout_constraintEnd_toEndOf="@id/gift_image_container" app:tint="?label_primary_active" />
+        <include android:id="@id/price" layout="@layout/live_gift_price_text" />
+        <me.tango.gift.combo.view.ComboView android:id="@id/comboView" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginHorizontal="@dimen/margin_4dp" app:combo_source="drawer" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <ImageView android:id="@id/selection_check" android:visibility="invisible" android:layout_width="@dimen/checkbox_medium_size" android:layout_height="@dimen/checkbox_medium_size" android:src="@drawable/checkbox_default_active_medium" android:layout_marginEnd="@dimen/margin_4dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</FrameLayout>

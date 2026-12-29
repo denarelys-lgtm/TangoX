@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<me.tango.widget.shimmer.AppShimmerFrameLayout android:id="@id/shimmerLayout" android:layout_width="fill_parent" android:layout_height="wrap_content" app:shimmer_auto_start="true" app:shimmer_base_color="?stroke_secondary_active" app:shimmer_colored="true" app:shimmer_highlight_color="?surface_tertiary_active"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:layout_gravity="center_vertical" android:id="@id/category" android:background="@drawable/bg_rounded_white_8dp" android:layout_width="80.0dip" android:layout_height="wrap_content" android:layout_marginBottom="2.0dip" android:backgroundTint="?surface_tertiary_active" android:layout_marginHorizontal="@dimen/margin_16dp" style="@style/TextAppearance_GiftDrawer.CategoryHeader" />
+</me.tango.widget.shimmer.AppShimmerFrameLayout>

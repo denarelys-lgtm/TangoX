@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:paddingTop="12.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:paddingTop="16.0dip" android:paddingBottom="8.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingHorizontal="16.0dip" app:layout_constraintTop_toTopOf="parent">
+        <include android:id="@id/offer" layout="@layout/item_offer" />
+    </FrameLayout>
+    <me.tango.widget.shimmer.AppShimmerFrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <androidx.constraintlayout.widget.ConstraintLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <View android:id="@id/icon_1" android:background="@drawable/shape_provider_shimmer" android:layout_width="48.0dip" android:layout_height="48.0dip" android:layout_marginTop="16.0dip" android:layout_marginStart="16.0dip" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+            <View android:id="@id/icon_2" android:background="@drawable/shape_provider_shimmer" android:layout_width="48.0dip" android:layout_height="48.0dip" android:layout_marginTop="16.0dip" android:layout_marginStart="16.0dip" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/icon_1" />
+            <View android:id="@id/title_1" android:background="@drawable/shape_provider_shimmer" android:layout_width="94.0dip" android:layout_height="16.0dip" android:layout_marginStart="16.0dip" app:layout_constraintBottom_toTopOf="@id/title_1" app:layout_constraintStart_toEndOf="@id/icon_1" app:layout_constraintTop_toTopOf="@id/icon_1" />
+            <View android:id="@id/subtitle_1" android:background="@drawable/shape_provider_shimmer" android:layout_width="94.0dip" android:layout_height="16.0dip" android:layout_marginStart="16.0dip" app:layout_constraintBottom_toBottomOf="@id/icon_1" app:layout_constraintStart_toEndOf="@id/icon_1" app:layout_constraintTop_toBottomOf="@id/title_1" />
+            <View android:id="@id/title_2" android:background="@drawable/shape_provider_shimmer" android:layout_width="94.0dip" android:layout_height="16.0dip" android:layout_marginStart="16.0dip" app:layout_constraintBottom_toTopOf="@id/title_2" app:layout_constraintStart_toEndOf="@id/icon_2" app:layout_constraintTop_toTopOf="@id/icon_2" />
+            <View android:id="@id/subtitle_2" android:background="@drawable/shape_provider_shimmer" android:layout_width="94.0dip" android:layout_height="16.0dip" android:layout_marginStart="16.0dip" app:layout_constraintBottom_toBottomOf="@id/icon_2" app:layout_constraintStart_toEndOf="@id/icon_2" app:layout_constraintTop_toBottomOf="@id/title_2" />
+            <View android:background="@drawable/shape_provider_shimmer" android:layout_width="fill_parent" android:layout_height="48.0dip" android:layout_margin="16.0dip" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintTop_toBottomOf="@id/icon_2" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </me.tango.widget.shimmer.AppShimmerFrameLayout>
+</LinearLayout>

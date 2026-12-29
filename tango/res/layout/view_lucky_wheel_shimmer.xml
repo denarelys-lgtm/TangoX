@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.recyclerview.widget.RecyclerView android:layout_gravity="center" android:id="@id/rv_wheel" android:background="?backgroundDrawable" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <ImageView android:layout_gravity="center" android:id="@id/wheel_ring" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/margin_12dp" android:src="@drawable/ic_simple_wheel_circle" />
+    <ImageView android:layout_gravity="center" android:id="@id/centralDot" android:layout_width="10.0dip" android:layout_height="10.0dip" android:src="@drawable/ic_simple_wheel_center" android:layout_centerInParent="true" app:tint="@color/color_white_shader_48" />
+    <ImageView android:layout_gravity="center_horizontal" android:id="@id/img_arrow" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="18.0dip" android:src="@drawable/ic_simple_wheel_arrow" android:contentDescription="@null" />
+</merge>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.appcompat.widget.AppCompatImageView android:id="@id/waitDialogImageView" android:background="@null" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" android:contentDescription="@null" />
+    <com.banuba.sdk.core.ui.widget.blur.BlurView android:id="@id/waitDialogBlurView" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <com.banuba.sdk.core.ui.widget.ThrobberView android:layout_gravity="center" android:layout_width="44.0dip" android:layout_height="44.0dip" android:layout_marginTop="16.0dip" style="?throbberViewStyle" />
+</merge>

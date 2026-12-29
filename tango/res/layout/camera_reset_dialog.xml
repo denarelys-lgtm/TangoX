@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/alertParentView" style="?alertParentViewStyle"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:id="@id/alertTitleText" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="?resetDialogTitleTextStyle" />
+    <TextView android:id="@id/alertDescriptionText" android:layout_marginTop="24.0dip" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/alertTitleText" style="?resetDialogDescriptionTextStyle" />
+    <androidx.constraintlayout.widget.Guideline android:orientation="vertical" android:id="@id/leftGuideline" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintGuide_percent="0.01" />
+    <androidx.constraintlayout.widget.Guideline android:orientation="vertical" android:id="@id/rightGuideline" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintGuide_percent="0.99" />
+    <TextView android:id="@id/alertResetButton" android:layout_marginTop="24.0dip" app:layout_constraintEnd_toStartOf="@id/rightGuideline" app:layout_constraintStart_toEndOf="@id/leftGuideline" app:layout_constraintTop_toBottomOf="@id/alertDescriptionText" style="?alertDeleteBtnStyle" />
+    <TextView android:id="@id/alertStartOverButton" android:layout_marginTop="16.0dip" app:layout_constraintEnd_toStartOf="@id/rightGuideline" app:layout_constraintStart_toEndOf="@id/leftGuideline" app:layout_constraintTop_toBottomOf="@id/alertResetButton" style="?alertNegativeVerticalBtnStyle" />
+    <TextView android:id="@id/alertCancelButton" android:layout_marginTop="16.0dip" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/rightGuideline" app:layout_constraintStart_toEndOf="@id/leftGuideline" app:layout_constraintTop_toBottomOf="@id/alertStartOverButton" style="?alertPositiveVerticalBtnStyle" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:icon="@drawable/ic_done_black" android:id="@id/pop_up_read_all" android:title="@string/mark_as_read" app:iconTint="?colorPrimary" app:showAsAction="never" />
+    <item android:icon="@drawable/ic_delete_black" android:id="@id/pop_up_delete" android:title="@string/tc_media_delete" app:iconTint="?colorPrimary" app:showAsAction="never" />
+</menu>

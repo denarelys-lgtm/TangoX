@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center_horizontal" android:id="@id/icon" android:layout_width="64.0dip" android:layout_height="64.0dip" android:layout_marginTop="?padding_vertical_sections" android:layout_marginBottom="?gap_vertical_sections" app:tint="?label_primary_active" />
+    <TextView android:textColor="?label_primary_active" android:gravity="center" android:id="@id/header_text" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="4.0dip" style="@style/head_head_m" />
+    <TextView android:textColor="?label_primary_active" android:gravity="center" android:id="@id/description_text" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/paragraph_body_m" />
+    <Space android:id="@id/space_before_button" android:layout_width="fill_parent" android:layout_height="?padding_vertical_sections" />
+    <me.tango.widget.button.TangoButton android:layout_gravity="center_horizontal" android:id="@id/action_button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="?gap_vertical_sections" android:minWidth="200.0dip" app:buttonType="secondary" app:size="medium" />
+</merge>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingHorizontal="@dimen/margin_16dp" android:paddingVertical="@dimen/margin_8dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/avatar" android:background="@drawable/bg_shimmer_circle" android:layout_width="@dimen/user_avatar_size_area_48dp" android:layout_height="@dimen/user_avatar_size_area_48dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <View android:id="@id/title" android:background="@drawable/bg_shimmer_item_rounded" android:layout_width="130.0dip" android:layout_height="16.0dip" android:layout_marginStart="@dimen/margin_16dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toEndOf="@id/avatar" app:layout_constraintTop_toTopOf="parent" />
+    <View android:id="@id/reactions" android:background="@drawable/bg_shimmer_item_rounded" android:layout_width="22.0dip" android:layout_height="16.0dip" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

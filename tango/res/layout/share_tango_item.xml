@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:tag="layout/share_tango_item_0" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <me.tango.vip.ui.presentation.avatar.UserAvatarView android:layout_gravity="center" android:id="@id/imgAavatar" android:tag="binding_1" android:layout_width="64.0dip" android:layout_height="64.0dip" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:placeholderImageScaleType="fitCenter" app:userAvatarSize="avatarSize48dp" />
+    <androidx.appcompat.widget.AppCompatTextView android:ellipsize="end" android:gravity="center" android:tag="binding_2" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margin_8dp" android:maxLines="2" app:layout_constraintEnd_toEndOf="@id/imgAavatar" app:layout_constraintStart_toStartOf="@id/imgAavatar" app:layout_constraintTop_toBottomOf="@id/imgAavatar" style="@style/SharingSmallWhite" />
+</androidx.constraintlayout.widget.ConstraintLayout>

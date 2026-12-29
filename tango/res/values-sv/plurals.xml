@@ -1,0 +1,283 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="account_temporary_expiration_days">
+        <item quantity="other">"Du kommer sluta vara avstängd 
+ om %d dagar"</item>
+        <item quantity="one">"Du kommer sluta vara avstängd 
+ om 1 dag"</item>
+    </plurals>
+    <plurals name="add_media_packs_plural">
+        <item quantity="other">Lägg till %1$d innehållspaket</item>
+        <item quantity="one">Lägg till %1$d innehållspaket</item>
+    </plurals>
+    <plurals name="attach_media_button_text">
+        <item quantity="other">Bifoga %1$d filer</item>
+        <item quantity="one">Bifoga %1$d fil</item>
+    </plurals>
+    <plurals name="bc_challenges_goal_diamonds_plural">
+        <item quantity="other">%d diamanter</item>
+        <item quantity="one">%d diamant</item>
+    </plurals>
+    <plurals name="bc_challenges_goal_followers_plural">
+        <item quantity="other">%d följare</item>
+        <item quantity="one">%d följare</item>
+    </plurals>
+    <plurals name="bc_challenges_goal_viewers_plural">
+        <item quantity="other">%d tittare</item>
+        <item quantity="one">%d tittare</item>
+    </plurals>
+    <plurals name="bell_notifications_new_followers">
+        <item quantity="other">%s Följare</item>
+        <item quantity="one">%s Följare</item>
+    </plurals>
+    <plurals name="bell_notifications_new_gifts_in_posts">
+        <item quantity="other">%s Gåvor i inlägg</item>
+        <item quantity="one">%s Gåva i inlägg</item>
+    </plurals>
+    <plurals name="bell_notifications_new_subscribers">
+        <item quantity="other">%s Prenumeranter</item>
+        <item quantity="one">%s Prenumerant</item>
+    </plurals>
+    <plurals name="blocked_countries_hint_toast">
+        <item quantity="other">Du kan välja upp till %1$d länder</item>
+        <item quantity="one">Du kan välja upp till %1$d land</item>
+    </plurals>
+    <plurals name="blocked_countries_success_days_toast">
+        <item quantity="other">Dolda länder uppdaterade. Du kan ändra detta igen om %1$d dagar.</item>
+        <item quantity="one">Dolda länder uppdaterade. Du kan ändra detta igen om %1$d dag.</item>
+    </plurals>
+    <plurals name="blocked_countries_success_hours_toast">
+        <item quantity="other">Dolda länder uppdaterade. Du kan ändra detta igen om om %1$d timmar.</item>
+        <item quantity="one">Dolda länder uppdaterade. Du kan ändra detta igen om %1$d timma.</item>
+    </plurals>
+    <plurals name="chat_cues_photo_count_label">
+        <item quantity="other">%s BILDER</item>
+        <item quantity="one">%s BILD</item>
+    </plurals>
+    <plurals name="chat_cues_video_count_label">
+        <item quantity="other">%s VIDEOR</item>
+        <item quantity="one">%s VIDEO</item>
+    </plurals>
+    <plurals name="comment_count">
+        <item quantity="other">%s Kommentarer</item>
+        <item quantity="one">%s Kommentar</item>
+    </plurals>
+    <plurals name="content_pack_image">
+        <item quantity="other">%d BILDER</item>
+        <item quantity="one">%d BILD</item>
+    </plurals>
+    <plurals name="content_pack_select_all_max_reached_toast_plural">
+        <item quantity="other">Du kan välja upp till %1$d innehållspaket</item>
+        <item quantity="one">Du kan välja upp till %1$d innehållspaket</item>
+    </plurals>
+    <plurals name="content_pack_video">
+        <item quantity="other">%d VIDEOR</item>
+        <item quantity="one">%d VIDEO</item>
+    </plurals>
+    <plurals name="creator_statistics_thumbnail_pic_count">
+        <item quantity="other">%1$d bilder</item>
+        <item quantity="one">%1$d bild</item>
+    </plurals>
+    <plurals name="creator_statistics_thumbnail_videos_count">
+        <item quantity="other">%1$d videor</item>
+        <item quantity="one">%1$d video</item>
+    </plurals>
+    <plurals name="custom_gift_create_magic_subtitle">
+        <item quantity="other">%1$s generationer kvar</item>
+        <item quantity="one">%1$s generation kvar</item>
+    </plurals>
+    <plurals name="custom_gifts_confirm_video_subtitle">
+        <item quantity="other">"Din video överskrider längdgränsen.
+Endast de första %s sekunderna kommer att användas."</item>
+        <item quantity="one">"Din video överskrider längdgränsen.
+Endast den första %s sekunden kommer att användas."</item>
+    </plurals>
+    <plurals name="custom_gifts_guidelines_info_duration_limit">
+        <item quantity="other">Gåvan kan vara upp till &lt;b>%s sekunder&lt;/b></item>
+        <item quantity="one">Gåvan kan vara upp till &lt;b>%s sekund&lt;/b></item>
+    </plurals>
+    <plurals name="custom_gifts_guidelines_info_monthly_limit">
+        <item quantity="other">[%1$s]/[%2$s] månadsgåvor kvar]]&gt;</item>
+        <item quantity="one">[%1$s]/[%2$s] månadsgåva kvar]]&gt;</item>
+    </plurals>
+    <plurals name="dating_invite_dater_coupons_title">
+        <item quantity="other">Mynt garanteras under de första %1$d minuterna!</item>
+        <item quantity="one">Mynt garanteras under den första %1$d minuten!</item>
+    </plurals>
+    <plurals name="duration_days_plural">
+        <item quantity="other">%d dagar</item>
+        <item quantity="one">%d dag</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="other">%d timmar</item>
+        <item quantity="one">%d timme</item>
+    </plurals>
+    <plurals name="duration_hours_plural">
+        <item quantity="other">%d timmar</item>
+        <item quantity="one">%d timme</item>
+    </plurals>
+    <plurals name="duration_minutes">
+        <item quantity="other">%d minuter</item>
+        <item quantity="one">%d minut</item>
+    </plurals>
+    <plurals name="duration_minutes_plural">
+        <item quantity="other">%d minuter</item>
+        <item quantity="one">%d minut</item>
+    </plurals>
+    <plurals name="duration_seconds_plural">
+        <item quantity="other">%d sekunder</item>
+        <item quantity="one">%d sekund</item>
+    </plurals>
+    <plurals name="err_gallery_limit_selected">
+        <item quantity="other">filer</item>
+        <item quantity="one">fil</item>
+    </plurals>
+    <plurals name="exo_controls_fastforward_by_amount_description">
+        <item quantity="other">Spola framåt %d sekunder</item>
+        <item quantity="one">Spola framåt %d sekund</item>
+    </plurals>
+    <plurals name="exo_controls_rewind_by_amount_description">
+        <item quantity="other">Spola tillbaka %d sekunder</item>
+        <item quantity="one">Spola tillbaka %d sekund</item>
+    </plurals>
+    <plurals name="followed_by_your_friends">
+        <item quantity="other">Följs av dina %1$d vänner</item>
+        <item quantity="one">Följs av din %1$d vän</item>
+    </plurals>
+    <plurals name="follower_title">
+        <item quantity="other">Följare</item>
+        <item quantity="one">Efterföljare</item>
+    </plurals>
+    <plurals name="following_title">
+        <item quantity="other">Följande</item>
+        <item quantity="one">Följande</item>
+    </plurals>
+    <plurals name="gallery_choose_at_least">
+        <item quantity="other">Välj minst %1$d filer</item>
+        <item quantity="one">Välj minst %1$d fil</item>
+    </plurals>
+    <plurals name="hm_archived_moments_count">
+        <item quantity="other">Du har %1$s ögonblick till i arkivet</item>
+        <item quantity="one">Du har %1$s mer ögonblick i arkivet</item>
+    </plurals>
+    <plurals name="invite_and_earn_gifters_share_subtitle">
+        <item quantity="other">Få %1$d%% i Diamanter på det som en ny Gåvogivare du bjuder in till Tango spenderar under %2$d månader.</item>
+        <item quantity="one">Få %1$d%% i Diamanter på det som en ny Gåvogivare du bjuder in till Tango spenderar under %2$d månad.</item>
+    </plurals>
+    <plurals name="invite_and_earn_pitch">
+        <item quantity="other">Bjud in gåvogivare och tjäna %1$d%% i diamanter från deras utgifter under %2$d månader.</item>
+        <item quantity="one">Bjud in gåvogivare och tjäna %1$d%% i diamanter från deras utgifter under %2$d månad.</item>
+    </plurals>
+    <plurals name="language_preferences_minimum_limit">
+        <item quantity="other">Min. %d språk</item>
+        <item quantity="one">Min. %d språk</item>
+    </plurals>
+    <plurals name="like_count">
+        <item quantity="other">%s Gillar</item>
+        <item quantity="one">%s Gilla</item>
+    </plurals>
+    <plurals name="max_media_size_label_plural">
+        <item quantity="other">Välj %d Files Maximum</item>
+        <item quantity="one">Välj %d File Maximum</item>
+    </plurals>
+    <plurals name="max_pinned_chat_count_message_plural">
+        <item quantity="other">Du kan fästa upp till %d chattar</item>
+        <item quantity="one">Du kan bara fästa %d chatt</item>
+    </plurals>
+    <plurals name="members_label_plural">
+        <item quantity="other">%s Medlemmar</item>
+        <item quantity="one">%s Medlem</item>
+    </plurals>
+    <plurals name="months_ago">
+        <item quantity="other">%1$d Månader</item>
+        <item quantity="one">%1$d Månad</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d nya aviseringar</item>
+        <item quantity="one">%d ny avisering</item>
+    </plurals>
+    <plurals name="nickname_limitation_cooldown_days">
+        <item quantity="other">Du kan ändra ditt smeknamn igen om %1$d dagar</item>
+        <item quantity="one">Du kan ändra ditt smeknamn igen om %1$d dag</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_to_join">
+        <item quantity="other">att gå med 1:1 · %s Mynt</item>
+        <item quantity="one">för att gå med 1:1 · %s Mynt</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_to_start">
+        <item quantity="other">för att starta 1:1 · %s Mynt</item>
+        <item quantity="one">för att starta 1:1 · %s Mynt</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_waiting">
+        <item quantity="other">Väntar på · %s mynt</item>
+        <item quantity="one">Väntar på · %s mynt</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_waiting_for_creator">
+        <item quantity="other">väntar på Skapare · %s Mynt</item>
+        <item quantity="one">väntar på Skapare · %s Mynt</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_waiting_for_gifter">
+        <item quantity="other">väntar på Gåvogivare · %s Mynt</item>
+        <item quantity="one">väntar på Gåvogivare · %s Mynt</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_your_move">
+        <item quantity="other">Din tur! · %s Mynt</item>
+        <item quantity="one">Din tur! · %s Mynt</item>
+    </plurals>
+    <plurals name="referrals_invite_creators_subtitle">
+        <item quantity="other">Få %1$d%%💎 av Referred Creators uttag i %2$d månader</item>
+        <item quantity="one">Få %1$d%%💎 av Referred Creators uttag i %2$d månad</item>
+    </plurals>
+    <plurals name="referrals_invite_supporters_subtitle">
+        <item quantity="other">Få %1$d%%💎 av hänvisade supporters köp i %2$d månader</item>
+        <item quantity="one">Få %1$d%%💎 av hänvisade supporters köp för %2$d månad</item>
+    </plurals>
+    <plurals name="referrals_v5_new_plural">
+        <item quantity="other">%d NYA</item>
+        <item quantity="one">%d NY</item>
+    </plurals>
+    <plurals name="select_countries_plural">
+        <item quantity="other">Välj minst %1$d länder</item>
+        <item quantity="one">Välj minst %1$d land</item>
+    </plurals>
+    <plurals name="send_n_messages_plural">
+        <item quantity="other">Skicka %1$d meddelanden</item>
+        <item quantity="one">Skicka %1$d meddelande</item>
+    </plurals>
+    <plurals name="social_games_lucky_tickets_winners">
+        <item quantity="other">%1$d vinnare kommer att meddelas inom max %2$d dagar</item>
+        <item quantity="one">%1$d vinnare kommer att meddelas inom max %2$d dag</item>
+    </plurals>
+    <plurals name="start_premium_exclusive_fans">
+        <item quantity="other">+%1$d Exklusiva fans</item>
+        <item quantity="one">+%1$d Exklusiv fläkt</item>
+    </plurals>
+    <plurals name="start_premium_invite_limitation">
+        <item quantity="other">Du kan bjuda in upp till %1$d personer till Premium</item>
+        <item quantity="one">Du kan bjuda in %1$d person till Premium</item>
+    </plurals>
+    <plurals name="tc_message_select_actionbar_title_selected">
+        <item quantity="other">%d har valts</item>
+        <item quantity="one">%d har valts</item>
+    </plurals>
+    <plurals name="vip_lounge_x_crowns_required_message">
+        <item quantity="other">kronor krävs</item>
+        <item quantity="one">krona krävs</item>
+    </plurals>
+    <plurals name="vip_store_item_subtitle_time_left">
+        <item quantity="other">färre än %1$d d kvar</item>
+        <item quantity="one">färre än %1$d d kvar</item>
+    </plurals>
+    <plurals name="vip_store_purchase_plan_duration">
+        <item quantity="other">%d dagar</item>
+        <item quantity="one">%d dag</item>
+    </plurals>
+    <plurals name="wheel_sticker_maximum_actions">
+        <item quantity="other">Maximalt %d åtgärder</item>
+        <item quantity="one">Maximal %d åtgärd</item>
+    </plurals>
+    <plurals name="wheel_sticker_minimum_actions">
+        <item quantity="other">Minsta %d åtgärder</item>
+        <item quantity="one">Minsta %d åtgärd</item>
+    </plurals>
+</resources>

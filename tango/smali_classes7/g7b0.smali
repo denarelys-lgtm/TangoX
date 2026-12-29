@@ -1,0 +1,111 @@
+.class public final Lg7b0;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lc7o;
+
+
+# static fields
+.field public static final f:Lwqs;
+
+
+# instance fields
+.field public final a:Lkpq;
+
+.field public final b:Lkpq;
+
+.field public final c:Lkpq;
+
+.field public final d:Lj7a;
+
+.field public final e:Lv6a;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 3
+
+    new-instance v0, Lwqs;
+
+    sget-object v1, Lg5b0;->X1:Lg5b0;
+
+    const-string v2, "TangoSlotsDeepLinkHandler"
+
+    invoke-direct {v0, v1, v2}, Lwqs;-><init>(Lg5b0;Ljava/lang/String;)V
+
+    sput-object v0, Lg7b0;->f:Lwqs;
+
+    return-void
+.end method
+
+.method public constructor <init>(Lv6a;Lj7a;Lkpq;Lkpq;Lkpq;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p3, p0, Lg7b0;->a:Lkpq;
+
+    iput-object p4, p0, Lg7b0;->b:Lkpq;
+
+    iput-object p5, p0, Lg7b0;->c:Lkpq;
+
+    iput-object p2, p0, Lg7b0;->d:Lj7a;
+
+    iput-object p1, p0, Lg7b0;->e:Lv6a;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a(Landroid/content/Context;Ljava/lang/String;Landroid/net/Uri;Ly0d;)Z
+    .locals 10
+
+    sget-object p3, Lg7b0;->f:Lwqs;
+
+    iget-object v0, p3, Lwqs;->a:Lg5b0;
+
+    iget-object p3, p3, Lwqs;->b:Ljava/lang/String;
+
+    sget-object v1, Ln4b0;->a:Ln4b0;
+
+    sget-object v1, Lkzh;->c:Lkzh;
+
+    invoke-static {v0, v1}, Ln4b0;->f(Lg5b0;Lkzh;)Z
+
+    move-result v2
+
+    const/4 v3, 0x0
+
+    if-eqz v2, :cond_0
+
+    const-string v2, "handleDeeplink: start"
+
+    invoke-static {v1, v0, p3, v2, v3}, Ln4b0;->g(Lkzh;Lg5b0;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    :cond_0
+    new-instance v4, Ll1s;
+
+    const/4 v9, 0x0
+
+    move-object v5, p0
+
+    move-object v6, p1
+
+    move-object v8, p2
+
+    move-object v7, p4
+
+    invoke-direct/range {v4 .. v9}, Ll1s;-><init>(Lg7b0;Landroid/content/Context;Ly0d;Ljava/lang/String;Lmy9;)V
+
+    const/4 p0, 0x3
+
+    iget-object p1, v5, Lg7b0;->d:Lj7a;
+
+    invoke-static {p1, v3, v3, v4, p0}, Lad3;->C(Lj7a;Lkotlin/coroutines/CoroutineContext;Lo7a;Lkotlin/jvm/functions/Function2;I)Lz880;
+
+    const/4 p0, 0x1
+
+    return p0
+.end method

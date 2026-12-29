@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.button.MaterialButton android:id="@id/btnAction" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/private_live_label" app:icon="@drawable/ic_key" app:iconGravity="textStart" app:iconTint="@color/color_label_cta" app:layout_constraintBottom_toBottomOf="parent" style="@style/LargeButton.Primary"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />

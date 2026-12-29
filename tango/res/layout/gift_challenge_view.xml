@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.facebook.drawee.view.SimpleDraweeView android:id="@id/gift_icon" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_margin="4.0dip" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <LinearLayout android:gravity="center" android:id="@id/text_container" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/margin_4dp" app:layout_constraintStart_toEndOf="@id/gift_icon" app:layout_constraintTop_toTopOf="parent">
+        <TextView android:textColor="@color/color_global_white" android:id="@id/gift_sent" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/label_label_xxs" />
+        <TextView android:textColor="?label_secondary_on_dark_active" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="/" style="@style/label_label_xxs" />
+        <TextView android:textColor="?label_secondary_on_dark_active" android:id="@id/gift_required" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/label_label_xxs" />
+    </LinearLayout>
+    <ImageView android:id="@id/chevron" android:layout_width="8.0dip" android:layout_height="16.0dip" android:src="@drawable/chev_waighted_right_filled_mirrorable" android:layout_marginStart="2.0dip" app:layout_constraintBottom_toBottomOf="@id/text_container" app:layout_constraintStart_toEndOf="@id/text_container" app:layout_constraintTop_toTopOf="@id/text_container" app:tint="?label_primary_active" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="2.0dip" android:layout_marginHorizontal="@dimen/margin_4dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toEndOf="@id/gift_icon" app:layout_constraintTop_toBottomOf="@id/text_container">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/leaderboard_info" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <ImageView android:layout_width="12.0dip" android:layout_height="12.0dip" android:src="@drawable/cup_filled" app:tint="?label_secondary_active" />
+            <TextView android:textColor="?label_secondary_active" android:id="@id/place" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="2.0dip" style="@style/caption_caption_xxs" />
+            <TextView android:textColor="?label_secondary_active" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text=" · " style="@style/caption_caption_xxs" />
+        </LinearLayout>
+        <TextView android:textColor="?label_secondary_active" android:id="@id/time_left" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/caption_caption_xxs" />
+    </LinearLayout>
+</merge>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/root_view" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.appbar.MaterialToolbar android:id="@id/action_bar" android:background="@color/color_primary_light_theme" android:layout_width="fill_parent" android:layout_height="wrap_content" app:navigationIconTint="@color/color_global_white" app:titleTextColor="@color/color_global_white" />
+    <me.tango.android.browser.BetterWebView android:id="@id/web_view" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0" style="?android:webViewStyle" />
+    <RelativeLayout android:id="@id/toolbar" android:background="@color/color_black_shader_72" android:layout_width="fill_parent" android:layout_height="48.0dip">
+        <androidx.appcompat.widget.AppCompatImageButton android:id="@id/button_back" android:background="?actionBarItemBackground" android:layout_width="60.0dip" android:layout_height="48.0dip" android:src="@drawable/arrow_left_filled_mirrorable" android:scaleType="center" android:onClick="onToolbarButtonClick" android:layout_alignParentStart="true" app:tint="@color/color_global_white" />
+        <androidx.appcompat.widget.AppCompatImageButton android:id="@id/button_forward" android:background="?actionBarItemBackground" android:layout_width="60.0dip" android:layout_height="48.0dip" android:src="@drawable/arrow_right_filled_mirrorable" android:scaleType="center" android:onClick="onToolbarButtonClick" android:layout_toEndOf="@id/button_back" app:tint="@color/color_global_white" />
+    </RelativeLayout>
+</LinearLayout>

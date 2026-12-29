@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:gravity="center" android:height="@dimen/checkbox_small_size" android:width="@dimen/checkbox_small_size">
+        <shape android:shape="oval">
+            <gradient android:startColor="@color/color_subscription_gradient_disabled_start" android:endColor="@color/color_subscription_gradient_disabled_end" android:angle="225.0" android:type="linear" android:centerColor="@color/color_subscription_gradient_disabled_centre" />
+        </shape>
+    </item>
+    <item android:gravity="center" android:height="@dimen/checkbox_small_mark_height" android:width="@dimen/checkbox_small_mark_width" android:drawable="@drawable/ic_rounded_mark" />
+</layer-list>

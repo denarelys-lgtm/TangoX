@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="vertical" android:tag="layout/incoming_device_login_info_message_layout_0" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/margin_8dp" android:paddingEnd="62.0dip" android:paddingVertical="@dimen/message_vertical_padding"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:tag="binding_1" android:paddingTop="12.0dip" android:paddingBottom="6.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingHorizontal="16.0dip">
+        <TextView android:textColor="?colorPrimary" android:tag="binding_2" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/Headline4" />
+        <TextView android:textColor="?colorPrimary" android:tag="binding_3" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="32.0dip" style="@style/Paragraph2" />
+        <com.google.android.material.button.MaterialButton android:tag="binding_4" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:text="@string/disconnect_user" style="@style/LargeButton.Secondary" />
+        <androidx.appcompat.widget.AppCompatTextView android:layout_gravity="end" android:id="@id/date" android:tag="binding_5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:paddingHorizontal="0.0dip" style="@style/TextAppearance.Message.Text.Date" />
+    </LinearLayout>
+</FrameLayout>

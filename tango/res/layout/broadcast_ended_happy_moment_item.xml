@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView android:layout_width="@dimen/happy_moment_width" android:layout_height="@dimen/happy_moment_height" android:foreground="?selectableItemBackground" android:minWidth="@dimen/happy_moment_width" android:minHeight="@dimen/happy_moment_height" app:cardCornerRadius="@dimen/happy_moment_corner"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.facebook.drawee.view.SimpleDraweeView android:id="@id/thumbnail" android:layout_width="@dimen/happy_moment_width" android:layout_height="@dimen/happy_moment_height" android:minWidth="@dimen/happy_moment_width" android:minHeight="@dimen/happy_moment_height" app:roundedCornerRadius="@dimen/happy_moment_corner" />
+</androidx.cardview.widget.CardView>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textColor="?colorPrimary" android:gravity="center|top" android:id="@id/social_single_cta_line_1_text" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="25.0dip" android:layout_marginBottom="18.0dip" android:paddingStart="16.0dip" android:paddingEnd="16.0dip" style="@style/Headline3" />
+    <TextView android:textColor="?colorPrimary" android:gravity="center_horizontal" android:id="@id/social_single_cta_line_2_text" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="18.0dip" style="@style/Paragraph2" />
+</merge>

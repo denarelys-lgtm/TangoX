@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:icon="@drawable/ai_stroke" android:id="@id/generate_ai_avatar" android:title="@string/ai_generate_preview" android:iconTint="@color/color_global_white" app:showAsAction="never" />
+    <item android:icon="@drawable/ic_image_new_32_fill_no" android:id="@id/choose_avatar" android:title="@string/choose_photo" android:iconTint="@color/color_global_white" app:showAsAction="never" />
+</menu>

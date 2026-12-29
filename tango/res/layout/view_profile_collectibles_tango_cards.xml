@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/tangoCardsContainer" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="@dimen/margin_8dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textAppearance="@style/Headline5" android:textColor="?colorPrimary" android:id="@id/tangoCardsTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="@string/tango_cards" android:layout_marginStart="@dimen/margin_8dp" />
+    <me.tango.widget.util.NestedScrollableHost android:id="@id/tangoCardsNestedScrollableHost" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <androidx.recyclerview.widget.RecyclerView android:orientation="horizontal" android:id="@id/tangoCardsList" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margin_10dp" android:paddingStart="@dimen/margin_24dp" android:paddingEnd="@dimen/margin_24dp" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" />
+    </me.tango.widget.util.NestedScrollableHost>
+    <TextView android:textAppearance="@style/Headline5" android:textColor="?colorPrimary" android:id="@id/ownedTangoCardsTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="@string/tango_cards_owned" android:layout_marginStart="@dimen/margin_8dp" />
+    <me.tango.widget.util.NestedScrollableHost android:id="@id/ownedTangoCardsNestedScrollableHost" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <androidx.recyclerview.widget.RecyclerView android:orientation="horizontal" android:id="@id/ownedTangoCardsList" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margin_10dp" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" />
+    </me.tango.widget.util.NestedScrollableHost>
+</LinearLayout>

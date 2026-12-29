@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent" android:transitionName="streamerGiftsTransition"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" android:transitionName="contentTransition">
+        <FrameLayout android:id="@id/top_bar" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip">
+            <ImageView android:layout_gravity="center_vertical" android:id="@id/create" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/plus_filled" android:layout_marginStart="@dimen/padding_s" app:tint="@color/color_global_white" />
+            <TextView android:textColor="@color/color_global_white" android:gravity="center" android:layout_gravity="center_vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/streamer_gifts_title" style="@style/Headline3" />
+            <me.tango.widget.ProgressButton android:layout_gravity="end|center" android:id="@id/done" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="@dimen/margin_0dp" android:text="@string/real_done" android:layout_marginEnd="@dimen/margin_12dp" android:layout_marginVertical="@dimen/margin_6dp" android:paddingHorizontal="20.0dip" app:enabled="false" app:progressButtonProgressColor="@color/color_global_black" app:progressButtonStyles="@style/label_label_s" app:progressButtonTextColor="@color/color_global_black" style="@style/SmallButton.Primary.White" />
+        </FrameLayout>
+        <TextView android:textColor="@color/label_secondary_on_dark_active" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/padding_xs" android:text="@string/streamer_gifts_selection_title" android:paddingHorizontal="@dimen/padding_m" style="@style/Paragraph3" />
+        <FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/shimmerRecyclerView" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content" android:nestedScrollingEnabled="false" android:layout_marginVertical="@dimen/padding_xs" />
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/recyclerView" android:layout_width="fill_parent" android:layout_height="wrap_content" android:alpha="0.0" android:nestedScrollingEnabled="false" android:layout_marginVertical="@dimen/padding_xs" />
+        </FrameLayout>
+        <TextView android:textColor="@color/label_secondary_on_dark_active" android:paddingBottom="@dimen/padding_xs" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/streamer_gifts_selection_desc" android:paddingHorizontal="@dimen/padding_m" style="@style/Paragraph3" />
+        <View android:background="@color/color_white_shader_16" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_marginTop="@dimen/padding_xs" />
+        <androidx.fragment.app.FragmentContainerView android:id="@id/gift_drawer_container" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0" />
+    </LinearLayout>
+</FrameLayout>

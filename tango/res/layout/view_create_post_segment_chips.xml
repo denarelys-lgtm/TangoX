@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingHorizontal="@dimen/margin_16dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <me.tango.widget.chip.TangoChip android:id="@id/createPostSegmentGallery" android:layout_width="wrap_content" android:layout_height="wrap_content" app:chipSize="medium" app:chipText="@string/library" app:chipType="emphasized" />
+    <me.tango.widget.chip.TangoChip android:id="@id/createPostSegmentPrivateGallery" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/margin_8dp" app:chipSize="medium" app:chipText="@string/tango_gallery" app:chipType="emphasized" />
+    <me.tango.widget.chip.TangoChip android:id="@id/createPostSegmentContentPack" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/margin_8dp" app:chipSize="medium" app:chipText="@string/content_pack_content_packs_title" app:chipType="emphasized" />
+    <FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/margin_8dp">
+        <me.tango.widget.chip.TangoChip android:id="@id/createPostSegmentEventBanner" android:layout_width="wrap_content" android:layout_height="wrap_content" app:chipSize="medium" app:chipText="@string/event_banners_menu_title" app:chipType="emphasized" />
+        <View android:layout_gravity="end|center|top" android:id="@id/createPostSegmentEventBannerBadge" android:background="@drawable/circle_primary" android:visibility="gone" android:layout_width="8.0dip" android:layout_height="8.0dip" android:layout_marginTop="2.0dip" android:layout_marginEnd="4.0dip" />
+    </FrameLayout>
+</LinearLayout>

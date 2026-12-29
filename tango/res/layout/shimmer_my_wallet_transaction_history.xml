@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/button_header_view" android:background="@drawable/background_item_my_wallet_transactions_history_shimmer" android:layout_width="fill_parent" android:layout_height="60.0dip" app:layout_constraintTop_toTopOf="parent" />
+    <View android:id="@id/transaction_history_header_view" android:background="@drawable/background_item_my_wallet_transactions_history_shimmer" android:layout_width="fill_parent" android:layout_height="20.0dip" android:layout_marginTop="48.0dip" android:layout_marginHorizontal="74.0dip" app:layout_constraintTop_toBottomOf="@id/button_header_view" />
+    <include android:id="@id/transaction_history_first_view" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="34.0dip" app:layout_constraintTop_toBottomOf="@id/transaction_history_header_view" layout="@layout/item_my_wallet_transaction_history_shimmer" />
+    <include android:id="@id/transaction_history_second_view" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="36.0dip" app:layout_constraintTop_toBottomOf="@id/transaction_history_first_view" layout="@layout/item_my_wallet_transaction_history_shimmer" />
+    <include android:id="@id/transaction_history_third_view" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="36.0dip" app:layout_constraintTop_toBottomOf="@id/transaction_history_second_view" layout="@layout/item_my_wallet_transaction_history_shimmer" />
+</androidx.constraintlayout.widget.ConstraintLayout>

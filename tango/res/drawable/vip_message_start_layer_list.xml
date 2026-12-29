@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@id/foregroundGradient" android:drawable="@drawable/vip_live_conversation_message_bg" />
+    <item android:id="@id/topSpark" android:drawable="@drawable/top_spark" />
+    <item android:id="@id/topSparkGradient" android:drawable="@drawable/top_spark_gradient" />
+    <item android:id="@id/bottomSpark" android:drawable="@drawable/bottom_spark" />
+    <item android:id="@id/bottomSparkGradient" android:drawable="@drawable/bottom_spark_gradient" />
+</layer-list>

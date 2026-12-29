@@ -1,0 +1,3 @@
+.class public interface abstract Ldx60;
+.super Ljava/lang/Object;
+.source "SourceFile"

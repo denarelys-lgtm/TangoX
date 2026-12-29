@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:tag="layout/menu_item_coinback_0" style="@style/ProfileMenuItemLayout"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/ivSettingsActionIcon" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:srcCompat="@drawable/cashback_stroke" app:tint="?colorPrimary" />
+    <TextView android:textAppearance="@style/Paragraph1" android:textColor="?colorPrimary" android:id="@id/text_view_redeem" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/pref_coinback" android:layout_weight="1.0" android:layout_marginStart="16.0dip" android:layout_marginEnd="16.0dip" />
+    <ImageView android:id="@id/coinback_new_badge" android:tag="binding_1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_gift_badge_new_v2" />
+    <TextView android:textAppearance="@style/label_label_l" android:textStyle="bold" android:textColor="?colorPrimary" android:ellipsize="end" android:id="@id/text_view_refill_coins" android:tag="binding_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:drawablePadding="4.0dip" app:drawableStartCompat="@drawable/ic_coin_16dp" />
+    <me.tango.widget.button.TangoButton android:tag="binding_3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/coinback_claim_now" app:buttonType="cta" app:size="small" />
+</LinearLayout>

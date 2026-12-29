@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView android:textAppearance="@style/Headline3" android:textColor="?colorPrimary" android:ellipsize="end" android:id="@id/text_view_country" android:tag="layout/item_country_0" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:foreground="?selectableItemBackground" android:maxLines="1" android:paddingHorizontal="16.0dip" android:paddingVertical="12.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

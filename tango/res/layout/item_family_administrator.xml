@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:tag="layout/item_family_administrator_0" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="@dimen/item_family_member_height" android:foreground="?selectableItemBackground" android:paddingHorizontal="16.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <me.tango.vip.ui.presentation.avatar.UserAvatarView android:layout_gravity="center_vertical" android:id="@id/image_view_avatar" android:tag="binding_1" android:layout_width="@dimen/user_avatar_size_area_66dp" android:layout_height="@dimen/user_avatar_size_area_66dp" app:actualImageScaleType="centerCrop" app:placeholderImageScaleType="centerCrop" app:roundAsCircle="true" app:userAvatarSize="avatarSize40dp" />
+    <TextView android:textAppearance="@style/Paragraph2" android:textColor="?colorPrimary" android:ellipsize="marquee" android:layout_gravity="center_vertical" android:id="@id/text_view_name" android:tag="binding_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:layout_marginStart="16.0dip" />
+</LinearLayout>

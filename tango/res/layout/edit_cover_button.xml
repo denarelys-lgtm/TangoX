@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.imageview.ShapeableImageView android:layout_gravity="center" android:id="@id/coverImage" android:layout_width="44.0dip" android:layout_height="44.0dip" android:scaleType="centerCrop" app:shapeAppearanceOverlay="@style/RoundedSquare" />
+    <TextView android:textSize="10.0sp" android:textColor="@color/white" android:gravity="center" android:layout_gravity="center" android:id="@id/coverText" android:background="@drawable/ve_bg_edit_cover" android:layout_width="44.0dip" android:layout_height="44.0dip" android:text="@string/action_change_cover" android:fontFamily="@font/lato_bold" />
+</merge>

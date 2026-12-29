@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<me.tango.preview.player.BindingUrlExoProgressPlayerView android:layout_width="fill_parent" android:layout_height="fill_parent" app:hideContentBeforeFirstFrame="true" app:player_layout_id="@layout/simple_exoplayer_view" app:resize_mode="zoom" app:shutter_background_color="@color/transparent" app:surface_type="texture_view" app:use_controller="false"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />

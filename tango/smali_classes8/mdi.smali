@@ -1,0 +1,19 @@
+.class public final Lmdi;
+.super Ljava/lang/UnsupportedOperationException;
+.source "SourceFile"
+
+
+# static fields
+.field private static final serialVersionUID:J = 0x2293520b5193d1cfL
+
+
+# virtual methods
+.method public final declared-synchronized fillInStackTrace()Ljava/lang/Throwable;
+    .locals 0
+
+    monitor-enter p0
+
+    monitor-exit p0
+
+    return-object p0
+.end method

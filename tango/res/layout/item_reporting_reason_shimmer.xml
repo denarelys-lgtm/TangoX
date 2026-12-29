@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="@dimen/item_reporting_reason_height"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:layout_gravity="start|center" android:background="@drawable/bg_shimmer_circle" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginStart="12.0dip" />
+    <View android:layout_gravity="start|center" android:background="@drawable/bg_shimmer_item_rounded_32" android:layout_width="94.0dip" android:layout_height="16.0dip" android:layout_marginStart="48.0dip" />
+</FrameLayout>

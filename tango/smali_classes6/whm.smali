@@ -1,0 +1,690 @@
+.class public final Lwhm;
+.super Lcga0;
+.source "SourceFile"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function2;
+
+
+# instance fields
+.field public final synthetic u:I
+
+.field public v:I
+
+.field public final synthetic w:Laim;
+
+
+# direct methods
+.method public synthetic constructor <init>(Laim;Lmy9;I)V
+    .locals 0
+
+    iput p3, p0, Lwhm;->u:I
+
+    iput-object p1, p0, Lwhm;->w:Laim;
+
+    const/4 p1, 0x2
+
+    invoke-direct {p0, p1, p2}, Lcga0;-><init>(ILmy9;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final create(Ljava/lang/Object;Lmy9;)Lmy9;
+    .locals 1
+
+    iget p1, p0, Lwhm;->u:I
+
+    iget-object p0, p0, Lwhm;->w:Laim;
+
+    packed-switch p1, :pswitch_data_0
+
+    new-instance p1, Lwhm;
+
+    const/4 v0, 0x6
+
+    invoke-direct {p1, p0, p2, v0}, Lwhm;-><init>(Laim;Lmy9;I)V
+
+    return-object p1
+
+    :pswitch_0
+    new-instance p1, Lwhm;
+
+    const/4 v0, 0x5
+
+    invoke-direct {p1, p0, p2, v0}, Lwhm;-><init>(Laim;Lmy9;I)V
+
+    return-object p1
+
+    :pswitch_1
+    new-instance p1, Lwhm;
+
+    const/4 v0, 0x4
+
+    invoke-direct {p1, p0, p2, v0}, Lwhm;-><init>(Laim;Lmy9;I)V
+
+    return-object p1
+
+    :pswitch_2
+    new-instance p1, Lwhm;
+
+    const/4 v0, 0x3
+
+    invoke-direct {p1, p0, p2, v0}, Lwhm;-><init>(Laim;Lmy9;I)V
+
+    return-object p1
+
+    :pswitch_3
+    new-instance p1, Lwhm;
+
+    const/4 v0, 0x2
+
+    invoke-direct {p1, p0, p2, v0}, Lwhm;-><init>(Laim;Lmy9;I)V
+
+    return-object p1
+
+    :pswitch_4
+    new-instance p1, Lwhm;
+
+    const/4 v0, 0x1
+
+    invoke-direct {p1, p0, p2, v0}, Lwhm;-><init>(Laim;Lmy9;I)V
+
+    return-object p1
+
+    :pswitch_5
+    new-instance p1, Lwhm;
+
+    const/4 v0, 0x0
+
+    invoke-direct {p1, p0, p2, v0}, Lwhm;-><init>(Laim;Lmy9;I)V
+
+    return-object p1
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_5
+        :pswitch_4
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 1
+
+    iget v0, p0, Lwhm;->u:I
+
+    packed-switch v0, :pswitch_data_0
+
+    check-cast p1, Lj7a;
+
+    check-cast p2, Lmy9;
+
+    invoke-virtual {p0, p1, p2}, Lwhm;->create(Ljava/lang/Object;Lmy9;)Lmy9;
+
+    move-result-object p0
+
+    check-cast p0, Lwhm;
+
+    sget-object p1, Lkotlin/Unit;->a:Lkotlin/Unit;
+
+    invoke-virtual {p0, p1}, Lwhm;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    return-object p0
+
+    :pswitch_0
+    check-cast p1, Lurj;
+
+    check-cast p2, Lmy9;
+
+    invoke-virtual {p0, p1, p2}, Lwhm;->create(Ljava/lang/Object;Lmy9;)Lmy9;
+
+    move-result-object p0
+
+    check-cast p0, Lwhm;
+
+    sget-object p1, Lkotlin/Unit;->a:Lkotlin/Unit;
+
+    invoke-virtual {p0, p1}, Lwhm;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    return-object p0
+
+    :pswitch_1
+    check-cast p1, Lj7a;
+
+    check-cast p2, Lmy9;
+
+    invoke-virtual {p0, p1, p2}, Lwhm;->create(Ljava/lang/Object;Lmy9;)Lmy9;
+
+    move-result-object p0
+
+    check-cast p0, Lwhm;
+
+    sget-object p1, Lkotlin/Unit;->a:Lkotlin/Unit;
+
+    invoke-virtual {p0, p1}, Lwhm;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    return-object p0
+
+    :pswitch_2
+    check-cast p1, Lj7a;
+
+    check-cast p2, Lmy9;
+
+    invoke-virtual {p0, p1, p2}, Lwhm;->create(Ljava/lang/Object;Lmy9;)Lmy9;
+
+    move-result-object p0
+
+    check-cast p0, Lwhm;
+
+    sget-object p1, Lkotlin/Unit;->a:Lkotlin/Unit;
+
+    invoke-virtual {p0, p1}, Lwhm;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    return-object p0
+
+    :pswitch_3
+    check-cast p1, Ljava/lang/String;
+
+    check-cast p2, Lmy9;
+
+    invoke-virtual {p0, p1, p2}, Lwhm;->create(Ljava/lang/Object;Lmy9;)Lmy9;
+
+    move-result-object p0
+
+    check-cast p0, Lwhm;
+
+    sget-object p1, Lkotlin/Unit;->a:Lkotlin/Unit;
+
+    invoke-virtual {p0, p1}, Lwhm;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    return-object p0
+
+    :pswitch_4
+    check-cast p1, Lj7a;
+
+    check-cast p2, Lmy9;
+
+    invoke-virtual {p0, p1, p2}, Lwhm;->create(Ljava/lang/Object;Lmy9;)Lmy9;
+
+    move-result-object p0
+
+    check-cast p0, Lwhm;
+
+    sget-object p1, Lkotlin/Unit;->a:Lkotlin/Unit;
+
+    invoke-virtual {p0, p1}, Lwhm;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+
+    sget-object p0, Lm7a;->a:Lm7a;
+
+    return-object p0
+
+    :pswitch_5
+    check-cast p1, Lj7a;
+
+    check-cast p2, Lmy9;
+
+    invoke-virtual {p0, p1, p2}, Lwhm;->create(Ljava/lang/Object;Lmy9;)Lmy9;
+
+    move-result-object p0
+
+    check-cast p0, Lwhm;
+
+    sget-object p1, Lkotlin/Unit;->a:Lkotlin/Unit;
+
+    invoke-virtual {p0, p1}, Lwhm;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    return-object p0
+
+    nop
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_5
+        :pswitch_4
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 8
+
+    iget v0, p0, Lwhm;->u:I
+
+    const/4 v1, 0x2
+
+    iget-object v2, p0, Lwhm;->w:Laim;
+
+    const-string v3, "call to \'resume\' before \'invoke\' with coroutine"
+
+    const/4 v4, 0x1
+
+    const/4 v5, 0x0
+
+    packed-switch v0, :pswitch_data_0
+
+    sget-object v0, Lm7a;->a:Lm7a;
+
+    iget v1, p0, Lwhm;->v:I
+
+    if-eqz v1, :cond_1
+
+    if-ne v1, v4, :cond_0
+
+    invoke-static {p1}, Ld8z;->G(Ljava/lang/Object;)V
+
+    goto :goto_0
+
+    :cond_0
+    invoke-static {v3}, Lob50;->k(Ljava/lang/String;)V
+
+    goto :goto_1
+
+    :cond_1
+    invoke-static {p1}, Ld8z;->G(Ljava/lang/Object;)V
+
+    iget-object p1, v2, Laim;->j:Llz60;
+
+    sget-object v1, Lkotlin/Unit;->a:Lkotlin/Unit;
+
+    iput v4, p0, Lwhm;->v:I
+
+    invoke-virtual {p1, v1, p0}, Llz60;->emit(Ljava/lang/Object;Lmy9;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    if-ne p0, v0, :cond_2
+
+    move-object v5, v0
+
+    goto :goto_1
+
+    :cond_2
+    :goto_0
+    sget-object v5, Lkotlin/Unit;->a:Lkotlin/Unit;
+
+    :goto_1
+    return-object v5
+
+    :pswitch_0
+    sget-object v0, Lm7a;->a:Lm7a;
+
+    iget v1, p0, Lwhm;->v:I
+
+    if-eqz v1, :cond_4
+
+    if-ne v1, v4, :cond_3
+
+    invoke-static {p1}, Ld8z;->G(Ljava/lang/Object;)V
+
+    goto :goto_2
+
+    :cond_3
+    invoke-static {v3}, Lob50;->k(Ljava/lang/String;)V
+
+    goto :goto_3
+
+    :cond_4
+    invoke-static {p1}, Ld8z;->G(Ljava/lang/Object;)V
+
+    iput v4, p0, Lwhm;->v:I
+
+    sget p1, Laim;->p:I
+
+    iget-object p1, v2, Laim;->b:Lv6a;
+
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    sget-object p1, Lfie;->c:Lfie;
+
+    new-instance v1, Lod;
+
+    invoke-direct {v1, v2, v5, v4}, Lod;-><init>(Ljava/lang/Object;Lmy9;I)V
+
+    invoke-static {p1, v1, p0}, Lad3;->P(Lkotlin/coroutines/CoroutineContext;Lkotlin/jvm/functions/Function2;Lmy9;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    if-ne p0, v0, :cond_5
+
+    move-object v5, v0
+
+    goto :goto_3
+
+    :cond_5
+    :goto_2
+    sget-object v5, Lkotlin/Unit;->a:Lkotlin/Unit;
+
+    :goto_3
+    return-object v5
+
+    :pswitch_1
+    sget-object v0, Lm7a;->a:Lm7a;
+
+    iget v6, p0, Lwhm;->v:I
+
+    if-eqz v6, :cond_8
+
+    if-eq v6, v4, :cond_7
+
+    if-ne v6, v1, :cond_6
+
+    invoke-static {p1}, Ld8z;->G(Ljava/lang/Object;)V
+
+    goto :goto_6
+
+    :cond_6
+    invoke-static {v3}, Lob50;->k(Ljava/lang/String;)V
+
+    goto :goto_7
+
+    :cond_7
+    invoke-static {p1}, Ld8z;->G(Ljava/lang/Object;)V
+
+    goto :goto_4
+
+    :cond_8
+    invoke-static {p1}, Ld8z;->G(Ljava/lang/Object;)V
+
+    iget-object p1, v2, Laim;->g:Lss;
+
+    sget-object v3, Lcom/tango/gift/challenge/proto/api/v1/ChallengeCompletionEventPayload;->a:Lmo6;
+
+    iput v4, p0, Lwhm;->v:I
+
+    sget-object v4, Luq;->c:Luq;
+
+    invoke-static {p1, v4, v3, p0}, Lss;->i(Lss;Lxr;Lcom/squareup/wire/ProtoAdapter;Lmy9;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    if-ne p1, v0, :cond_9
+
+    goto :goto_5
+
+    :cond_9
+    :goto_4
+    check-cast p1, Lqrj;
+
+    new-instance v3, Lzm0;
+
+    const/16 v4, 0x13
+
+    invoke-direct {v3, v2, v5, v4}, Lzm0;-><init>(Ljava/lang/Object;Lmy9;I)V
+
+    iput v1, p0, Lwhm;->v:I
+
+    invoke-static {p1, v3, p0}, Lgyb;->z(Lqrj;Lkotlin/jvm/functions/Function2;Lmy9;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    if-ne p0, v0, :cond_a
+
+    :goto_5
+    move-object v5, v0
+
+    goto :goto_7
+
+    :cond_a
+    :goto_6
+    sget-object v5, Lkotlin/Unit;->a:Lkotlin/Unit;
+
+    :goto_7
+    return-object v5
+
+    :pswitch_2
+    sget-object v0, Lm7a;->a:Lm7a;
+
+    iget v6, p0, Lwhm;->v:I
+
+    if-eqz v6, :cond_d
+
+    if-eq v6, v4, :cond_c
+
+    if-ne v6, v1, :cond_b
+
+    invoke-static {p1}, Ld8z;->G(Ljava/lang/Object;)V
+
+    goto :goto_a
+
+    :cond_b
+    invoke-static {v3}, Lob50;->k(Ljava/lang/String;)V
+
+    goto :goto_b
+
+    :cond_c
+    invoke-static {p1}, Ld8z;->G(Ljava/lang/Object;)V
+
+    goto :goto_8
+
+    :cond_d
+    invoke-static {p1}, Ld8z;->G(Ljava/lang/Object;)V
+
+    iget-object p1, v2, Laim;->g:Lss;
+
+    iput v4, p0, Lwhm;->v:I
+
+    sget-object v3, Lvq;->c:Lvq;
+
+    invoke-static {p1, v3, p0}, Lss;->c(Lss;Lxr;Lmy9;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    if-ne p1, v0, :cond_e
+
+    goto :goto_9
+
+    :cond_e
+    :goto_8
+    check-cast p1, Lqrj;
+
+    new-instance v3, Lwhm;
+
+    invoke-direct {v3, v2, v5, v1}, Lwhm;-><init>(Laim;Lmy9;I)V
+
+    iput v1, p0, Lwhm;->v:I
+
+    invoke-static {p1, v3, p0}, Lgyb;->z(Lqrj;Lkotlin/jvm/functions/Function2;Lmy9;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    if-ne p0, v0, :cond_f
+
+    :goto_9
+    move-object v5, v0
+
+    goto :goto_b
+
+    :cond_f
+    :goto_a
+    sget-object v5, Lkotlin/Unit;->a:Lkotlin/Unit;
+
+    :goto_b
+    return-object v5
+
+    :pswitch_3
+    sget-object v0, Lm7a;->a:Lm7a;
+
+    iget v1, p0, Lwhm;->v:I
+
+    if-eqz v1, :cond_11
+
+    if-ne v1, v4, :cond_10
+
+    invoke-static {p1}, Ld8z;->G(Ljava/lang/Object;)V
+
+    goto :goto_c
+
+    :cond_10
+    invoke-static {v3}, Lob50;->k(Ljava/lang/String;)V
+
+    goto :goto_d
+
+    :cond_11
+    invoke-static {p1}, Ld8z;->G(Ljava/lang/Object;)V
+
+    sget-object p1, Laim;->q:Lwqs;
+
+    iget-object v1, p1, Lwqs;->a:Lg5b0;
+
+    iget-object p1, p1, Lwqs;->b:Ljava/lang/String;
+
+    sget-object v3, Ln4b0;->a:Ln4b0;
+
+    sget-object v3, Lkzh;->c:Lkzh;
+
+    invoke-static {v1, v3}, Ln4b0;->f(Lg5b0;Lkzh;)Z
+
+    move-result v6
+
+    if-eqz v6, :cond_12
+
+    const-string v6, "ACME: update received"
+
+    invoke-static {v3, v1, p1, v6, v5}, Ln4b0;->g(Lkzh;Lg5b0;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    :cond_12
+    iget-object p1, v2, Laim;->j:Llz60;
+
+    sget-object v1, Lkotlin/Unit;->a:Lkotlin/Unit;
+
+    iput v4, p0, Lwhm;->v:I
+
+    invoke-virtual {p1, v1, p0}, Llz60;->emit(Ljava/lang/Object;Lmy9;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    if-ne p0, v0, :cond_13
+
+    move-object v5, v0
+
+    goto :goto_d
+
+    :cond_13
+    :goto_c
+    sget-object v5, Lkotlin/Unit;->a:Lkotlin/Unit;
+
+    :goto_d
+    return-object v5
+
+    :pswitch_4
+    sget-object v0, Lm7a;->a:Lm7a;
+
+    iget v1, p0, Lwhm;->v:I
+
+    if-eqz v1, :cond_15
+
+    if-eq v1, v4, :cond_14
+
+    invoke-static {v3}, Lob50;->k(Ljava/lang/String;)V
+
+    goto :goto_e
+
+    :cond_14
+    invoke-static {p1}, Lot5;->s(Ljava/lang/Object;)Lkotlin/KotlinNothingValueException;
+
+    move-result-object p0
+
+    throw p0
+
+    :cond_15
+    invoke-static {p1}, Ld8z;->G(Ljava/lang/Object;)V
+
+    iget-object p1, v2, Laim;->k:Llz60;
+
+    new-instance v1, Lhdm;
+
+    invoke-direct {v1, v2, v4}, Lhdm;-><init>(Ljava/lang/Object;I)V
+
+    iput v4, p0, Lwhm;->v:I
+
+    invoke-virtual {p1, v1, p0}, Llz60;->collect(Lurj;Lmy9;)Ljava/lang/Object;
+
+    move-object v5, v0
+
+    :goto_e
+    return-object v5
+
+    :pswitch_5
+    sget-object v0, Lm7a;->a:Lm7a;
+
+    iget v1, p0, Lwhm;->v:I
+
+    if-eqz v1, :cond_17
+
+    if-ne v1, v4, :cond_16
+
+    invoke-static {p1}, Ld8z;->G(Ljava/lang/Object;)V
+
+    goto :goto_f
+
+    :cond_16
+    invoke-static {v3}, Lob50;->k(Ljava/lang/String;)V
+
+    goto :goto_10
+
+    :cond_17
+    invoke-static {p1}, Ld8z;->G(Ljava/lang/Object;)V
+
+    iget-object p1, v2, Laim;->j:Llz60;
+
+    sget-wide v6, Laim;->o:J
+
+    invoke-static {p1, v6, v7}, Lwzx;->x(Lqrj;J)Lqrj;
+
+    move-result-object p1
+
+    new-instance v1, Lowi;
+
+    const/16 v3, 0x11
+
+    invoke-direct {v1, v2, v5, v3}, Lowi;-><init>(Ljava/lang/Object;Lmy9;I)V
+
+    iput v4, p0, Lwhm;->v:I
+
+    invoke-static {p1, v1, p0}, Lgyb;->z(Lqrj;Lkotlin/jvm/functions/Function2;Lmy9;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    if-ne p0, v0, :cond_18
+
+    move-object v5, v0
+
+    goto :goto_10
+
+    :cond_18
+    :goto_f
+    sget-object v5, Lkotlin/Unit;->a:Lkotlin/Unit;
+
+    :goto_10
+    return-object v5
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_5
+        :pswitch_4
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
+.end method

@@ -1,0 +1,422 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="account_temporary_expiration_days">
+        <item quantity="other">"חשבונך יושהה 
+ בעוד %d ימים"</item>
+        <item quantity="one">"חשבונך יושהה 
+ בעוד יום אחד"</item>
+        <item quantity="two">"חשבונך יושהה 
+ בעוד יומיים"</item>
+        <item quantity="many">"חשבונך יושהה 
+ בעוד %d ימים"</item>
+    </plurals>
+    <plurals name="add_media_packs_plural">
+        <item quantity="other">הוספת %1$d חבילות תוכן</item>
+        <item quantity="one">הוספת חבילת תוכן %1$d</item>
+        <item quantity="two">הוספת %1$d חבילות תוכן</item>
+        <item quantity="many">הוספת %1$d חבילות תוכן</item>
+    </plurals>
+    <plurals name="attach_media_button_text">
+        <item quantity="other">יש לצרף %1$d קבצים</item>
+        <item quantity="one">יש לצרף קובץ אחד</item>
+        <item quantity="two">יש לצרף שני קבצים</item>
+        <item quantity="many">יש לצרף הרבה קבצים</item>
+    </plurals>
+    <plurals name="bc_challenges_goal_diamonds_plural">
+        <item quantity="other">%d יהלומים</item>
+        <item quantity="one">יהלום %d</item>
+        <item quantity="two">%d יהלומים</item>
+        <item quantity="many">%d יהלומים</item>
+    </plurals>
+    <plurals name="bc_challenges_goal_followers_plural">
+        <item quantity="other">%d עוקבים</item>
+        <item quantity="one">עוקב %d</item>
+        <item quantity="two">%d עוקבים</item>
+        <item quantity="many">%d עוקבים</item>
+    </plurals>
+    <plurals name="bc_challenges_goal_viewers_plural">
+        <item quantity="other">%d צופים</item>
+        <item quantity="one">צופה %d</item>
+        <item quantity="two">שני %d צופים</item>
+        <item quantity="many">%d צופים</item>
+    </plurals>
+    <plurals name="bell_notifications_new_followers">
+        <item quantity="other">%s עוקבים</item>
+        <item quantity="one">עוקב אחד %s</item>
+        <item quantity="two">שני %s עוקבים</item>
+        <item quantity="many">%s עוקבים</item>
+    </plurals>
+    <plurals name="bell_notifications_new_gifts_in_posts">
+        <item quantity="other">%s מתנות בפוסט</item>
+        <item quantity="one">מתנה %s בפוסט</item>
+        <item quantity="two">%s מתנות בפוסט</item>
+        <item quantity="many">%s מתנות בפוסט</item>
+    </plurals>
+    <plurals name="bell_notifications_new_subscribers">
+        <item quantity="other">%s מנויים</item>
+        <item quantity="one">מנוי אחד %s</item>
+        <item quantity="two">שני %s מנויים</item>
+        <item quantity="many">%s מנויים</item>
+    </plurals>
+    <plurals name="blocked_countries_hint_toast">
+        <item quantity="other">תוכלו לבחור עד %1$d מדינות</item>
+        <item quantity="one">תוכלו לבחור עד מדינה %1$d</item>
+        <item quantity="two">תוכלו לבחור עד %1$d מדינות</item>
+        <item quantity="many">תוכלו לבחור עד %1$d מדינות</item>
+    </plurals>
+    <plurals name="blocked_countries_success_days_toast">
+        <item quantity="other">רשימת המדינות המוסתרות עודכנה. תוכלו לשנות זאת שוב בעוד %1$d ימים.</item>
+        <item quantity="one">רשימת המדינות המוסתרות עודכנה. תוכלו לשנות זאת שוב בעוד יום %1$d.</item>
+        <item quantity="two"></item>
+        <item quantity="many"></item>
+    </plurals>
+    <plurals name="blocked_countries_success_hours_toast">
+        <item quantity="other">רשימת המדינות המוסתרות עודכנה. תוכלו לשנות זאת שוב בעוד %1$d שעות.</item>
+        <item quantity="one">רשימת המדינות המוסתרות עודכנו. תוכלו לשנות זאת שוב בעוד שעה %1$d.</item>
+        <item quantity="two"></item>
+        <item quantity="many"></item>
+    </plurals>
+    <plurals name="chat_cues_photo_count_label">
+        <item quantity="other">%s תמונות</item>
+        <item quantity="one">תמונה %s</item>
+        <item quantity="two">%s תמונות</item>
+        <item quantity="many">%s תמונות</item>
+    </plurals>
+    <plurals name="chat_cues_video_count_label">
+        <item quantity="other">%s סרטונים</item>
+        <item quantity="one">סרטון %s</item>
+        <item quantity="two">%s סרטונים</item>
+        <item quantity="many">%s סרטונים</item>
+    </plurals>
+    <plurals name="comment_count">
+        <item quantity="other">%s תגובות</item>
+        <item quantity="one">תגובה אחת %s</item>
+        <item quantity="two">שתי %s תגובות</item>
+        <item quantity="many">%s תגובות</item>
+    </plurals>
+    <plurals name="content_pack_image">
+        <item quantity="other">%d תמונות</item>
+        <item quantity="one">תמונה %d</item>
+        <item quantity="two">%d תמונות</item>
+        <item quantity="many">%d תמונות</item>
+    </plurals>
+    <plurals name="content_pack_select_all_max_reached_toast_plural">
+        <item quantity="other">ניתן לבחור עד %1$d חבילות תוכן</item>
+        <item quantity="one">ניתן לבחור עד חבילת תוכן %1$d</item>
+        <item quantity="two">ניתן לבחור עד %1$d חבילות תוכן</item>
+        <item quantity="many">ניתן לבחור עד %1$d חבילות תוכן</item>
+    </plurals>
+    <plurals name="content_pack_video">
+        <item quantity="other">%d סרטוני וידאו</item>
+        <item quantity="one">סרטון וידאו %d</item>
+        <item quantity="two">%d סרטוני וידאו</item>
+        <item quantity="many">%dסרטוני וידאו</item>
+    </plurals>
+    <plurals name="creator_statistics_thumbnail_pic_count">
+        <item quantity="other">%1$d תמונות</item>
+        <item quantity="one">%1$d תמונה</item>
+        <item quantity="two">%1$d תמונות</item>
+        <item quantity="many">%1$d תמונות</item>
+    </plurals>
+    <plurals name="creator_statistics_thumbnail_videos_count">
+        <item quantity="other">%1$d וידאו</item>
+        <item quantity="one">%1$d וידאו</item>
+        <item quantity="two">%1$d וידאו</item>
+        <item quantity="many">%1$d וידאו</item>
+    </plurals>
+    <plurals name="custom_gift_create_magic_subtitle">
+        <item quantity="other">נותרו רק %1$s יצירות</item>
+        <item quantity="one">נותרה רק יצירה %1$s</item>
+        <item quantity="two">יצירות נותרו</item>
+        <item quantity="many">יצירות נותרו</item>
+    </plurals>
+    <plurals name="custom_gifts_confirm_video_subtitle">
+        <item quantity="other">"הסרטון חורג ממגבלת האורך.
+רק %s השניות הראשונות ייכללו."</item>
+        <item quantity="one">"הסרטון חורג ממגבלת האורך.
+רק השנייה הראשונה תיכלל."</item>
+        <item quantity="two">"הסרטון חורג ממגבלת האורך.
+רק %s השניות הראשונות ייכללו."</item>
+        <item quantity="many">"הסרטון חורג ממגבלת האורך.
+רק %s השניות הראשונות ייכללו."</item>
+    </plurals>
+    <plurals name="custom_gifts_guidelines_info_duration_limit">
+        <item quantity="other">המתנה יכולה להיות עד &lt;b>%s שניות&lt;/b></item>
+        <item quantity="one">" המתנה יכולה להיות עד "&lt;b>שנייה אחת&lt;/b>" "</item>
+        <item quantity="two">המתנה יכולה להיות עד &lt;b>%s שניות&lt;/b></item>
+        <item quantity="many">המתנה יכולה להיות עד &lt;b>%s שניות&lt;/b></item>
+    </plurals>
+    <plurals name="custom_gifts_guidelines_info_monthly_limit">
+        <item quantity="other">נותרו &lt;b>%1$s/%2$s&lt;/b> מתנות חודשיות</item>
+        <item quantity="one">נותרה מתנה חודשית אחת</item>
+        <item quantity="two">נותרו &lt;b>%1$s/%2$s&lt;/b> מתנות חודשיות</item>
+        <item quantity="many">נותרו &lt;b>%1$s/%2$s&lt;/b> מתנות חודשיות</item>
+    </plurals>
+    <plurals name="dating_invite_dater_coupons_title">
+        <item quantity="other">מטבעות מובטחים בתוך ה-%1$d דקות הראשונות!</item>
+        <item quantity="one">מטבעות מובטחים בתוך הדקה ה-%1$d הראשונה!</item>
+        <item quantity="two">מטבעות מובטחים בתוך ה-%1$d דקות הראשונות!</item>
+        <item quantity="many">מטבעות מובטחים בתוך ה-%1$d דקות הראשונות!</item>
+    </plurals>
+    <plurals name="duration_days_plural">
+        <item quantity="other">%d ימים</item>
+        <item quantity="one">יום %d</item>
+        <item quantity="two">שני %d ימים</item>
+        <item quantity="many">%d ימים</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="other">%d שעות</item>
+        <item quantity="one">שעה %d</item>
+        <item quantity="two">שעתיים %d</item>
+        <item quantity="many">%d שעות</item>
+    </plurals>
+    <plurals name="duration_hours_plural">
+        <item quantity="other">%d שעות</item>
+        <item quantity="one">שעה %d אחת</item>
+        <item quantity="two">שעתיים %d</item>
+        <item quantity="many">%d שעות</item>
+    </plurals>
+    <plurals name="duration_minutes">
+        <item quantity="other">%d דקות</item>
+        <item quantity="one">דקה %d</item>
+        <item quantity="two">שתי %d דקות</item>
+        <item quantity="many">%d דקות</item>
+    </plurals>
+    <plurals name="duration_minutes_plural">
+        <item quantity="other">%d דקות</item>
+        <item quantity="one">דקה אחת %d</item>
+        <item quantity="two">שתי %d דקות</item>
+        <item quantity="many">%d דקות</item>
+    </plurals>
+    <plurals name="duration_seconds_plural">
+        <item quantity="other">%d שניות</item>
+        <item quantity="one">שנייה %d</item>
+        <item quantity="two">שתי %d שניות</item>
+        <item quantity="many">%d שניות</item>
+    </plurals>
+    <plurals name="err_gallery_limit_selected">
+        <item quantity="other">ניתן לבחור רק %1$d קבצים</item>
+        <item quantity="one">ניתן לבחור רק קובץ %1$d</item>
+        <item quantity="two">קבצים</item>
+        <item quantity="many">קבצים</item>
+    </plurals>
+    <plurals name="exo_controls_fastforward_by_amount_description">
+        <item quantity="other">הרצה %d שניות קדימה</item>
+        <item quantity="one">הרצה %d שניות קדימה</item>
+        <item quantity="two">הרצה %d שניות קדימה</item>
+    </plurals>
+    <plurals name="exo_controls_rewind_by_amount_description">
+        <item quantity="other">הרצה %d שניות אחורה</item>
+        <item quantity="one">הרצה %d שניות אחורה</item>
+        <item quantity="two">הרצה %d שניות אחורה</item>
+    </plurals>
+    <plurals name="followed_by_your_friends">
+        <item quantity="other">%d חברים עוקבים</item>
+        <item quantity="one">חבר אחד %d עוקב</item>
+        <item quantity="two">שני %d חברים עוקבים</item>
+        <item quantity="many">%d חברים עוקבים</item>
+    </plurals>
+    <plurals name="follower_title">
+        <item quantity="other">עוקבים</item>
+        <item quantity="one">עוקב אחד</item>
+        <item quantity="two">שני עוקבים</item>
+        <item quantity="many">עוקבים</item>
+    </plurals>
+    <plurals name="following_title">
+        <item quantity="other">עוקבים</item>
+        <item quantity="one">עוקב אחד</item>
+        <item quantity="two">שני עוקבים</item>
+        <item quantity="many">עוקבים</item>
+    </plurals>
+    <plurals name="gallery_choose_at_least">
+        <item quantity="other">נא לבחור %1$d קבצים</item>
+        <item quantity="one">נא לבחור קובץ %1$d לפחות</item>
+        <item quantity="two">נא לבחור %1$d קבצים לפחות</item>
+        <item quantity="many">נא לבחור %1$d קבצים</item>
+    </plurals>
+    <plurals name="hm_archived_moments_count">
+        <item quantity="other">יש לך %1$s רגעים נוספים בשמירה</item>
+        <item quantity="one">יש לך רגע %1$s נוסף בשמירה</item>
+        <item quantity="two">יש לך שני %1$s רגעים נוספים בשמירה</item>
+        <item quantity="many">יש לך %1$s רגעים נוספים בשמירה</item>
+    </plurals>
+    <plurals name="invite_and_earn_gifters_share_subtitle">
+        <item quantity="other">מקבלים %1$d%% יהלומים על כל מה ששולחי מתנות חדשים שמזמינים ל-Tango מבזבזים ב-%2$d חודשים.</item>
+        <item quantity="one">מקבלים %1$d%% יהלומים על כל מה ששולחי מתנות חדשים שמזמינים ל-Tango מבזבזים בחודש אחד</item>
+        <item quantity="two">מקבלים %1$d%% יהלומים על כל מה ששולחי מתנות חדשים שמזמינים ל-Tango מבזבזים בחודשיים.</item>
+        <item quantity="many">מקבלים %1$d%% יהלומים על כל מה ששולחי מתנות חדשים שמזמינים ל-Tango מבזבזים ב-%2$d חודשים.</item>
+    </plurals>
+    <plurals name="invite_and_earn_pitch">
+        <item quantity="other">בהזמנת שולחי מתנות מרוויחים %1$d%% יהלומים מההוצאות שלהם למשך %2$d חודשים.</item>
+        <item quantity="one">בהזמנת שולחי מתנות מרוויחים %1$d%% ביהלומים מההוצאות שלהם למשך חודש %2$d.</item>
+        <item quantity="two">בהזמנת שולחי מתנות מרוויחים %1$d%% ביהלומים מההוצאות שלהם למשך חודשיים.</item>
+        <item quantity="many">בהזמנת שולחי מתנות מרוויחים %1$d%% יהלומים מההוצאות שלהם למשך %2$d חודשים.</item>
+    </plurals>
+    <plurals name="language_preferences_minimum_limit">
+        <item quantity="other">מינימום כמות שפות</item>
+        <item quantity="one">מינימום שפה אחת</item>
+        <item quantity="two">מינימום שתי שפות</item>
+        <item quantity="many">מינימום כמה שפות</item>
+    </plurals>
+    <plurals name="like_count">
+        <item quantity="other">%s לייקים</item>
+        <item quantity="one">לייק אחד %s</item>
+        <item quantity="two">שני %s לייקים</item>
+        <item quantity="many">%s לייקים</item>
+    </plurals>
+    <plurals name="max_media_size_label_plural">
+        <item quantity="other">יש לבחור %d קבצים לכל היותר</item>
+        <item quantity="one">יש לבחור קובץ %d אחד לכל היותר</item>
+        <item quantity="two">יש לבחור %d קבצים לכל היותר</item>
+        <item quantity="many">יש לבחור %d לכל היותר</item>
+    </plurals>
+    <plurals name="max_pinned_chat_count_message_plural">
+        <item quantity="other">"ניתן לציין pin רק ל-%d צ'טים"</item>
+        <item quantity="one">"ניתן לציין pin רק לצ'ט %d"</item>
+        <item quantity="two">"ניתן לציין pin רק לשני %d צ'טים"</item>
+        <item quantity="many">"ניתן לציין pin רק ל-%d צ'טים"</item>
+    </plurals>
+    <plurals name="members_label_plural">
+        <item quantity="other">%s חברים</item>
+        <item quantity="one">חבר %s</item>
+        <item quantity="two">שני %s חברים</item>
+        <item quantity="many">%s חברים</item>
+    </plurals>
+    <plurals name="months_ago">
+        <item quantity="other">%1$d חודשים</item>
+        <item quantity="one">חודש אחד %1$d</item>
+        <item quantity="two">שני %1$d חודשים</item>
+        <item quantity="many">%1$d חודשים</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d התראות חדשות</item>
+        <item quantity="one">%d התראות חדשות</item>
+        <item quantity="two">%d התראות חדשות</item>
+    </plurals>
+    <plurals name="nickname_limitation_cooldown_days">
+        <item quantity="other">ניתן לשנות את הכינוי שלך שוב בעוד %1$d ימים</item>
+        <item quantity="one">ניתן לשנות את הכינוי שלך שוב בעוד יום אחד</item>
+        <item quantity="two">ניתן לשנות את הכינוי שלך שוב בעוד יומיים</item>
+        <item quantity="many">ניתן לשנות את הכינוי שלך שוב בעוד %1$d ימים</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_to_join">
+        <item quantity="other">להצטרף לשיחת 1:1 · %s מטבעות</item>
+        <item quantity="one">להצטרף לשיחת 1:1 · %s מטבע</item>
+        <item quantity="two"></item>
+        <item quantity="many"></item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_to_start">
+        <item quantity="other">כדי להתחיל בשיחת 1:1 %s מטבעות</item>
+        <item quantity="one">כדי להתחיל בשיחת 1:1 · מטבע %s</item>
+        <item quantity="two"></item>
+        <item quantity="many"></item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_waiting">
+        <item quantity="other">בהמתנה · %s מטבע</item>
+        <item quantity="one">בהמתנה · %s מטבע אחד</item>
+        <item quantity="two">בהמתנה · %s שני מטבעות</item>
+        <item quantity="many">בהמתנה · %s מטבעות</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_waiting_for_creator">
+        <item quantity="other">ממתין ליוצר · %s מטבעות</item>
+        <item quantity="one">ממתין ליוצר · %s מטבע</item>
+        <item quantity="two">ממתינים ליוצר · %s מטבע</item>
+        <item quantity="many">ממתין ליוצר · %s מטבעות</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_waiting_for_gifter">
+        <item quantity="other">ממתין לשולח מתנות / תורם · %s מטבעות</item>
+        <item quantity="one">ממתין לשולח מתנות / תורם · מטבע %s</item>
+        <item quantity="two">ממתינים לשולח מתנות / תורם · %s מטבע</item>
+        <item quantity="many">ממתין ל־שולח מתנות / תורם · %s מטבעות</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_your_move">
+        <item quantity="other">התור שלך! · %s מטבעות</item>
+        <item quantity="one">התור שלך! · %s מטבע</item>
+        <item quantity="two"></item>
+        <item quantity="many"></item>
+    </plurals>
+    <plurals name="referrals_invite_creators_subtitle">
+        <item quantity="other">קבלו %1$d%%💎 של משיכות בהפניית יוצר תמורת %2$d בחודש.</item>
+        <item quantity="one">קבלו %1$d%%💎 אחד של משיכות בהפניית יוצר תמורת %2$d בחודש.</item>
+        <item quantity="two">קבלו שני %1$d%%💎 של משיכות בהפניית יוצר תמורת %2$d בחודש.</item>
+        <item quantity="many">קבלו %1$d%%💎 של משיכות בהפניית יוצר תמורת %2$d בחודש.</item>
+    </plurals>
+    <plurals name="referrals_invite_supporters_subtitle">
+        <item quantity="other">קבלו %1$d%%💎 של רכישות בהפניית תומכים תמורת %2$d בחודש.</item>
+        <item quantity="one">קבלו %1$d%%💎 אחד של רכישות בהפניית תומכים תמורת %2$d בחודש.</item>
+        <item quantity="two">קבלו שני %1$d%%💎 של רכישות בהפניית תומכים תמורת %2$d בחודש.</item>
+        <item quantity="many">קבלו %1$d%%💎 של רכישות בהפניית תומכים תמורת %2$d בחודש.</item>
+    </plurals>
+    <plurals name="referrals_v5_new_plural">
+        <item quantity="other">%d חדשים</item>
+        <item quantity="one">%d חדש</item>
+        <item quantity="two">%d חדשים</item>
+        <item quantity="many">%d חדשים</item>
+    </plurals>
+    <plurals name="select_countries_plural">
+        <item quantity="other">בחר לפחות %1$d מדינות</item>
+        <item quantity="one">בחר לפחות %1$d מדינה</item>
+        <item quantity="two">בחר לפחות %1$d מדינות</item>
+        <item quantity="many">בחר לפחות %1$d מדינות</item>
+    </plurals>
+    <plurals name="send_n_messages_plural">
+        <item quantity="other">שליחת %d הודעות</item>
+        <item quantity="one">שליחת הודעה אחת %d</item>
+        <item quantity="two">שליחת שתי %d הודעות</item>
+        <item quantity="many">שליחת %d הודעות</item>
+    </plurals>
+    <plurals name="social_games_lucky_tickets_winners">
+        <item quantity="other">%1$d זוכים יוכרזו בעוד %2$d ימים</item>
+        <item quantity="one">%1$d זוכה יוכרז בעוד %2$d יום</item>
+        <item quantity="two">%1$d זוכים יוכרזו בעוד %2$d ימים</item>
+        <item quantity="many">%1$d זוכים יוכרזו בעוד %2$d ימים</item>
+    </plurals>
+    <plurals name="start_premium_exclusive_fans">
+        <item quantity="other">+%1$d מעריצים אקסלוסיביים</item>
+        <item quantity="one">+%1$d מעריץ אקסלוסיבי אחד</item>
+        <item quantity="two">+%1$d שני מעריצים אקסלוסיביים</item>
+        <item quantity="many">+%1$d מעריצים אקסלוסיבים</item>
+    </plurals>
+    <plurals name="start_premium_invite_limitation">
+        <item quantity="other">ניתן להזמין עד %1$d אנשים ל-Premium.</item>
+        <item quantity="one">ניתן להזמין אדם %1$d ל-Premium.</item>
+        <item quantity="two">ניתן להזמין עד %1$d אנשים ל-Premium.</item>
+        <item quantity="many">ניתן להזמין עד %1$d אנשים ל-Premium.</item>
+    </plurals>
+    <plurals name="tc_message_select_actionbar_title_selected">
+        <item quantity="other">%d נבחר/ה</item>
+        <item quantity="one">%d נבחר/ה</item>
+        <item quantity="two">%d נבחר/ה</item>
+        <item quantity="many">%d נבחר/ה</item>
+    </plurals>
+    <plurals name="vip_lounge_x_crowns_required_message">
+        <item quantity="other">%1$d כתרים נדרשים</item>
+        <item quantity="one">%1$d כתר נדרש</item>
+        <item quantity="two">%1$d כתרים נדרשים</item>
+        <item quantity="many">%1$d כתרים נדרשים</item>
+    </plurals>
+    <plurals name="vip_store_item_subtitle_time_left">
+        <item quantity="other">נותרו %1$d ימים</item>
+        <item quantity="one">נותר פחות מיום %1$d</item>
+        <item quantity="two">נותרו פחות מיומיים</item>
+        <item quantity="many">נותרו פחות מ%1$d ימים</item>
+    </plurals>
+    <plurals name="vip_store_purchase_plan_duration">
+        <item quantity="other">%d ימים</item>
+        <item quantity="one">יום %d</item>
+        <item quantity="two">%d ימים</item>
+        <item quantity="many">%d ימים</item>
+    </plurals>
+    <plurals name="wheel_sticker_maximum_actions">
+        <item quantity="other">%d לכל היותר</item>
+        <item quantity="one">פעולה אחת %d לכל היותר</item>
+        <item quantity="two">שתי פעולות %d לכל היותר</item>
+        <item quantity="many">%d פעולות לכל היותר</item>
+    </plurals>
+    <plurals name="wheel_sticker_minimum_actions">
+        <item quantity="other">%d פעולות לכל הפחות</item>
+        <item quantity="one">פעולה אחת %d לכל הפחות</item>
+        <item quantity="two">שתי פעולות %d לכל הפחות</item>
+        <item quantity="many">%d פעולות לכל הפחות</item>
+    </plurals>
+</resources>

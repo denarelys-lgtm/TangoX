@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="account_temporary_expiration_days">
+        <item quantity="other">"Je blokkering wordt over 
+ %d dagen opgeheven"</item>
+        <item quantity="one">"Je blokkering wordt over 
+ 1 dag opgeheven"</item>
+    </plurals>
+    <plurals name="add_media_packs_plural">
+        <item quantity="other">%1$d contentpakketten toevoegen</item>
+        <item quantity="one">%1$d contentpakket toevoegen</item>
+    </plurals>
+    <plurals name="attach_media_button_text">
+        <item quantity="other">%1$d bestanden toevoegen</item>
+        <item quantity="one">%1$d bestand toevoegen</item>
+    </plurals>
+    <plurals name="bc_challenges_goal_diamonds_plural">
+        <item quantity="other">%d diamantjes</item>
+        <item quantity="one">%d diamantje</item>
+    </plurals>
+    <plurals name="bc_challenges_goal_followers_plural">
+        <item quantity="other">%d volgers</item>
+        <item quantity="one">%d volger</item>
+    </plurals>
+    <plurals name="bc_challenges_goal_viewers_plural">
+        <item quantity="other">%d kijkers</item>
+        <item quantity="one">%d kijker</item>
+    </plurals>
+    <plurals name="bell_notifications_new_followers">
+        <item quantity="other">%s volgers</item>
+        <item quantity="one">%s volger</item>
+    </plurals>
+    <plurals name="bell_notifications_new_gifts_in_posts">
+        <item quantity="other">%s cadeautjes in berichten</item>
+        <item quantity="one">%s cadeautje in berichten</item>
+    </plurals>
+    <plurals name="bell_notifications_new_subscribers">
+        <item quantity="other">%s abonnees</item>
+        <item quantity="one">%s abonnee</item>
+    </plurals>
+    <plurals name="blocked_countries_hint_toast">
+        <item quantity="other">Je kunt maximaal %1$d landen selecteren</item>
+        <item quantity="one">Je kunt maximaal %1$d land selecteren</item>
+    </plurals>
+    <plurals name="blocked_countries_success_days_toast">
+        <item quantity="other">Verborgen landen bijgewerkt. Je kunt dit over %1$d dagen weer wijzigen.</item>
+        <item quantity="one">Verborgen landen bijgewerkt. Je kunt dit over %1$d dag weer wijzigen.</item>
+    </plurals>
+    <plurals name="blocked_countries_success_hours_toast">
+        <item quantity="other">Verborgen landen bijgewerkt. Je kunt dit over %1$d uur weer wijzigen.</item>
+        <item quantity="one">Verborgen landen bijgewerkt. Je kunt dit over %1$d uur weer wijzigen.</item>
+    </plurals>
+    <plurals name="chat_cues_photo_count_label">
+        <item quantity="other">"%s FOTO'S"</item>
+        <item quantity="one">%s FOTO</item>
+    </plurals>
+    <plurals name="chat_cues_video_count_label">
+        <item quantity="other">"%s VIDEO'S"</item>
+        <item quantity="one">%s VIDEO</item>
+    </plurals>
+    <plurals name="comment_count">
+        <item quantity="other">%s reacties</item>
+        <item quantity="one">%s reactie</item>
+    </plurals>
+    <plurals name="content_pack_image">
+        <item quantity="other">"%d FOTO'S"</item>
+        <item quantity="one">%d FOTO</item>
+    </plurals>
+    <plurals name="content_pack_select_all_max_reached_toast_plural">
+        <item quantity="other">Je kunt maximaal %1$d contentpakketten selecteren</item>
+        <item quantity="one">Je kunt maximaal %1$d contentpakket selecteren</item>
+    </plurals>
+    <plurals name="content_pack_video">
+        <item quantity="other">"%d VIDEO'S"</item>
+        <item quantity="one">%d VIDEO</item>
+    </plurals>
+    <plurals name="creator_statistics_thumbnail_pic_count">
+        <item quantity="other">%1$d afbeeldingen</item>
+        <item quantity="one">%1$d afbeelding</item>
+    </plurals>
+    <plurals name="creator_statistics_thumbnail_videos_count">
+        <item quantity="other">"%1$d video's"</item>
+        <item quantity="one">%1$d video</item>
+    </plurals>
+    <plurals name="custom_gifts_confirm_video_subtitle">
+        <item quantity="other">"Je video is langer dan toegestaan.
+Alleen de eerste %s seconden wordt gebruikt."</item>
+        <item quantity="one">"Je video is langer dan toegestaan.
+Alleen de eerste %s seconde wordt gebruikt."</item>
+    </plurals>
+    <plurals name="custom_gifts_guidelines_info_duration_limit">
+        <item quantity="other">Het cadeautje kan &lt;b>%s seconden&lt;/b> actief zijn</item>
+        <item quantity="one">Het cadeautje kan &lt;b>%s seconde&lt;/b> actief zijn</item>
+    </plurals>
+    <plurals name="custom_gifts_guidelines_info_monthly_limit">
+        <item quantity="other">Nog &lt;b>%1$s/%2$s&lt;/b> cadeautjes over deze maand</item>
+        <item quantity="one">Nog &lt;b>%1$s/%2$s&lt;/b> cadeautje over deze maand</item>
+    </plurals>
+    <plurals name="dating_invite_dater_coupons_title">
+        <item quantity="other">Gegarandeerde Coins in de eerste %1$d minuten!</item>
+        <item quantity="one">Gegarandeerde Coins in de eerste %1$d minuut!</item>
+    </plurals>
+    <plurals name="duration_days_plural">
+        <item quantity="other">%d dagen</item>
+        <item quantity="one">%d dag</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="other">%d uur</item>
+        <item quantity="one">%d uur</item>
+    </plurals>
+    <plurals name="duration_hours_plural">
+        <item quantity="other">%d uren</item>
+        <item quantity="one">%d uur</item>
+    </plurals>
+    <plurals name="duration_minutes">
+        <item quantity="other">%d minuten</item>
+        <item quantity="one">%d minuut</item>
+    </plurals>
+    <plurals name="duration_minutes_plural">
+        <item quantity="other">%d minuut</item>
+        <item quantity="one">%d minuut</item>
+    </plurals>
+    <plurals name="duration_seconds_plural">
+        <item quantity="other">%d seconden</item>
+        <item quantity="one">%d seconde</item>
+    </plurals>
+    <plurals name="err_gallery_limit_selected">
+        <item quantity="other">Je kunt slechts %1$.1f bestanden selecteren</item>
+        <item quantity="one">Je kunt slechts %1$.1f bestand selecteren</item>
+    </plurals>
+    <plurals name="exo_controls_fastforward_by_amount_description">
+        <item quantity="other">%d seconden vooruitspoelen</item>
+        <item quantity="one">%d seconde vooruitspoelen</item>
+    </plurals>
+    <plurals name="exo_controls_rewind_by_amount_description">
+        <item quantity="other">%d seconden terugspoelen</item>
+        <item quantity="one">%d seconde terugspoelen</item>
+    </plurals>
+    <plurals name="followed_by_your_friends">
+        <item quantity="other">Gevolgd door je %d vrienden of vriendinnen</item>
+        <item quantity="one">Gevolgd door je %d vriend of vriendin</item>
+    </plurals>
+    <plurals name="follower_title">
+        <item quantity="other">Volgers</item>
+        <item quantity="one">Volger</item>
+    </plurals>
+    <plurals name="following_title">
+        <item quantity="other">Volgen</item>
+        <item quantity="one">Volgt</item>
+    </plurals>
+    <plurals name="gallery_choose_at_least">
+        <item quantity="other">Selecteer ten minste %d bestanden</item>
+        <item quantity="one">Selecteer ten minste %d bestand</item>
+    </plurals>
+    <plurals name="hm_archived_moments_count">
+        <item quantity="other">Je hebt nog %1$s momenten in je archief</item>
+        <item quantity="one">Je hebt nog %1$s moment in je archief</item>
+    </plurals>
+    <plurals name="invite_and_earn_gifters_share_subtitle">
+        <item quantity="other">Ontvang %1$d%% in Diamonds over wat een nieuwe Gever die je voor Tango uitnodigt, uitgeeft gedurende %2$d maanden.</item>
+        <item quantity="one">Ontvang %1$d%% in Diamonds over wat een nieuwe Gever die je voor Tango uitnodigt, uitgeeft gedurende %2$d maand.</item>
+    </plurals>
+    <plurals name="invite_and_earn_pitch">
+        <item quantity="other">Nodig gevers uit en verdien gedurende %2$d maanden %1$d%% aan diamantjes van hun uitgaven.</item>
+        <item quantity="one">Nodig gevers uit en verdien gedurende %2$d maand %1$d%% aan diamantjes van hun uitgaven .</item>
+    </plurals>
+    <plurals name="language_preferences_minimum_limit">
+        <item quantity="other">Min. %d talen</item>
+        <item quantity="one">Min. %d taal</item>
+    </plurals>
+    <plurals name="like_count">
+        <item quantity="other">%s likes</item>
+        <item quantity="one">%s like</item>
+    </plurals>
+    <plurals name="max_media_size_label_plural">
+        <item quantity="other">Selecteer maximaal %d bestanden</item>
+        <item quantity="one">Selecteer maximaal %d bestand</item>
+    </plurals>
+    <plurals name="max_pinned_chat_count_message_plural">
+        <item quantity="other">Je kunt tot %d chatgesprekken vastzetten</item>
+        <item quantity="one">Je kunt maar %d chatgesprek vastzetten</item>
+    </plurals>
+    <plurals name="members_label_plural">
+        <item quantity="other">%s leden</item>
+        <item quantity="one">%s lid</item>
+    </plurals>
+    <plurals name="months_ago">
+        <item quantity="other">%1$d maanden</item>
+        <item quantity="one">%1$d maand</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d nieuwe meldingen</item>
+        <item quantity="one">%d nieuwe melding</item>
+    </plurals>
+    <plurals name="nickname_limitation_cooldown_days">
+        <item quantity="other">Je kunt je bijnaam opnieuw wijzigen over %1$d dagen</item>
+        <item quantity="one">Je kunt je bijnaam opnieuw wijzigen over %1$d dag</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_to_join">
+        <item quantity="other">om aan 1:1 deel te nemen · %s coins</item>
+        <item quantity="one">om aan 1:1 deel te nemen · %s coin</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_to_start">
+        <item quantity="other">om 1:1 te starten · %s coins</item>
+        <item quantity="one">om 1:1 te starten · %s coin</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_waiting">
+        <item quantity="other">Wachten · %s coins</item>
+        <item quantity="one">Wachten · %s coin</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_waiting_for_creator">
+        <item quantity="other">wachten op creator · %s coins</item>
+        <item quantity="one">wachten op creator · %s coin</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_waiting_for_gifter">
+        <item quantity="other">wachten op Gever · %s Coins</item>
+        <item quantity="one">wacht op Gever · %s Coin</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_your_move">
+        <item quantity="other">Jouw zet! · %s Coins</item>
+        <item quantity="one">Jouw beurt! · %s Coin</item>
+    </plurals>
+    <plurals name="referrals_invite_creators_subtitle">
+        <item quantity="other">Ontvang %2$d maanden lang %1$d%%💎 van de opnames van voorgedragen fans.</item>
+        <item quantity="one">Ontvang %2$d maand lang %1$d%%💎 van de opnames van voorgedragen fans.</item>
+    </plurals>
+    <plurals name="referrals_invite_supporters_subtitle">
+        <item quantity="other">Ontvang %2$d maanden lang %1$d%%💎 van de aankopen van voorgedragen fans.</item>
+        <item quantity="one">Ontvang %2$d maand lang %1$d%%💎 van de aankopen van voorgedragen fans.</item>
+    </plurals>
+    <plurals name="referrals_v5_new_plural">
+        <item quantity="other">%d NIEUWE</item>
+        <item quantity="one">%d NIEUWE</item>
+    </plurals>
+    <plurals name="select_countries_plural">
+        <item quantity="other">Selecteer ten minste %1$d landen</item>
+        <item quantity="one">Selecteer ten minste %1$d land</item>
+    </plurals>
+    <plurals name="send_n_messages_plural">
+        <item quantity="other">Verstuur %d berichten</item>
+        <item quantity="one">Verstuur %d bericht</item>
+    </plurals>
+    <plurals name="social_games_lucky_tickets_winners">
+        <item quantity="other">%1$d winnaars worden aangekondigd binnen maximaal %2$d dagen</item>
+        <item quantity="one">%1$d winnaar wordt aangekondigd binnen maximaal %2$d dag</item>
+    </plurals>
+    <plurals name="start_premium_exclusive_fans">
+        <item quantity="other">+%1$d Exclusieve fans</item>
+        <item quantity="one">+%1$d Exclusieve fan</item>
+    </plurals>
+    <plurals name="start_premium_invite_limitation">
+        <item quantity="other">Je kunt %1$d mensen uitnodigen voor Premium</item>
+        <item quantity="one">Je kunt %1$d persoon uitnodigen voor Premium</item>
+    </plurals>
+    <plurals name="tc_message_select_actionbar_title_selected">
+        <item quantity="other">%d geselecteerd</item>
+        <item quantity="one">%d geselecteerd</item>
+    </plurals>
+    <plurals name="vip_lounge_x_crowns_required_message">
+        <item quantity="other">%1$d kronen vereist</item>
+        <item quantity="one">%1$d kroon vereist</item>
+    </plurals>
+    <plurals name="vip_store_item_subtitle_time_left">
+        <item quantity="other">{1} d resterend</item>
+        <item quantity="one">minder dan {1} d resterend</item>
+    </plurals>
+    <plurals name="vip_store_purchase_plan_duration">
+        <item quantity="other">%d dagen</item>
+        <item quantity="one">%d dag</item>
+    </plurals>
+    <plurals name="wheel_sticker_maximum_actions">
+        <item quantity="other">Maximaal %d acties</item>
+        <item quantity="one">Maximaal %d actie</item>
+    </plurals>
+    <plurals name="wheel_sticker_minimum_actions">
+        <item quantity="other">Minimaal %d acties</item>
+        <item quantity="one">Minimaal %d actie</item>
+    </plurals>
+</resources>

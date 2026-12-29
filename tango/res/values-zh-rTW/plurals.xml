@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="account_temporary_expiration_days">
+        <item quantity="other">"您將要解除停權
+於 %d 天後"</item>
+    </plurals>
+    <plurals name="add_media_packs_plural">
+        <item quantity="other">新增 %1$d 個內容套件</item>
+    </plurals>
+    <plurals name="attach_media_button_text">
+        <item quantity="other">附加 %1$d 個檔案</item>
+    </plurals>
+    <plurals name="bc_challenges_goal_diamonds_plural">
+        <item quantity="other">%d Diamond</item>
+    </plurals>
+    <plurals name="bc_challenges_goal_followers_plural">
+        <item quantity="other">%d 名關注者</item>
+    </plurals>
+    <plurals name="bc_challenges_goal_viewers_plural">
+        <item quantity="other">%d 名觀眾</item>
+    </plurals>
+    <plurals name="bell_notifications_new_followers">
+        <item quantity="other">%s 名關注者</item>
+    </plurals>
+    <plurals name="bell_notifications_new_gifts_in_posts">
+        <item quantity="other">%s 份禮物送至貼文</item>
+    </plurals>
+    <plurals name="bell_notifications_new_subscribers">
+        <item quantity="other">%s 名訂閱者</item>
+    </plurals>
+    <plurals name="blocked_countries_hint_toast">
+        <item quantity="other">您最多可選擇 %1$d 個國家地區</item>
+    </plurals>
+    <plurals name="blocked_countries_success_days_toast">
+        <item quantity="other">已更新隱藏的國家地區。您可於 %1$d 天後再次變更。</item>
+    </plurals>
+    <plurals name="blocked_countries_success_hours_toast">
+        <item quantity="other">已更新隱藏的國家地區。您可於 %1$d 小時後再次變更。</item>
+    </plurals>
+    <plurals name="chat_cues_photo_count_label">
+        <item quantity="other">%s 張圖片</item>
+    </plurals>
+    <plurals name="chat_cues_video_count_label">
+        <item quantity="other">%s 部影片</item>
+    </plurals>
+    <plurals name="comment_count">
+        <item quantity="other">%s 個評論</item>
+    </plurals>
+    <plurals name="content_pack_image">
+        <item quantity="other">%d 張照片</item>
+    </plurals>
+    <plurals name="content_pack_select_all_max_reached_toast_plural">
+        <item quantity="other">您最多可選擇 %1$d 個內容套件</item>
+    </plurals>
+    <plurals name="content_pack_video">
+        <item quantity="other">%d 支影片</item>
+    </plurals>
+    <plurals name="creator_statistics_thumbnail_pic_count">
+        <item quantity="other">%1$d 張圖片</item>
+    </plurals>
+    <plurals name="creator_statistics_thumbnail_videos_count">
+        <item quantity="other">%1$d 影片</item>
+    </plurals>
+    <plurals name="custom_gifts_confirm_video_subtitle">
+        <item quantity="other">"您的影片超過了長度限制。
+只有開始的 %s 秒會被使用。"</item>
+    </plurals>
+    <plurals name="custom_gifts_guidelines_info_duration_limit">
+        <item quantity="other">禮物最多可持續 &lt;b>%s 秒 &lt;/b></item>
+    </plurals>
+    <plurals name="custom_gifts_guidelines_info_monthly_limit">
+        <item quantity="other">還剩 &lt;b>%1$s/%2$s&lt;/b> 每月禮物</item>
+    </plurals>
+    <plurals name="dating_invite_dater_coupons_title">
+        <item quantity="other">保證在最初的 %1$d 分鐘內獲得金幣！</item>
+    </plurals>
+    <plurals name="duration_days_plural">
+        <item quantity="other">%d 天</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="other">%d 小時</item>
+    </plurals>
+    <plurals name="duration_hours_plural">
+        <item quantity="other">%d 小時</item>
+    </plurals>
+    <plurals name="duration_minutes">
+        <item quantity="other">%d 分鐘</item>
+    </plurals>
+    <plurals name="duration_minutes_plural">
+        <item quantity="other">%d 分鐘</item>
+    </plurals>
+    <plurals name="duration_seconds_plural">
+        <item quantity="other">%d 秒</item>
+    </plurals>
+    <plurals name="err_gallery_limit_selected">
+        <item quantity="other">您只能選擇 1 個檔案</item>
+    </plurals>
+    <plurals name="exo_controls_fastforward_by_amount_description">
+        <item quantity="other">快轉 %d 秒</item>
+        <item quantity="one">快轉 %d 秒</item>
+    </plurals>
+    <plurals name="exo_controls_rewind_by_amount_description">
+        <item quantity="other">倒轉 %d 秒</item>
+        <item quantity="one">倒轉 %d 秒</item>
+    </plurals>
+    <plurals name="followed_by_your_friends">
+        <item quantity="other">關注者包含您的 %d 名好友</item>
+    </plurals>
+    <plurals name="follower_title">
+        <item quantity="other">關注者</item>
+    </plurals>
+    <plurals name="following_title">
+        <item quantity="other">關注</item>
+    </plurals>
+    <plurals name="gallery_choose_at_least">
+        <item quantity="other">請至少選取 %1$d 個檔案</item>
+    </plurals>
+    <plurals name="hm_archived_moments_count">
+        <item quantity="other">您的存檔中還有 %1$s 個精彩時刻</item>
+    </plurals>
+    <plurals name="invite_and_earn_gifters_share_subtitle">
+        <item quantity="other">邀請新送禮者加入 Tango，即可獲得其在 %2$d 個月內消費金額 %1$d%% 的鑽石回饋。</item>
+    </plurals>
+    <plurals name="invite_and_earn_pitch">
+        <item quantity="other">邀請送禮者，並從他們的消費中賺取 %1$d%% 的鑽石，持續 %2$d 個月</item>
+    </plurals>
+    <plurals name="language_preferences_minimum_limit">
+        <item quantity="other">至少選擇 %d 種語言</item>
+    </plurals>
+    <plurals name="like_count">
+        <item quantity="other">%s 個讚</item>
+    </plurals>
+    <plurals name="max_media_size_label_plural">
+        <item quantity="other">最多選取 %d 個檔案</item>
+    </plurals>
+    <plurals name="max_pinned_chat_count_message_plural">
+        <item quantity="other">您最多能釘選 %d 則聊天</item>
+    </plurals>
+    <plurals name="members_label_plural">
+        <item quantity="other">%s 名成員</item>
+    </plurals>
+    <plurals name="months_ago">
+        <item quantity="other">%1$d 個月</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d 則新通知</item>
+        <item quantity="one">%d 則新通知</item>
+    </plurals>
+    <plurals name="nickname_limitation_cooldown_days">
+        <item quantity="other">您可於 %1$d 天後再次變更暱稱</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_to_join">
+        <item quantity="other">加入一對一 · %s 金幣</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_to_start">
+        <item quantity="other">開始一對一 · %s 金幣</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_waiting">
+        <item quantity="other">等待中 · %s 金幣</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_waiting_for_creator">
+        <item quantity="other">等待創作者 · %s 金幣</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_waiting_for_gifter">
+        <item quantity="other">等待送禮者 · %s 金幣</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_your_move">
+        <item quantity="other">輪到您回應了！· %s 金幣</item>
+    </plurals>
+    <plurals name="referrals_invite_creators_subtitle">
+        <item quantity="other">獲得 %1$d%%💎 的推薦創作者提領，共 %2$d 個月</item>
+    </plurals>
+    <plurals name="referrals_invite_supporters_subtitle">
+        <item quantity="other">獲得 %1$d%%💎 的推薦支持者購買，共 %2$d 個月</item>
+    </plurals>
+    <plurals name="referrals_v5_new_plural">
+        <item quantity="other">%d 新增</item>
+    </plurals>
+    <plurals name="select_countries_plural">
+        <item quantity="other">請選擇至少 %1$d 個國家</item>
+    </plurals>
+    <plurals name="send_n_messages_plural">
+        <item quantity="other">傳送 %d 則訊息</item>
+    </plurals>
+    <plurals name="social_games_lucky_tickets_winners">
+        <item quantity="other">%1$d 位獲獎者將在 %2$d 天內宣布</item>
+    </plurals>
+    <plurals name="start_premium_exclusive_fans">
+        <item quantity="other">+%1$d 名獨家粉絲</item>
+    </plurals>
+    <plurals name="start_premium_invite_limitation">
+        <item quantity="other">您最多可邀請 %1$d 人加入 Premium</item>
+    </plurals>
+    <plurals name="tc_message_select_actionbar_title_selected">
+        <item quantity="other">已選取 %d 則</item>
+    </plurals>
+    <plurals name="vip_lounge_x_crowns_required_message">
+        <item quantity="other">%1$d 需要個皇冠</item>
+    </plurals>
+    <plurals name="vip_store_item_subtitle_time_left">
+        <item quantity="other">剩下 %1$d 天</item>
+    </plurals>
+    <plurals name="vip_store_purchase_plan_duration">
+        <item quantity="other">%d 天</item>
+    </plurals>
+    <plurals name="wheel_sticker_maximum_actions">
+        <item quantity="other">最多 %d 個動作</item>
+    </plurals>
+    <plurals name="wheel_sticker_minimum_actions">
+        <item quantity="other">最少 %d 個動作</item>
+    </plurals>
+</resources>

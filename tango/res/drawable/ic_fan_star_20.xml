@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="20.0dip" android:width="20.0dip" android:viewportWidth="20.0" android:viewportHeight="20.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="@drawable/$ic_fan_star_20__0" android:pathData="M10.874,3.372L12.709,6.938L16.676,7.578C17.462,7.705 17.776,8.658 17.217,9.22L14.38,12.07L14.996,16.039C15.118,16.821 14.294,17.412 13.582,17.052L10,15.246L6.418,17.052C5.706,17.412 4.882,16.821 5.004,16.039L5.613,12.114C5.617,12.086 5.608,12.058 5.588,12.038L2.783,9.22C2.224,8.658 2.538,7.705 3.324,7.578L7.291,6.938L9.126,3.372C9.49,2.665 10.51,2.665 10.874,3.372Z" android:fillType="evenOdd" />
+</vector>

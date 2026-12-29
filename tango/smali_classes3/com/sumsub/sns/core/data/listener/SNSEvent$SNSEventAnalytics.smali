@@ -1,0 +1,90 @@
+.class public final Lcom/sumsub/sns/core/data/listener/SNSEvent$SNSEventAnalytics;
+.super Lcom/sumsub/sns/core/data/listener/SNSEvent;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/sumsub/sns/core/data/listener/SNSEvent;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "SNSEventAnalytics"
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000\u0012\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0008\u0002\u0018\u00002\u00020\u0001B\r\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u00a2\u0006\u0002\u0010\u0004\u00a8\u0006\u0005"
+    }
+    d2 = {
+        "Lcom/sumsub/sns/core/data/listener/SNSEvent$SNSEventAnalytics;",
+        "Lcom/sumsub/sns/core/data/listener/SNSEvent;",
+        "event",
+        "Lcom/sumsub/sns/core/data/model/SNSTrackEvents;",
+        "(Lcom/sumsub/sns/core/data/model/SNSTrackEvents;)V",
+        "idensic-mobile-sdk-aar_defaultRelease"
+    }
+    k = 0x1
+    mv = {
+        0x1,
+        0x9,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
+
+# direct methods
+.method public constructor <init>(Lcom/sumsub/sns/core/data/model/SNSTrackEvents;)V
+    .locals 3
+
+    sget-object v0, Lcom/sumsub/sns/core/data/listener/SNSEvent$EventParams;->EventPayload:Lcom/sumsub/sns/core/data/listener/SNSEvent$EventParams;
+
+    invoke-virtual {v0}, Lcom/sumsub/sns/core/data/listener/SNSEvent$EventParams;->getValue()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {p1}, Lcom/sumsub/sns/core/data/model/SNSTrackEvents;->getPayload()Ljava/util/Map;
+
+    move-result-object v1
+
+    if-nez v1, :cond_0
+
+    sget-object v1, Lmqh;->a:Lmqh;
+
+    :cond_0
+    new-instance v2, Lkotlin/Pair;
+
+    invoke-direct {v2, v0, v1}, Lkotlin/Pair;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+
+    sget-object v0, Lcom/sumsub/sns/core/data/listener/SNSEvent$EventParams;->EventName:Lcom/sumsub/sns/core/data/listener/SNSEvent$EventParams;
+
+    invoke-virtual {v0}, Lcom/sumsub/sns/core/data/listener/SNSEvent$EventParams;->getValue()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {p1}, Lcom/sumsub/sns/core/data/model/SNSTrackEvents;->getActivity()Ljava/lang/String;
+
+    move-result-object p1
+
+    new-instance v1, Lkotlin/Pair;
+
+    invoke-direct {v1, v0, p1}, Lkotlin/Pair;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+
+    filled-new-array {v2, v1}, [Lkotlin/Pair;
+
+    move-result-object p1
+
+    invoke-static {p1}, Ltot;->e([Lkotlin/Pair;)Ljava/util/Map;
+
+    move-result-object p1
+
+    const/4 v0, 0x0
+
+    const-string v1, "Analytics"
+
+    invoke-direct {p0, v1, p1, v0}, Lcom/sumsub/sns/core/data/listener/SNSEvent;-><init>(Ljava/lang/String;Ljava/util/Map;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+
+    return-void
+.end method

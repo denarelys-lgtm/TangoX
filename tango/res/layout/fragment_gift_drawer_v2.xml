@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent" android:transitionName="contentTransition"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:layout_gravity="bottom" android:orientation="vertical" android:id="@id/container" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:id="@id/gift_drawer" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <View android:id="@id/space" android:layout_width="fill_parent" android:layout_height="@dimen/margin_14dp" />
+            <FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <androidx.appcompat.widget.AppCompatImageButton android:id="@id/back_button" android:background="@drawable/btn_tangoout_dial" android:visibility="gone" android:layout_width="32.0dip" android:layout_height="32.0dip" android:layout_marginTop="@dimen/margin_6dp" android:src="@drawable/arrow_left_filled_mirrorable" android:contentDescription="@string/back" android:layout_marginStart="@dimen/margin_12dp" app:tint="@color/color_global_white" />
+                <include android:id="@id/header" android:layout_width="fill_parent" android:layout_height="wrap_content" layout="@layout/gift_drawer_v2_header" />
+                <include android:id="@id/header_edit_mode" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" layout="@layout/gift_drawer_v2_edit_mode_header" />
+            </FrameLayout>
+            <FrameLayout android:id="@id/helper_container" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+                <androidx.fragment.app.FragmentContainerView android:id="@id/container_gift_drawer_content" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+            </FrameLayout>
+        </LinearLayout>
+        <View android:id="@id/bottom_dark_gradient" android:layout_width="1.0dip" android:layout_height="0.0dip" />
+    </LinearLayout>
+    <me.tango.widget.lottie.TraceableLottieAnimationView android:id="@id/lottieAnimationView" android:layout_width="wrap_content" android:layout_height="wrap_content" app:lottie_autoPlay="true" app:lottie_fileName="glow.zip" app:lottie_loop="true" />
+</FrameLayout>

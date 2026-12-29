@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<me.tango.live.presentation.view.VisibilityControlFrameLayout android:id="@id/call_root" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent" android:keepScreenOn="true" android:splitMotionEvents="false"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:name="com.sgiggle.call_base.photobooth.VideoEntertainmentFragment" android:id="@id/live_activity__video_entertainment_fragment" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <com.facebook.drawee.view.SimpleDraweeView android:id="@id/fullscreen_user_avatar" android:background="@color/color_secondary_light_theme" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="fill_parent" app:placeholderImage="@drawable/ic_audio_only_no_avatar_stub" />
+    <FrameLayout android:id="@id/video_overlay_animation_container" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <FrameLayout android:layout_gravity="end" android:id="@id/pip_container" android:duplicateParentState="true" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent" app:layout_constraintEnd_toEndOf="parent" />
+    <androidx.coordinatorlayout.widget.CoordinatorLayout android:id="@id/live_panel_coordinator" android:duplicateParentState="true" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <me.tango.android.biganimation.view.BigAnimationView android:id="@id/stream_intro_animation" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <me.tango.widget.lottie.TraceableLottieAnimationView android:layout_gravity="center" android:id="@id/equalizer" android:visibility="invisible" android:layout_width="80.0dip" android:layout_height="80.0dip" app:lottie_autoPlay="true" app:lottie_fileName="audio_only_equalizer.json" app:lottie_loop="true" />
+        <View android:layout_gravity="bottom" android:id="@id/bottomGradient" android:background="@drawable/black_shader_down_48" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen/messages_background_height_streamer" />
+        <include android:layout_width="fill_parent" android:layout_height="fill_parent" layout="@layout/live_broadcast_recorder_overlay" />
+        <View android:id="@id/tcnn_ancor" android:layout_width="0.0dip" android:layout_height="0.0dip" />
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_gravity="end" android:id="@id/pip_constraint_container" android:layout_width="wrap_content" android:layout_height="fill_parent">
+        <FrameLayout android:id="@id/show_pip_button" android:layout_width="48.0dip" android:layout_height="88.0dip" android:alpha="0.0" android:paddingStart="24.0dip" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" app:layout_constraintVertical_bias="0.25">
+            <ImageView android:background="@drawable/rounded_rect_start_16_shader_48" android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@drawable/ic_expand_pip" />
+        </FrameLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <FrameLayout android:id="@id/zego_games_container" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <ViewStub android:id="@id/giftersBattleViewStub" android:layout="@layout/live_gifters_battle_fragment" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/recorder_stream_stats_top_margin" />
+    <TextView android:textSize="@dimen/text_size_small" android:textStyle="bold" android:textColor="@color/color_global_white" android:gravity="center" android:id="@id/progressBar" android:background="#8f555555" android:visibility="gone" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@string/connecting" />
+    <ViewStub android:id="@id/private_upgrade_view_stub" android:layout="@layout/live_broadcast_recorder_premium_upgrade_layout" android:inflatedId="@id/private_upgrade_shader" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <me.tango.android.biganimation.view.BigAnimationView android:id="@id/big_animation" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:elevation="1.0dip" />
+    <FrameLayout android:id="@id/lw_fragment_container" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:elevation="1.0dip" />
+    <ViewStub android:layout_gravity="center" android:id="@id/gfycatPlayerStub" android:layout="@layout/live_broadcast_gfycat_player_layout" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <include android:layout_gravity="center" android:id="@id/fallbackGiftAnimationView" android:layout_width="@dimen/fallback_gift_animation_view_size" android:layout_height="@dimen/fallback_gift_animation_view_size" layout="@layout/fallback_live_gift_animation_view" />
+    <include android:layout_gravity="bottom" android:layout_width="fill_parent" android:layout_height="160.0dip" layout="@layout/live_animation_message" />
+    <FrameLayout android:id="@id/start_private_container" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <androidx.coordinatorlayout.widget.CoordinatorLayout android:id="@id/notification_container" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <ViewStub android:id="@id/battleStateAnimationStub" android:layout="@layout/battle_animation_single_view" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <View android:layout_gravity="center_horizontal" android:id="@id/profileGiftTargetView" android:layout_width="1.0dip" android:layout_height="1.0dip" android:layout_marginTop="150.0dip" />
+    <FrameLayout android:id="@id/layout_pip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <me.tango.widget.lottie.TraceableLottieAnimationView android:layout_gravity="center" android:id="@id/pip_equalizer" android:background="@drawable/background_pip_equalizer" android:padding="14.0dip" android:visibility="gone" android:layout_width="56.0dip" android:layout_height="56.0dip" app:lottie_autoPlay="false" app:lottie_fileName="audio_only_equalizer.json" app:lottie_loop="true" />
+        <ImageView android:layout_gravity="center" android:id="@id/pip_mute_indicator" android:background="@drawable/background_pip_equalizer" android:padding="8.0dip" android:visibility="gone" android:layout_width="56.0dip" android:layout_height="56.0dip" android:src="@drawable/ic_mic_off_unfilled" android:contentDescription="@null" />
+        <ImageView android:layout_gravity="start|bottom|center" android:id="@id/multi_stream_indicator" android:visibility="gone" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginBottom="8.0dip" android:contentDescription="@null" android:layout_marginStart="8.0dip" app:tint="@color/color_global_white" />
+        <FrameLayout android:id="@id/layout_poor_connection" android:background="@color/color_black_shader_48" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <TextView android:textColor="@color/color_global_white" android:gravity="center" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/poor_connection" android:drawablePadding="8.0dip" app:drawableTint="@color/color_global_white" app:drawableTopCompat="@drawable/ic_warning_no_fill_white_32" style="@style/Headline6" />
+        </FrameLayout>
+    </FrameLayout>
+    <FrameLayout android:id="@id/overlayContainer" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <FrameLayout android:layout_gravity="end" android:id="@id/audio_room_container" android:layout_width="94.0dip" android:layout_height="fill_parent" />
+    <FrameLayout android:id="@id/live_fragment_container" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <FrameLayout android:id="@id/gif_gift_picker_container" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <FrameLayout android:layout_gravity="bottom" android:id="@id/casual_game_frame_container" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="0.0dip" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" />
+    <FrameLayout android:id="@id/mini_profile_container" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <FrameLayout android:id="@id/mini_profile_gift_drawer_container" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <View android:layout_gravity="end|bottom|center" android:id="@id/profileGiftFromView" android:layout_width="100.0dip" android:layout_height="100.0dip" />
+</me.tango.live.presentation.view.VisibilityControlFrameLayout>

@@ -1,0 +1,136 @@
+.class public final Lkbz;
+.super Lt6a;
+.source "SourceFile"
+
+
+# instance fields
+.field public final c:Lesg;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 2
+
+    invoke-direct {p0}, Lt6a;-><init>()V
+
+    new-instance v0, Lesg;
+
+    const/4 v1, 0x0
+
+    invoke-direct {v0, v1}, Lesg;-><init>(I)V
+
+    iput-object v0, p0, Lkbz;->c:Lesg;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final M(Lkotlin/coroutines/CoroutineContext;)Z
+    .locals 1
+
+    sget-object v0, Losg;->a:Likf;
+
+    sget-object v0, Ldbt;->a:Ltpn;
+
+    iget-object v0, v0, Ltpn;->f:Ltpn;
+
+    invoke-virtual {v0, p1}, Ltpn;->M(Lkotlin/coroutines/CoroutineContext;)Z
+
+    move-result p1
+
+    const/4 v0, 0x1
+
+    if-eqz p1, :cond_0
+
+    return v0
+
+    :cond_0
+    iget-object p0, p0, Lkbz;->c:Lesg;
+
+    iget-boolean p1, p0, Lesg;->b:Z
+
+    if-nez p1, :cond_2
+
+    iget-boolean p0, p0, Lesg;->a:Z
+
+    if-nez p0, :cond_1
+
+    goto :goto_0
+
+    :cond_1
+    const/4 p0, 0x0
+
+    goto :goto_1
+
+    :cond_2
+    :goto_0
+    move p0, v0
+
+    :goto_1
+    xor-int/2addr p0, v0
+
+    return p0
+.end method
+
+.method public final m(Lkotlin/coroutines/CoroutineContext;Ljava/lang/Runnable;)V
+    .locals 3
+
+    sget-object v0, Losg;->a:Likf;
+
+    sget-object v0, Ldbt;->a:Ltpn;
+
+    iget-object v0, v0, Ltpn;->f:Ltpn;
+
+    invoke-virtual {v0, p1}, Ltpn;->M(Lkotlin/coroutines/CoroutineContext;)Z
+
+    move-result v1
+
+    iget-object p0, p0, Lkbz;->c:Lesg;
+
+    if-nez v1, :cond_2
+
+    iget-boolean v1, p0, Lesg;->b:Z
+
+    if-nez v1, :cond_2
+
+    iget-boolean v1, p0, Lesg;->a:Z
+
+    if-nez v1, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    iget-object p1, p0, Lesg;->d:Ljava/lang/Object;
+
+    check-cast p1, Ljava/util/ArrayDeque;
+
+    invoke-virtual {p1, p2}, Ljava/util/ArrayDeque;->offer(Ljava/lang/Object;)Z
+
+    move-result p1
+
+    if-eqz p1, :cond_1
+
+    invoke-virtual {p0}, Lesg;->a()V
+
+    return-void
+
+    :cond_1
+    const-string p0, "cannot enqueue any more runnables"
+
+    invoke-static {p0}, Lob50;->k(Ljava/lang/String;)V
+
+    return-void
+
+    :cond_2
+    :goto_0
+    new-instance v1, Ldsg;
+
+    const/4 v2, 0x0
+
+    invoke-direct {v1, v2, p0, p2}, Ldsg;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+
+    invoke-virtual {v0, p1, v1}, Ltpn;->m(Lkotlin/coroutines/CoroutineContext;Ljava/lang/Runnable;)V
+
+    return-void
+.end method

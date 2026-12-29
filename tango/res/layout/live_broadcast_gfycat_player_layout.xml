@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView android:id="@id/gfycat_player_holder" android:background="@color/color_global_white" android:layout_width="wrap_content" android:layout_height="wrap_content" app:cardCornerRadius="65.0dip" app:cardElevation="10.0dip" app:contentPadding="10.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.facebook.drawee.view.SimpleDraweeView android:id="@id/imageView" android:background="@drawable/gfycat_player_background" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="300.0dip" />
+</androidx.cardview.widget.CardView>

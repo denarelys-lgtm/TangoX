@@ -1,0 +1,56 @@
+{
+  "autoBeautyFilters": [
+    {
+      "id": "v_face",
+      "value": 0.0
+    },
+    {
+      "id": "cheek_thin",
+      "value": 0.0
+    },
+    {
+      "id": "cheek_small",
+      "value": 0.0
+    },
+    {
+      "id": "cheek_narrow",
+      "value": 0.0
+    },
+    {
+      "id": "nose",
+      "value": 0.0
+    },
+    {
+      "id": "eye_enlarge",
+      "value": 0.0
+    },
+    {
+      "id": "eye_distance",
+      "value": 0.0
+    },
+    {
+      "id": "mouth",
+      "value": 0.0
+    },
+    {
+      "id": "fine_smooth",
+      "value": 0.7
+    },
+    {
+      "id": "whiten",
+      "value": 0.7
+    },
+    {
+      "id": "tooth_whiten",
+      "value": 1.0
+    },
+    {
+      "id": "ruddy",
+      "value": 1.0
+    },
+    {
+      "id": "remove_pouch_strength",
+      "value": 1.0
+    }
+  ]
+}

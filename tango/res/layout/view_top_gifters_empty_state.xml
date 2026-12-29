@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_gravity="center" android:orientation="vertical" android:id="@id/container" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_user_in_space_64" app:tint="?colorSecondary" />
+    <TextView android:gravity="center" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margin_8dp" android:text="@string/live_top_gifters_list_empty_text" android:layout_marginHorizontal="@dimen/margin_32dp" />
+    <com.google.android.material.button.MaterialButton android:layout_gravity="center" android:id="@id/goLiveButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margin_16dp" android:text="@string/tc_message_go_live_cta" android:paddingStart="@dimen/margin_32dp" android:paddingEnd="@dimen/margin_32dp" app:icon="@drawable/ic_live_camera" app:iconTint="@color/color_label_cta" style="@style/LargeButton.Primary" />
+</LinearLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.LinearLayoutCompat android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="56.0dip" android:layout_marginTop="8.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center_vertical" android:id="@id/categoryImage" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginStart="16.0dip" />
+    <androidx.appcompat.widget.AppCompatTextView android:textSize="13.0sp" android:textStyle="bold" android:textColor="@color/neutralDark" android:gravity="start" android:layout_gravity="center_vertical" android:id="@id/categoryName" android:layout_width="fill_parent" android:layout_height="wrap_content" android:textDirection="locale" android:layout_marginStart="8.0dip" android:layout_marginEnd="16.0dip" />
+</androidx.appcompat.widget.LinearLayoutCompat>

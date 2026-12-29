@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:gravity="center" android:height="@dimen/checkbox_small_size" android:width="@dimen/checkbox_small_size">
+        <shape android:shape="ring" android:innerRadiusRatio="@integer/checkbox_small_inner_radius_ratio" android:useLevel="false" android:thickness="@dimen/checkbox_ring_thickness">
+            <gradient android:startColor="@color/color_subscription_gradient_start" android:endColor="@color/color_subscription_gradient_end" android:angle="225.0" android:type="linear" android:centerColor="@color/color_subscription_gradient_centre" />
+        </shape>
+    </item>
+</layer-list>

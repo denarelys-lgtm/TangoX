@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:gravity="center" android:height="@dimen/radiobutton_medium_size" android:width="@dimen/radiobutton_medium_size">
+        <shape android:shape="ring" android:innerRadiusRatio="@integer/radiobutton_medium_inner_radius_ratio" android:useLevel="false" android:thickness="@dimen/radiobutton_ring_thickness">
+            <gradient android:startColor="@color/color_tango_gradient_start" android:endColor="@color/color_tango_gradient_end" android:angle="135.0" android:type="linear" />
+        </shape>
+    </item>
+    <item android:gravity="center" android:height="@dimen/radiobutton_medium_inner_size" android:width="@dimen/radiobutton_medium_inner_size">
+        <shape android:shape="oval">
+            <gradient android:startColor="@color/color_tango_gradient_start" android:endColor="@color/color_tango_gradient_end" android:angle="135.0" android:type="linear" />
+        </shape>
+    </item>
+</layer-list>

@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView android:textColor="?colorPrimary" android:gravity="center" android:tag="layout/item_my_wallet_transaction_history_header_0" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/transactions_history" style="@style/Headline3"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/editorTextTypefaceBtn" android:layout_width="46.0dip" android:layout_height="35.0dip" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <ImageView android:id="@id/editorTextFillBtn" android:background="@drawable/ve_new_editor_text_action_item_background" android:padding="4.0dip" android:layout_width="46.0dip" android:layout_height="35.0dip" android:layout_marginStart="10.0dip" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toEndOf="@id/editorTextTypefaceBtn" app:layout_constraintTop_toTopOf="parent" />
+    <ImageView android:id="@id/editorTextAlignBtn" android:background="@drawable/ve_new_editor_text_action_item_background" android:layout_width="46.0dip" android:layout_height="35.0dip" android:layout_marginStart="10.0dip" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toEndOf="@id/editorTextFillBtn" app:layout_constraintTop_toTopOf="parent" />
+    <ImageView android:id="@id/editorTextColorBtn" android:layout_width="46.0dip" android:layout_height="35.0dip" android:layout_marginStart="10.0dip" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toEndOf="@id/editorTextAlignBtn" app:layout_constraintTop_toTopOf="parent" />
+    <androidx.constraintlayout.widget.Group android:id="@id/editorTextAppearanceParamsGroup" android:layout_width="wrap_content" android:layout_height="wrap_content" app:constraint_referenced_ids="editorTextAlignBtn,editorTextFillBtn" />
+    <androidx.constraintlayout.widget.Group android:id="@id/editorTextSettingParamsGroup" android:layout_width="wrap_content" android:layout_height="wrap_content" app:constraint_referenced_ids="editorTextAlignBtn,editorTextFillBtn,editorTextColorBtn,editorTextTypefaceBtn" />
+</merge>

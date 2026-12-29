@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="call_in_progress_answercta_text">接听</string>
+    <string name="call_in_progress_ignorecta_text">忽略</string>
+    <string name="call_in_progress_notification_text">触摸返回通话。</string>
+    <string name="call_in_progress_notification_title">Tango 通话进行中</string>
+    <string name="callhandler_cannot_call_toast">现在无法通话。</string>
+    <string name="cancel">取消</string>
+    <string name="done_button">完成</string>
+    <string name="fsm_mgp_loading_reload_game">重新加载</string>
+    <string name="fsm_mgp_loading_tip_fail">加载失败</string>
+    <string name="fsm_mgp_loading_tip_fail_upgrade">加载失败，请升级</string>
+    <string name="fsm_mgp_loading_tip_loading">正在加载…</string>
+    <string name="incall_turn_camera_on_dialog_message">您是否希望打开您的摄像头？</string>
+    <string name="incall_turn_camera_on_dialog_message_for_features">这将打开您的摄像头。</string>
+    <string name="mute_button_text">静音</string>
+    <string name="new_label">新的</string>
+    <string name="no">否</string>
+    <string name="no_thanks">不，谢谢</string>
+    <string name="ok">确定</string>
+    <string name="processing_text">正在处理……</string>
+    <string name="tab_badge_error">！</string>
+    <string name="tab_badge_many">*</string>
+    <string name="tab_badge_new">···</string>
+    <string name="taking_photo_failed">拍照失败，请检查是否有空间来保存照片</string>
+    <string name="talkback_call_in_progress">通话中</string>
+    <string name="tc_choosing_existing_photo_failed">抱歉，无法选择现有照片</string>
+    <string name="yes">是</string>
+</resources>

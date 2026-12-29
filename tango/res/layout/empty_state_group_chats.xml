@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView android:textColor="?colorSecondary" android:gravity="center_horizontal" android:id="@id/text_view_empty_state" android:layout_width="fill_parent" android:layout_height="wrap_content" android:drawablePadding="@dimen/empty_state_group_chats_text_drawable_padding" app:drawableTint="?colorSecondary" style="@style/Paragraph4"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/giftSelectionContainer" android:tag="layout/item_gift_selection_0" android:background="?selectableItemBackground" android:layout_width="fill_parent" android:layout_height="@dimen/sticker_selection_item_height"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/stickerSelectionBackground" android:tag="binding_1" android:layout_width="96.0dip" android:layout_height="96.0dip" android:layout_marginTop="@dimen/margin_8dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <TextView android:id="@id/stickerSelectionText" android:tag="binding_2" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/margin_8dp" android:text="@string/gift_capitalized" android:layout_marginStart="@dimen/margin_16dp" android:layout_marginEnd="@dimen/margin_16dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" style="@style/StickerSelectionText" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="account_temporary_expiration_days">
+        <item quantity="other">"%d 일 후에 
+ 정지 해제됩니다"</item>
+    </plurals>
+    <plurals name="add_media_packs_plural">
+        <item quantity="other">%1$d개 콘텐츠 팩 추가</item>
+    </plurals>
+    <plurals name="attach_media_button_text">
+        <item quantity="other">파일 %1$d개 첨부</item>
+    </plurals>
+    <plurals name="bc_challenges_goal_diamonds_plural">
+        <item quantity="other">%d개의 다이아몬드</item>
+    </plurals>
+    <plurals name="bc_challenges_goal_followers_plural">
+        <item quantity="other">%d명의 팔로워</item>
+    </plurals>
+    <plurals name="bc_challenges_goal_viewers_plural">
+        <item quantity="other">%d명의 시청자</item>
+    </plurals>
+    <plurals name="bell_notifications_new_followers">
+        <item quantity="other">%s명의 팔로워</item>
+    </plurals>
+    <plurals name="bell_notifications_new_gifts_in_posts">
+        <item quantity="other">게시물에 %s개의 선물</item>
+    </plurals>
+    <plurals name="bell_notifications_new_subscribers">
+        <item quantity="other">%s명의 구독자</item>
+    </plurals>
+    <plurals name="blocked_countries_hint_toast">
+        <item quantity="other">최대 %1$d개 국가를 선택할 수 있습니다.</item>
+    </plurals>
+    <plurals name="blocked_countries_success_days_toast">
+        <item quantity="other">숨긴 국가가 변경되었습니다. %1$d일 후에 다시 변경할 수 있습니다.</item>
+    </plurals>
+    <plurals name="blocked_countries_success_hours_toast">
+        <item quantity="other">숨긴 국가가 변경되었습니다. %1$d시간 후에 다시 변경할 수 있습니다.</item>
+    </plurals>
+    <plurals name="chat_cues_photo_count_label">
+        <item quantity="other">사진 %s장</item>
+    </plurals>
+    <plurals name="chat_cues_video_count_label">
+        <item quantity="other">동영상 %s개</item>
+    </plurals>
+    <plurals name="comment_count">
+        <item quantity="other">%s개 코멘트</item>
+    </plurals>
+    <plurals name="content_pack_image">
+        <item quantity="other">%d 사진</item>
+    </plurals>
+    <plurals name="content_pack_select_all_max_reached_toast_plural">
+        <item quantity="other">최대 %1$d개의 콘텐츠 팩을 선택할 수 있습니다</item>
+    </plurals>
+    <plurals name="content_pack_video">
+        <item quantity="other">%d 동영상</item>
+    </plurals>
+    <plurals name="creator_statistics_thumbnail_pic_count">
+        <item quantity="other">%1$d 개의 이미지</item>
+    </plurals>
+    <plurals name="creator_statistics_thumbnail_videos_count">
+        <item quantity="other">%1$d 동영상</item>
+    </plurals>
+    <plurals name="custom_gifts_confirm_video_subtitle">
+        <item quantity="other">"동영상이 제한 길이를 초과합니다.
+첫 %s초만 사용됩니다."</item>
+    </plurals>
+    <plurals name="custom_gifts_guidelines_info_duration_limit">
+        <item quantity="other">선물은 최대 &lt;b>%s초&lt;/b>까지 됩니다</item>
+    </plurals>
+    <plurals name="custom_gifts_guidelines_info_monthly_limit">
+        <item quantity="other">&lt;b>%1$s/%2$s&lt;/b> 월간 선물 남음</item>
+    </plurals>
+    <plurals name="dating_invite_dater_coupons_title">
+        <item quantity="other">첫 %1$d분 안에 코인 보장!</item>
+    </plurals>
+    <plurals name="duration_days_plural">
+        <item quantity="other">%d일</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="other">%d시간</item>
+    </plurals>
+    <plurals name="duration_hours_plural">
+        <item quantity="other">%d시간</item>
+    </plurals>
+    <plurals name="duration_minutes">
+        <item quantity="other">%d분</item>
+    </plurals>
+    <plurals name="duration_minutes_plural">
+        <item quantity="other">%d분</item>
+    </plurals>
+    <plurals name="duration_seconds_plural">
+        <item quantity="other">%d초</item>
+    </plurals>
+    <plurals name="err_gallery_limit_selected">
+        <item quantity="other">파일은 %1$d개만 선택할 수 있습니다</item>
+    </plurals>
+    <plurals name="exo_controls_fastforward_by_amount_description">
+        <item quantity="other">%d초 빨리 감기</item>
+        <item quantity="one">%d초 빨리 감기</item>
+    </plurals>
+    <plurals name="exo_controls_rewind_by_amount_description">
+        <item quantity="other">%d초 되감기</item>
+        <item quantity="one">%d초 되감기</item>
+    </plurals>
+    <plurals name="followed_by_your_friends">
+        <item quantity="other">%d명의 친구가 팔로우함</item>
+    </plurals>
+    <plurals name="follower_title">
+        <item quantity="other">팔로워</item>
+    </plurals>
+    <plurals name="following_title">
+        <item quantity="other">팔로잉</item>
+    </plurals>
+    <plurals name="gallery_choose_at_least">
+        <item quantity="other">%1$d개 파일 이상 선택</item>
+    </plurals>
+    <plurals name="hm_archived_moments_count">
+        <item quantity="other">아카이브에 %1$s개의 모먼츠가 더 있습니다</item>
+    </plurals>
+    <plurals name="invite_and_earn_gifters_share_subtitle">
+        <item quantity="other">초대한 모든 기프터가 %2$d개월 동안 지출하는 금액의 %1$d%%를 다이아몬드로 받아요.</item>
+    </plurals>
+    <plurals name="invite_and_earn_pitch">
+        <item quantity="other">기프터를 초대하면 %2$d개월 동안 기프터가 사용한 금액의 %1$d%%를 다이아몬드로 받아요.</item>
+    </plurals>
+    <plurals name="language_preferences_minimum_limit">
+        <item quantity="other">%d개 이상의 언어 선택</item>
+    </plurals>
+    <plurals name="like_count">
+        <item quantity="other">%s개 좋아요</item>
+    </plurals>
+    <plurals name="max_media_size_label_plural">
+        <item quantity="other">최대 %d개의 파일 선택</item>
+    </plurals>
+    <plurals name="max_pinned_chat_count_message_plural">
+        <item quantity="other">최대 %d개의 채팅을 고정할 수 있습니다</item>
+    </plurals>
+    <plurals name="members_label_plural">
+        <item quantity="other">%s명의 회원</item>
+    </plurals>
+    <plurals name="months_ago">
+        <item quantity="other">%1$d개월</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">새 알림 %d개</item>
+        <item quantity="one">새 알림 %d개</item>
+    </plurals>
+    <plurals name="nickname_limitation_cooldown_days">
+        <item quantity="other">%1$d일 후에 닉네임을 다시 변경할 수 있습니다.</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_to_join">
+        <item quantity="other">1:1 참여 · %s 코인</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_to_start">
+        <item quantity="other">1:1 시작 · %s 코인</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_waiting">
+        <item quantity="other">대기 중 · %s 코인</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_waiting_for_creator">
+        <item quantity="other">크리에이터 대기 중 · %s 코인</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_waiting_for_gifter">
+        <item quantity="other">선물 후원자 대기 중 · %s 코인</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_your_move">
+        <item quantity="other">당신의 차례입니다! · %s 코인</item>
+    </plurals>
+    <plurals name="referrals_invite_creators_subtitle">
+        <item quantity="other">추천 크리에이터 인출금의 %1$d%%💎를 %2$d개월 동안 받으세요</item>
+    </plurals>
+    <plurals name="referrals_invite_supporters_subtitle">
+        <item quantity="other">추천 서포터가 구매한 금액의 %1$d%%💎를 %2$d개월 동안 받으세요</item>
+    </plurals>
+    <plurals name="referrals_v5_new_plural">
+        <item quantity="other">%d NEW</item>
+    </plurals>
+    <plurals name="select_countries_plural">
+        <item quantity="other">적어도 %1$d 개국을 선택하세요</item>
+    </plurals>
+    <plurals name="send_n_messages_plural">
+        <item quantity="other">%d개의 메시지 보내기</item>
+    </plurals>
+    <plurals name="social_games_lucky_tickets_winners">
+        <item quantity="other">%1$d명의 수상자가 %2$d일 이내에 발표됩니다</item>
+    </plurals>
+    <plurals name="start_premium_exclusive_fans">
+        <item quantity="other">+%1$d 익스클루시브 팬</item>
+    </plurals>
+    <plurals name="start_premium_invite_limitation">
+        <item quantity="other">Premium에 %1$d명을 초대할 수 있습니다</item>
+    </plurals>
+    <plurals name="tc_message_select_actionbar_title_selected">
+        <item quantity="other">%d개 선택됨</item>
+    </plurals>
+    <plurals name="vip_lounge_x_crowns_required_message">
+        <item quantity="other">%1$d 크라운 필요</item>
+    </plurals>
+    <plurals name="vip_store_item_subtitle_time_left">
+        <item quantity="other">%1$d일 남음</item>
+    </plurals>
+    <plurals name="vip_store_purchase_plan_duration">
+        <item quantity="other">%d 일</item>
+    </plurals>
+    <plurals name="wheel_sticker_maximum_actions">
+        <item quantity="other">최대 %d개의 액션</item>
+    </plurals>
+    <plurals name="wheel_sticker_minimum_actions">
+        <item quantity="other">최소 %d개의 액션</item>
+    </plurals>
+</resources>

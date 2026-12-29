@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textColor="?colorSecondary" android:ellipsize="end" android:gravity="start|center" android:id="@id/rateTranscriptionText" android:layout_width="wrap_content" android:layout_height="24.0dip" android:text="@string/offline_chat_transcription_rate_result_title" android:maxLines="1" android:layout_weight="1.0" style="@style/Paragraph3" />
+    <ImageView android:id="@id/transcriptionLike" android:visibility="visible" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/ic_thumbs_up_24_fill_no" android:layout_marginStart="16.0dip" app:tint="?colorSecondary" />
+    <ImageView android:id="@id/transcriptionDislike" android:visibility="visible" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/ic_thumbs_up_24_fill_no" android:scaleY="-1.0" android:layout_marginStart="16.0dip" app:tint="?colorSecondary" />
+</merge>

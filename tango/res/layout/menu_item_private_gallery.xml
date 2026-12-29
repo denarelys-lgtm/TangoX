@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:tag="layout/menu_item_private_gallery_0" style="@style/ProfileMenuItemLayout"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/vaultIcon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/content_menu_stroke" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:tint="?colorPrimary" />
+    <TextView android:textColor="?label_primary_active" android:id="@id/vaultTitle" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/tango_gallery" android:layout_marginStart="@dimen/margin_16dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toEndOf="@id/vaultIcon" app:layout_constraintTop_toTopOf="parent" style="@style/paragraph_body_l" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="start|center" android:orientation="horizontal" android:tag="layout/menu_item_ai_twin_0" android:clipChildren="false" android:clipToPadding="false" style="@style/ProfileMenuItemLayout"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:clipChildren="false" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <ImageView android:id="@id/aiTwinIcon" android:layout_width="32.0dip" android:layout_height="32.0dip" android:src="@drawable/ai_stroke" android:importantForAccessibility="no" app:tint="?colorPrimary" />
+        <ImageView android:layout_gravity="end|center|top" android:id="@id/aiTwinRedDot" android:tag="binding_1" android:layout_width="14.0dip" android:layout_height="14.0dip" android:layout_marginTop="-2.0dip" android:src="@drawable/bg_ai_twin_red_dot" android:importantForAccessibility="no" android:layout_marginEnd="-2.0dip" />
+    </FrameLayout>
+    <me.tango.profile_menu_settings.presentation.view.AiTwinShimmerTextView android:textAppearance="@style/Paragraph1" android:textColor="?colorPrimary" android:id="@id/tvSettingsActionTitle" android:tag="binding_2" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="@dimen/margin_16dp" />
+    <ImageView android:id="@id/aiTwinNewBadge" android:tag="binding_3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_gift_badge_new_v2" android:importantForAccessibility="no" android:layout_marginStart="@dimen/margin_16dp" />
+</LinearLayout>

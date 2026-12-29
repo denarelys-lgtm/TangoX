@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="24.0dip" android:width="24.0dip" android:viewportWidth="24.0" android:viewportHeight="24.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="@drawable/$ic_resend_message__0" android:pathData="M12,0L12,0A12,12 0,0 1,24 12L24,12A12,12 0,0 1,12 24L12,24A12,12 0,0 1,0 12L0,12A12,12 0,0 1,12 0z" />
+    <path android:fillColor="@color/color_label_cta" android:pathData="M10.396,5.691C10.07,5.436 10.012,4.964 10.267,4.638C10.522,4.312 10.993,4.254 11.32,4.509L13.126,5.919C13.287,6.046 13.39,6.232 13.41,6.436C13.431,6.64 13.366,6.843 13.233,6.999L11.903,8.549C11.633,8.863 11.159,8.899 10.845,8.63C10.531,8.36 10.495,7.886 10.764,7.572L10.939,7.369C8.826,7.851 7.25,9.741 7.25,12C7.25,14.623 9.377,16.75 12,16.75C14.623,16.75 16.75,14.623 16.75,12C16.75,11.585 17.086,11.25 17.5,11.25C17.914,11.25 18.25,11.585 18.25,12C18.25,15.451 15.452,18.25 12,18.25C8.548,18.25 5.75,15.451 5.75,12C5.75,9.009 7.851,6.509 10.657,5.894L10.396,5.691Z" android:fillType="evenOdd" />
+</vector>

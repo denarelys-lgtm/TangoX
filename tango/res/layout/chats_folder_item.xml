@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@drawable/folder_bg" android:layout_width="wrap_content" android:layout_height="32.0dip" android:layout_marginEnd="@dimen/margin_8dp" android:layout_marginVertical="@dimen/margin_16dp" android:paddingHorizontal="@dimen/margin_12dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textAppearance="@style/head_head_xs" android:textColor="@color/folder_name_color" android:id="@id/folder_title" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/unread_conversations_count" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <TextView android:textAppearance="@style/head_head_xs" android:textColor="@color/folder_name_color" android:id="@id/unread_conversations_count" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="4.0dip" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toEndOf="@id/folder_title" app:layout_constraintTop_toTopOf="parent" />
+</LinearLayout>

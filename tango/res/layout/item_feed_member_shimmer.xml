@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="64.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/image_view_avatar" android:background="@drawable/bg_shimmer_circle" android:layout_width="40.0dip" android:layout_height="40.0dip" android:layout_marginStart="16.0dip" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <TextView android:textAppearance="@style/Headline5" android:ellipsize="end" android:id="@id/text_view_name" android:background="@drawable/bg_shimmer_item" android:layout_width="124.0dip" android:layout_height="16.0dip" android:maxLines="1" android:layout_marginHorizontal="@dimen/item_feed_list_header_text_view_name_margin_horizontal" app:layout_constrainedWidth="true" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintHorizontal_bias="0.0" app:layout_constraintStart_toEndOf="@id/image_view_avatar" app:layout_constraintTop_toTopOf="parent" />
+    <View android:id="@id/image_view_subscribe" android:background="@drawable/bg_shimmer_circle" android:layout_width="32.0dip" android:layout_height="32.0dip" android:layout_marginEnd="16.0dip" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

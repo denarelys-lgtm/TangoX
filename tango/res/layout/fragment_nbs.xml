@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.Guideline android:orientation="horizontal" android:id="@id/topOffsetGuideline" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintGuide_begin="@dimen/margin_16dp" />
+    <FrameLayout android:id="@id/toolbar_group" android:layout_width="fill_parent" android:layout_height="44.0dip" app:layout_constraintTop_toBottomOf="@id/topOffsetGuideline">
+        <androidx.appcompat.widget.AppCompatImageButton android:layout_gravity="center_vertical" android:id="@id/btnBack" android:background="?selectableItemBackgroundBorderless" android:visibility="gone" android:layout_width="@dimen/nbs_toolbar_back_size" android:layout_height="@dimen/nbs_toolbar_back_size" android:src="@drawable/arrow_left_filled_mirrorable" android:scaleType="centerInside" android:contentDescription="@null" android:layout_marginStart="@dimen/nbs_toolbar_outer_offset" app:tint="?colorPrimary" />
+        <TextView android:textColor="?colorPrimary" android:ellipsize="end" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/tvTitle" android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxLines="1" android:singleLine="true" style="@style/Headline3" />
+    </FrameLayout>
+    <androidx.constraintlayout.widget.Barrier android:id="@id/toolbarBarrier" android:layout_width="wrap_content" android:layout_height="wrap_content" app:barrierDirection="bottom" app:constraint_referenced_ids="toolbar_group, header" />
+    <androidx.fragment.app.FragmentContainerView android:id="@id/content" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layout_constrainedHeight="true" app:layout_constraintBottom_toTopOf="@id/footer" app:layout_constraintTop_toBottomOf="@id/toolbarBarrier" app:layout_constraintVertical_bias="0.0" />
+    <FrameLayout android:id="@id/header" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layout_constraintTop_toTopOf="parent" />
+    <FrameLayout android:id="@id/footer" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

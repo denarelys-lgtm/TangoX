@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="46.0dip" android:width="46.0dip" android:viewportWidth="46.0" android:viewportHeight="46.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="@drawable/$ic_pip_accept_invite__0" android:pathData="M0.457,23.04C0.457,10.525 10.602,0.38 23.117,0.38C35.632,0.38 45.777,10.525 45.777,23.04C45.777,35.555 35.632,45.7 23.117,45.7C10.602,45.7 0.457,35.555 0.457,23.04Z" />
+    <path android:fillColor="@color/color_label_cta" android:pathData="M31.3,17.616C31.688,17.963 31.721,18.56 31.374,18.949L22.077,29.335C21.904,29.528 21.66,29.641 21.401,29.649C21.142,29.656 20.892,29.557 20.708,29.375L14.898,23.605C14.528,23.238 14.526,22.64 14.893,22.27C15.261,21.9 15.859,21.898 16.229,22.265L21.333,27.334L29.966,17.69C30.314,17.301 30.911,17.268 31.3,17.616Z" android:fillType="evenOdd" />
+</vector>

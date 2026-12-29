@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/pipSettingParentView" style="?pipParentStyle"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:id="@id/pipSettingTitleText" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="?pipTitleStyle" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/pipSettingActionsRecyclerView" android:overScrollMode="never" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/pipSettingTitleText" style="?pipActionRecyclerStyle" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/pipSettingLayoutRecyclerView" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/pipSettingActionsRecyclerView" style="?pipLayoutRecyclerStyle" />
+</androidx.constraintlayout.widget.ConstraintLayout>

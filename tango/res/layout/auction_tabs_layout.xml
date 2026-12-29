@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RadioGroup android:orientation="horizontal" android:id="@id/tabs" android:padding="@dimen/margin_2dp" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintHorizontal_bias="0.0" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <RadioButton android:id="@id/followingTab" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/auction_following_tab" android:layout_weight="1.0" style="@style/AuctionTabsButtonText" />
+        <RadioButton android:id="@id/allCardsTab" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/auction_all_tab" android:layout_weight="1.0" style="@style/AuctionTabsButtonText" />
+        <RadioButton android:id="@id/myBidsTab" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/auction_my_bids_header" android:layout_weight="1.0" style="@style/AuctionTabsButtonText" />
+    </RadioGroup>
+</merge>

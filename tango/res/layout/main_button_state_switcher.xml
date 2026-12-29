@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/mainButtonStateSwitcher" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <me.tango.dating.invitation.ui.button.switcher.PartiallyTransparentContainer android:id="@id/secondaryTransparentContainer" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.google.android.material.button.MaterialButton android:id="@id/secondaryButton" android:focusable="false" android:clickable="false" android:layout_width="fill_parent" android:layout_height="wrap_content" app:iconGravity="textStart" app:iconSize="32.0dip" app:iconTint="?colorPrimary" style="@style/LargeButton.Secondary" />
+    </me.tango.dating.invitation.ui.button.switcher.PartiallyTransparentContainer>
+    <me.tango.dating.invitation.ui.button.switcher.PartiallyTransparentContainer android:id="@id/primaryTransparentContainer" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.google.android.material.button.MaterialButton android:id="@id/primaryButton" android:focusable="false" android:clickable="false" android:layout_width="fill_parent" android:layout_height="wrap_content" app:iconGravity="textStart" app:iconSize="32.0dip" app:iconTint="@color/tango_label_cta_button_text" style="@style/LargeButton.Primary" />
+    </me.tango.dating.invitation.ui.button.switcher.PartiallyTransparentContainer>
+</FrameLayout>

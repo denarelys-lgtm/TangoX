@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Base.Theme.SplashScreen" parent="@style/Base.v27.Theme.SplashScreen" />
+    <style name="Base.Theme.SplashScreen.Light" parent="@style/Base.v27.Theme.SplashScreen.Light" />
+    <style name="Tango.Video.Base" parent="@style/Tango.Video">
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+    <style name="TangoBottomSheetDialogTheme.Dark" parent="@style/TangoBottomSheetDialogTheme">
+        <item name="android:backgroundDimAmount">0.48</item>
+        <item name="android:navigationBarColor">@color/color_background_shader_80_dark_theme</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="bottomSheetStyle">@style/TangoBottomSheetDark</item>
+        <item name="colorBackground">@color/color_background_dark_theme</item>
+        <item name="colorLoaderGradientBase">@color/color_loader_gradient_base_dark_theme</item>
+        <item name="colorLoaderGradientHighlight">@color/color_loader_gradient_highlight_dark_theme</item>
+        <item name="colorPrimary">@color/color_primary_dark_theme</item>
+        <item name="colorPrimaryDisabled">@color/color_primary_disabled_dark_theme</item>
+        <item name="colorSecondary">@color/color_secondary_dark_theme</item>
+        <item name="colorSecondaryBackground">@color/color_secondary_background_dark_theme</item>
+        <item name="colorStroke">@color/color_stroke_dark_theme</item>
+        <item name="colorStrokeTransparent">@color/color_stroke_disabled_dark_theme</item>
+        <item name="colorTertiary">@color/color_tertiary_dark_theme</item>
+        <item name="countDownTimerNumberTextAppearance">@style/CountDownTimerNumbers.Night</item>
+        <item name="countDownTimerTitleTextAppearance">@style/CountDownTimerCaptions.Night</item>
+        <item name="diamondIconColor">?colorTertiary</item>
+        <item name="editTextFilledOvalBackground">@drawable/edit_text_filled_oval_background_daynight</item>
+        <item name="icAvatarPlaceholderWithBg">@drawable/ic_avatar_placeholder_with_bg_dark</item>
+        <item name="tangoSelectionBackgroundColor">?colorSecondaryBackground</item>
+        <item name="tangoSelectionButton">@style/TangoSelectionButton</item>
+    </style>
+    <style name="TangoBottomSheetDialogTheme.DarkLegacy" parent="@style/TangoBottomSheetDialogTheme">
+        <item name="android:backgroundDimAmount">0.48</item>
+        <item name="android:navigationBarColor">@color/color_black_shader_72</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="bottomSheetStyle">@style/TangoBottomSheetDarkLegacy</item>
+        <item name="colorBackground">@color/color_background_dark_theme</item>
+        <item name="colorLoaderGradientBase">@color/color_loader_gradient_base_dark_theme</item>
+        <item name="colorLoaderGradientHighlight">@color/color_loader_gradient_highlight_dark_theme</item>
+        <item name="colorPrimary">@color/color_primary_dark_theme</item>
+        <item name="colorPrimaryDisabled">@color/color_primary_disabled</item>
+        <item name="colorSecondary">@color/color_secondary</item>
+        <item name="colorStroke">@color/color_stroke_dark_theme</item>
+        <item name="colorStrokeTransparent">@color/color_stroke_disabled</item>
+        <item name="colorTertiary">@color/color_white_shader_48</item>
+        <item name="countDownTimerNumberTextAppearance">@style/CountDownTimerNumbers.Dark</item>
+        <item name="countDownTimerTitleTextAppearance">@style/CountDownTimerCaptions.Dark</item>
+        <item name="diamondIconColor">@color/color_white_shader_64</item>
+        <item name="editTextFilledOvalBackground">@drawable/edit_text_filled_oval_background_on_dark</item>
+        <item name="icAvatarPlaceholderWithBg">@drawable/ic_avatar_placeholder_with_bg_fixed</item>
+        <item name="tangoSelectionBackgroundColor">?colorSecondaryBackground</item>
+        <item name="tangoSelectionButton">@style/TangoSelectionButton</item>
+    </style>
+    <style name="Base.v27.Theme.SplashScreen" parent="@style/Base.v21.Theme.SplashScreen">
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+    </style>
+    <style name="Base.v27.Theme.SplashScreen.Light" parent="@style/Base.v21.Theme.SplashScreen.Light">
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+    </style>
+</resources>

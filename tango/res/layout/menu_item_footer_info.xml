@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:tag="layout/menu_item_footer_info_0" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/ProfileMenuItemLayout"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:gravity="center" android:layout_gravity="center" android:id="@id/tvFooterInfoVersion" android:tag="binding_1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="24.0dip" android:layout_marginHorizontal="24.0dip" style="@style/ProfileMenuItemTextView.Secondary" />
+    <TextView android:gravity="center" android:layout_gravity="center" android:id="@id/tvFooterInfoTerms" android:tag="binding_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:layout_marginHorizontal="24.0dip" style="@style/ProfileMenuItemTextView.Secondary" />
+    <TextView android:gravity="center" android:layout_gravity="center" android:id="@id/tvFooterInfoCopyright" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:layout_marginBottom="24.0dip" android:text="@string/pref_about_copyright" android:layout_marginHorizontal="24.0dip" style="@style/ProfileMenuItemTextView.Secondary" />
+</LinearLayout>

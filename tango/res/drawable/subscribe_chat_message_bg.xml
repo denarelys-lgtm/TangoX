@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="120.0dip" android:width="284.0dip" android:viewportWidth="284.0" android:viewportHeight="120.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <group>
+        <clip-path android:pathData="M0,0h284v120h-284z" />
+        <path android:fillColor="@drawable/$subscribe_chat_message_bg__0" android:pathData="M0,0h284v120h-284z" />
+        <path android:fillColor="#ffffffff" android:pathData="M-8.653,130.285L4.432,129.392L12.552,139.686L15.756,126.963L28.049,122.399L16.967,115.397L16.419,102.265L6.349,110.696L-6.262,107.153L-1.399,119.34L-8.653,130.285Z" android:fillAlpha="0.24" />
+        <path android:fillColor="#ffffffff" android:pathData="M0.327,4.37L12.573,6.666L17.589,18.066L23.565,7.129L35.957,5.86L27.433,-3.218L30.056,-15.426L18.788,-10.071L8.035,-16.332L9.604,-3.967L0.327,4.37Z" android:fillAlpha="0.16" />
+        <path android:fillColor="#ffffffff" android:pathData="M107.087,25.766L118.885,11.559L137.265,13.279L127.407,-2.344L134.694,-19.308L116.793,-14.811L102.873,-27.006L101.688,-8.553L85.828,0.861L102.974,7.741L107.087,25.766Z" android:fillAlpha="0.24" />
+        <path android:fillColor="#ffffffff" android:pathData="M94.133,131.895L110.556,127.603L123.364,138.733L124.368,121.782L138.899,113.014L123.118,106.784L119.252,90.218L108.483,103.368L91.593,101.905L100.716,116.228L94.133,131.895Z" android:fillAlpha="0.16" />
+    </group>
+</vector>

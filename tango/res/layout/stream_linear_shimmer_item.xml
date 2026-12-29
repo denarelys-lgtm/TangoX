@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/stream_explore_first_title" android:background="@drawable/bg_shimmer_item_rounded_16" android:layout_width="94.0dip" android:layout_height="18.0dip" android:layout_marginTop="12.0dip" android:layout_marginStart="16.0dip" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip">
+        <View android:id="@id/stream_explore_first" android:background="@drawable/bg_shimmer_item" android:layout_width="186.0dip" android:layout_height="278.0dip" android:layout_marginStart="@dimen/stream_item_margin" app:layout_constraintEnd_toStartOf="@id/stream_explore_second" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/stream_explore_first_title" />
+        <View android:id="@id/stream_explore_second" android:background="@drawable/bg_shimmer_item" android:layout_width="186.0dip" android:layout_height="278.0dip" android:layout_marginStart="@dimen/stream_item_margin" app:layout_constraintBottom_toBottomOf="@id/stream_explore_first" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toEndOf="@id/stream_explore_first" app:layout_constraintTop_toTopOf="@id/stream_explore_first" />
+        <View android:id="@id/stream_explore_third" android:background="@drawable/bg_shimmer_item" android:layout_width="186.0dip" android:layout_height="278.0dip" android:layout_marginStart="@dimen/stream_item_margin" app:layout_constraintEnd_toStartOf="@id/stream_explore_second" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/stream_explore_first" />
+    </LinearLayout>
+</merge>

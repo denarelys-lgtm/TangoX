@@ -1,0 +1,233 @@
+.class public final Lirg;
+.super Ljrg;
+.source "SourceFile"
+
+
+# instance fields
+.field public final synthetic e:I
+
+
+# direct methods
+.method public synthetic constructor <init>(I)V
+    .locals 0
+
+    iput p1, p0, Lirg;->e:I
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a()Z
+    .locals 0
+
+    iget p0, p0, Lirg;->e:I
+
+    packed-switch p0, :pswitch_data_0
+
+    const/4 p0, 0x1
+
+    return p0
+
+    :pswitch_0
+    const/4 p0, 0x1
+
+    return p0
+
+    :pswitch_1
+    const/4 p0, 0x0
+
+    return p0
+
+    :pswitch_2
+    const/4 p0, 0x1
+
+    return p0
+
+    nop
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final b()Z
+    .locals 0
+
+    iget p0, p0, Lirg;->e:I
+
+    packed-switch p0, :pswitch_data_0
+
+    const/4 p0, 0x1
+
+    return p0
+
+    :pswitch_0
+    const/4 p0, 0x0
+
+    return p0
+
+    :pswitch_1
+    const/4 p0, 0x0
+
+    return p0
+
+    :pswitch_2
+    const/4 p0, 0x1
+
+    return p0
+
+    nop
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final c(I)Z
+    .locals 0
+
+    iget p0, p0, Lirg;->e:I
+
+    packed-switch p0, :pswitch_data_0
+
+    const/4 p0, 0x2
+
+    if-ne p1, p0, :cond_0
+
+    const/4 p0, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 p0, 0x0
+
+    :goto_0
+    return p0
+
+    :pswitch_0
+    const/4 p0, 0x3
+
+    if-eq p1, p0, :cond_1
+
+    const/4 p0, 0x5
+
+    if-eq p1, p0, :cond_1
+
+    const/4 p0, 0x1
+
+    goto :goto_1
+
+    :cond_1
+    const/4 p0, 0x0
+
+    :goto_1
+    return p0
+
+    :pswitch_1
+    const/4 p0, 0x0
+
+    return p0
+
+    :pswitch_2
+    const/4 p0, 0x2
+
+    if-ne p1, p0, :cond_2
+
+    const/4 p0, 0x1
+
+    goto :goto_2
+
+    :cond_2
+    const/4 p0, 0x0
+
+    :goto_2
+    return p0
+
+    nop
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final d(IIZ)Z
+    .locals 0
+
+    iget p0, p0, Lirg;->e:I
+
+    packed-switch p0, :pswitch_data_0
+
+    const/4 p0, 0x1
+
+    if-eqz p3, :cond_0
+
+    const/4 p3, 0x3
+
+    if-eq p1, p3, :cond_1
+
+    :cond_0
+    if-ne p1, p0, :cond_2
+
+    :cond_1
+    const/4 p1, 0x2
+
+    if-ne p2, p1, :cond_2
+
+    goto :goto_0
+
+    :cond_2
+    const/4 p0, 0x0
+
+    :goto_0
+    return p0
+
+    :pswitch_0
+    const/4 p0, 0x0
+
+    return p0
+
+    :pswitch_1
+    const/4 p0, 0x0
+
+    return p0
+
+    :pswitch_2
+    const/4 p0, 0x4
+
+    if-eq p1, p0, :cond_3
+
+    const/4 p0, 0x5
+
+    if-eq p1, p0, :cond_3
+
+    const/4 p0, 0x1
+
+    goto :goto_1
+
+    :cond_3
+    const/4 p0, 0x0
+
+    :goto_1
+    return p0
+
+    nop
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
+.end method

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:tag="layout/activity_avatar_dev_check_0" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/avatarCollections" android:paddingTop="48.0dip" android:paddingBottom="72.0dip" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" />
+    <TextView android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/margin_8dp" android:text="Avatar collection" style="@style/Headline1" />
+    <Button android:layout_gravity="bottom|center" android:id="@id/updateButton" android:layout_width="200.0dip" android:layout_height="wrap_content" android:layout_margin="@dimen/margin_8dp" android:text="Update" style="@style/LargeButton.Primary" />
+</FrameLayout>

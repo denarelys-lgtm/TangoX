@@ -1,0 +1,53 @@
+.class public final Lb56;
+.super Lr1y;
+.source "SourceFile"
+
+
+# instance fields
+.field public final synthetic a:I
+
+
+# direct methods
+.method public synthetic constructor <init>(ZI)V
+    .locals 0
+
+    iput p2, p0, Lb56;->a:I
+
+    invoke-direct {p0, p1}, Lr1y;-><init>(Z)V
+
+    return-void
+.end method
+
+.method private final a()V
+    .locals 0
+
+    return-void
+.end method
+
+.method private final b()V
+    .locals 0
+
+    return-void
+.end method
+
+.method private final c()V
+    .locals 0
+
+    return-void
+.end method
+
+.method private final d()V
+    .locals 0
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final handleOnBackPressed()V
+    .locals 0
+
+    iget p0, p0, Lb56;->a:I
+
+    return-void
+.end method

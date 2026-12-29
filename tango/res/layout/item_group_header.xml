@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/not_first_group" android:background="@drawable/bg_group" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="56.0dip" />
+    <View android:id="@id/first_group" android:layout_width="fill_parent" android:layout_height="48.0dip" />
+    <TextView android:textColor="?colorPrimary" android:layout_gravity="start|bottom|center" android:id="@id/group" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/group" android:paddingHorizontal="16.0dip" style="@style/Headline3" />
+    <TextView android:gravity="center" android:layout_gravity="end|bottom|center" android:id="@id/edit" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="32.0dip" android:text="@string/Edit" android:layout_marginEnd="16.0dip" android:paddingHorizontal="8.0dip" />
+    <TextView android:textColor="?colorSecondaryBackground" android:gravity="center" android:layout_gravity="end|bottom|center" android:id="@id/discount" android:background="@drawable/bg_discount" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="16.0dip" android:paddingHorizontal="8.0dip" android:paddingVertical="2.0dip" style="@style/Headline5" />
+</FrameLayout>

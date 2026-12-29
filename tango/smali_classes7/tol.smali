@@ -1,0 +1,132 @@
+.class public final Ltol;
+.super Lcga0;
+.source "SourceFile"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function2;
+
+
+# instance fields
+.field public u:I
+
+.field public final synthetic v:Lef80;
+
+.field public final synthetic w:Lkotlin/jvm/internal/Ref$BooleanRef;
+
+.field public final synthetic x:Lkotlin/jvm/internal/Ref$ObjectRef;
+
+.field public final synthetic y:Lub10;
+
+
+# direct methods
+.method public constructor <init>(Lef80;Lkotlin/jvm/internal/Ref$BooleanRef;Lkotlin/jvm/internal/Ref$ObjectRef;Lub10;Lmy9;)V
+    .locals 0
+
+    iput-object p1, p0, Ltol;->v:Lef80;
+
+    iput-object p2, p0, Ltol;->w:Lkotlin/jvm/internal/Ref$BooleanRef;
+
+    iput-object p3, p0, Ltol;->x:Lkotlin/jvm/internal/Ref$ObjectRef;
+
+    iput-object p4, p0, Ltol;->y:Lub10;
+
+    const/4 p1, 0x2
+
+    invoke-direct {p0, p1, p5}, Lcga0;-><init>(ILmy9;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final create(Ljava/lang/Object;Lmy9;)Lmy9;
+    .locals 6
+
+    new-instance v0, Ltol;
+
+    iget-object v3, p0, Ltol;->x:Lkotlin/jvm/internal/Ref$ObjectRef;
+
+    iget-object v4, p0, Ltol;->y:Lub10;
+
+    iget-object v1, p0, Ltol;->v:Lef80;
+
+    iget-object v2, p0, Ltol;->w:Lkotlin/jvm/internal/Ref$BooleanRef;
+
+    move-object v5, p2
+
+    invoke-direct/range {v0 .. v5}, Ltol;-><init>(Lef80;Lkotlin/jvm/internal/Ref$BooleanRef;Lkotlin/jvm/internal/Ref$ObjectRef;Lub10;Lmy9;)V
+
+    return-object v0
+.end method
+
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    check-cast p1, Lj7a;
+
+    check-cast p2, Lmy9;
+
+    invoke-virtual {p0, p1, p2}, Ltol;->create(Ljava/lang/Object;Lmy9;)Lmy9;
+
+    move-result-object p0
+
+    check-cast p0, Ltol;
+
+    sget-object p1, Lkotlin/Unit;->a:Lkotlin/Unit;
+
+    invoke-virtual {p0, p1}, Ltol;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 5
+
+    sget-object v0, Lm7a;->a:Lm7a;
+
+    iget v1, p0, Ltol;->u:I
+
+    const/4 v2, 0x1
+
+    if-eqz v1, :cond_1
+
+    if-ne v1, v2, :cond_0
+
+    invoke-static {p1}, Ld8z;->G(Ljava/lang/Object;)V
+
+    sget-object p0, Lkotlin/Unit;->a:Lkotlin/Unit;
+
+    return-object p0
+
+    :cond_0
+    const-string p0, "call to \'resume\' before \'invoke\' with coroutine"
+
+    invoke-static {p0}, Lob50;->k(Ljava/lang/String;)V
+
+    const/4 p0, 0x0
+
+    return-object p0
+
+    :cond_1
+    invoke-static {p1}, Ld8z;->G(Ljava/lang/Object;)V
+
+    new-instance p1, Lsol;
+
+    iget-object v1, p0, Ltol;->x:Lkotlin/jvm/internal/Ref$ObjectRef;
+
+    iget-object v3, p0, Ltol;->y:Lub10;
+
+    iget-object v4, p0, Ltol;->w:Lkotlin/jvm/internal/Ref$BooleanRef;
+
+    invoke-direct {p1, v3, v4, v1}, Lsol;-><init>(Lub10;Lkotlin/jvm/internal/Ref$BooleanRef;Lkotlin/jvm/internal/Ref$ObjectRef;)V
+
+    iput v2, p0, Ltol;->u:I
+
+    iget-object v1, p0, Ltol;->v:Lef80;
+
+    invoke-virtual {v1, p1, p0}, Lef80;->collect(Lurj;Lmy9;)Ljava/lang/Object;
+
+    return-object v0
+.end method

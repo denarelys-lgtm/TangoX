@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textColor="@color/color_global_white" android:layout_gravity="start|center" android:id="@id/cancel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Cancel" android:paddingStart="@dimen/padding_12" style="@style/Headline5" />
+    <com.google.android.material.button.MaterialButton android:layout_gravity="end|center" android:id="@id/done" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="@dimen/margin_0dp" android:text="@string/real_done" android:layout_marginEnd="@dimen/margin_12dp" android:layout_marginVertical="@dimen/margin_6dp" android:paddingHorizontal="20.0dip" style="@style/SmallButton.Primary.White" />
+</FrameLayout>

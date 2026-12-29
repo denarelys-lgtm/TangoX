@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/item_empty_0" android:layout_width="fill_parent" android:layout_height="88.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:layout_gravity="center" android:layout_width="@dimen/audio_room_avatar_size" android:layout_height="@dimen/audio_room_avatar_size" android:layout_marginTop="10.0dip" app:srcCompat="@drawable/ic_avatar_placeholder_with_bg_empty_seat" />
+</LinearLayout>

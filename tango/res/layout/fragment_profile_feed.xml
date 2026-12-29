@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:tag="layout/fragment_profile_feed_0" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/recycler_view_feed" android:tag="binding_1" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent" android:alpha="0.0" />
+    <me.tango.widget.shimmer.AppShimmerFrameLayout android:id="@id/shimmer_frame_layout" android:tag="binding_2" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="@dimen/fragment_profile_feed_recycler_view_vertical_offset">
+        <LinearLayout android:orientation="vertical" android:tag="binding_3" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <include layout="@layout/item_row_feed_shimmer_4x3" />
+            <include layout="@layout/item_row_feed_shimmer_4x3" />
+            <include layout="@layout/item_row_feed_shimmer_4x3" />
+            <include layout="@layout/item_row_feed_shimmer_4x3" />
+            <include layout="@layout/item_row_feed_shimmer_4x3" />
+        </LinearLayout>
+    </me.tango.widget.shimmer.AppShimmerFrameLayout>
+    <TextView android:textColor="?colorPrimary" android:gravity="center_horizontal" android:id="@id/text_view_empty_state" android:tag="binding_4" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/fragment_profile_feed_empty_state_margin_top" android:text="@string/feed_no_posts" app:drawableTint="?colorPrimary" app:drawableTopCompat="@drawable/ic_empty_state_media_64" style="@style/Paragraph3" />
+</FrameLayout>

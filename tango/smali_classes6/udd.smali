@@ -1,0 +1,3 @@
+.class public final Ludd;
+.super Ljava/lang/Object;
+.source "SourceFile"

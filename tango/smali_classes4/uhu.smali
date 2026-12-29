@@ -1,0 +1,93 @@
+.class public final enum Luhu;
+.super Lgiu;
+.source "SourceFile"
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 2
+
+    const-string v0, "EXT_X_SKIP"
+
+    const/16 v1, 0xb
+
+    invoke-direct {p0, v0, v1}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a(Ljava/lang/Object;Ljava/lang/String;)V
+    .locals 7
+
+    sget-object p0, Lcm3;->j:Lcm3;
+
+    check-cast p1, Ljhu;
+
+    sget-object v0, Lge70;->a:Ljava/util/LinkedHashMap;
+
+    new-instance v0, Lde70;
+
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    const-wide/16 v1, 0x1
+
+    iput-wide v1, v0, Lde70;->a:J
+
+    new-instance v3, Ljava/util/ArrayList;
+
+    invoke-direct {v3}, Ljava/util/ArrayList;-><init>()V
+
+    iput-object v3, v0, Lde70;->c:Ljava/util/ArrayList;
+
+    sget-object v3, Lge70;->a:Ljava/util/LinkedHashMap;
+
+    invoke-static {v3, p2, v0, p0}, Lk2z;->c(Ljava/util/Map;Ljava/lang/String;Ljava/lang/Object;Lcm3;)V
+
+    iget-wide v3, v0, Lde70;->a:J
+
+    const-wide/16 v5, 0x0
+
+    cmp-long p0, v3, v5
+
+    if-eqz p0, :cond_1
+
+    new-instance p0, Ljava/lang/IllegalStateException;
+
+    new-instance p1, Ljava/util/ArrayList;
+
+    invoke-direct {p1}, Ljava/util/ArrayList;-><init>()V
+
+    iget-wide v3, v0, Lde70;->a:J
+
+    and-long v0, v3, v1
+
+    cmp-long p2, v0, v5
+
+    if-eqz p2, :cond_0
+
+    const-string p2, "skippedSegments"
+
+    invoke-virtual {p1, p2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    :cond_0
+    const-string p2, "Cannot build Skip, some of required attributes are not set "
+
+    invoke-static {p2, p1}, Ldm3;->m(Ljava/lang/String;Ljava/util/ArrayList;)Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-direct {p0, p1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+
+    :cond_1
+    new-instance p0, Lhe70;
+
+    invoke-direct {p0, v0}, Lhe70;-><init>(Lde70;)V
+
+    iput-object p0, p1, Ljhu;->m:Lhe70;
+
+    return-void
+.end method

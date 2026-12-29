@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout style="?loadingScreenParentViewStyle"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:id="@id/loadingScreenTitleView" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="?loadingScreenTitleStyle" />
+    <TextView android:id="@id/loadingScreenDescriptionView" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/loadingScreenTitleView" style="?loadingScreenDescStyle" />
+    <androidx.appcompat.widget.AppCompatSeekBar android:id="@id/loadingScreenProgressView" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/loadingScreenDescriptionView" style="?loadingScreenProgressStyle" />
+    <TextView android:id="@id/loadingScreenCancelButton" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/loadingScreenProgressView" style="?loadingScreenCancelBtnStyle" />
+</androidx.constraintlayout.widget.ConstraintLayout>

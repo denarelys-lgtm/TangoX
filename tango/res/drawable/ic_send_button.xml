@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <item android:state_enabled="false">
+        <vector android:height="40.0dip" android:width="40.0dip" android:alpha="0.48" android:viewportWidth="40.0" android:viewportHeight="40.0">
+            <path android:fillColor="@drawable/$ic_send_button__0" android:pathData="M0,20C0,8.954 8.954,0 20,0C31.046,0 40,8.954 40,20C40,31.046 31.046,40 20,40C8.954,40 0,31.046 0,20Z" />
+            <path android:fillColor="@color/color_label_cta" android:pathData="M15.298,12.676C14.267,12.186 13.172,13.222 13.605,14.279L14.986,17.648C15.123,17.984 15.4,18.244 15.745,18.36L20.828,20.066L15.745,21.772C15.4,21.887 15.123,22.147 14.986,22.483L13.605,25.853C13.172,26.91 14.267,27.946 15.298,27.456L28.479,21.195C29.431,20.743 29.431,19.389 28.479,18.937L15.298,12.676Z" android:fillType="evenOdd" />
+        </vector>
+    </item>
+    <item>
+        <vector android:height="40.0dip" android:width="40.0dip" android:viewportWidth="40.0" android:viewportHeight="40.0">
+            <path android:fillColor="@drawable/$ic_send_button__1" android:pathData="M0,20C0,8.954 8.954,0 20,0C31.046,0 40,8.954 40,20C40,31.046 31.046,40 20,40C8.954,40 0,31.046 0,20Z" />
+            <path android:fillColor="@color/color_label_cta" android:pathData="M15.298,12.676C14.267,12.186 13.172,13.222 13.605,14.279L14.986,17.648C15.123,17.984 15.4,18.244 15.745,18.36L20.828,20.066L15.745,21.772C15.4,21.887 15.123,22.147 14.986,22.483L13.605,25.853C13.172,26.91 14.267,27.946 15.298,27.456L28.479,21.195C29.431,20.743 29.431,19.389 28.479,18.937L15.298,12.676Z" android:fillType="evenOdd" />
+        </vector>
+    </item>
+</selector>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="oval">
+            <solid android:color="@color/color_black_shader_48" />
+            <size android:height="@dimen/checkbox_mute_unmute_size" android:width="@dimen/checkbox_mute_unmute_size" />
+        </shape>
+    </item>
+    <item android:gravity="center" android:height="@dimen/ic_mute_unmute_size" android:width="@dimen/ic_mute_unmute_size" android:drawable="@drawable/ic_unmute_speaker" />
+</layer-list>

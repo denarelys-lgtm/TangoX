@@ -1,0 +1,52 @@
+.class public abstract Lio/livekit/uniffi/k;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lio/livekit/uniffi/b;
+
+
+# direct methods
+.method public static c(Lio/livekit/uniffi/RustBuffer$ByValue;)Ljava/lang/String;
+    .locals 3
+
+    :try_start_0
+    iget-wide v0, p0, Lio/livekit/uniffi/RustBuffer;->len:J
+
+    long-to-int v0, v0
+
+    new-array v0, v0, [B
+
+    invoke-virtual {p0}, Lio/livekit/uniffi/RustBuffer;->asByteBuffer()Ljava/nio/ByteBuffer;
+
+    move-result-object v1
+
+    invoke-virtual {v1, v0}, Ljava/nio/ByteBuffer;->get([B)Ljava/nio/ByteBuffer;
+
+    new-instance v1, Ljava/lang/String;
+
+    sget-object v2, Lkotlin/text/Charsets;->UTF_8:Ljava/nio/charset/Charset;
+
+    invoke-direct {v1, v0, v2}, Ljava/lang/String;-><init>([BLjava/nio/charset/Charset;)V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    sget-object v0, Lio/livekit/uniffi/RustBuffer;->Companion:Lio/livekit/uniffi/e0;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-static {p0}, Lio/livekit/uniffi/e0;->b(Lio/livekit/uniffi/RustBuffer$ByValue;)V
+
+    return-object v1
+
+    :catchall_0
+    move-exception v0
+
+    sget-object v1, Lio/livekit/uniffi/RustBuffer;->Companion:Lio/livekit/uniffi/e0;
+
+    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-static {p0}, Lio/livekit/uniffi/e0;->b(Lio/livekit/uniffi/RustBuffer$ByValue;)V
+
+    throw v0
+.end method

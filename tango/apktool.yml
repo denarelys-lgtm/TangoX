@@ -1,0 +1,31 @@
+version: 2.11.1
+apkFileName: tango.apk
+isFrameworkApk: false
+usesFramework:
+  ids:
+  - 1
+  tag: null
+sdkInfo:
+  minSdkVersion: 26
+  targetSdkVersion: 36
+packageInfo:
+  forcedPackageId: 127
+  renameManifestPackage: null
+versionInfo:
+  versionCode: 1752058655
+  versionName: 9.85.11
+sharedLibrary: false
+sparseResources: false
+compactEntries: false
+doNotCompress:
+- arsc
+- jpg
+- mp3
+- mp4
+- png
+- webp
+- assets/dexopt/baseline.prof
+- assets/dexopt/baseline.profm
+- assets/face_detection_short_range.tflite
+- res/raw/chip_added.opus
+- res/raw/vip_progress_boost_animation.lottie

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@drawable/bg_gifts_drawer_dark" />
+    <item android:gravity="center_horizontal" android:height="4.0dip" android:width="40.0dip" android:drawable="@drawable/bottom_sheet_stroke_white" android:top="8.0dip" />
+</layer-list>

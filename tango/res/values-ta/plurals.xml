@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="account_temporary_expiration_days">
+        <item quantity="other">"%d நாட்களில் 
+உங்கள் இடைநீக்கம் நீக்கப்படும்"</item>
+        <item quantity="one">"1 நாளில் 
+உங்கள் இடைநீக்கம் நீக்கப்படும்"</item>
+    </plurals>
+    <plurals name="add_media_packs_plural">
+        <item quantity="other">%1$d உள்ளடக்கத் தொகுப்புகளைச் சேர்க்கவும்</item>
+        <item quantity="one">%1$d உள்ளடக்கத் தொகுப்பைச் சேர்க்கவும்</item>
+    </plurals>
+    <plurals name="attach_media_button_text">
+        <item quantity="other">%1$d கோப்புகளை இணை</item>
+        <item quantity="one">%1$d கோப்பை இணை</item>
+    </plurals>
+    <plurals name="bc_challenges_goal_diamonds_plural">
+        <item quantity="other">%d diamonds</item>
+        <item quantity="one">%d diamond</item>
+    </plurals>
+    <plurals name="bc_challenges_goal_followers_plural">
+        <item quantity="other">%d பின்தொடர்பவர்கள்</item>
+        <item quantity="one">%d பின்தொடர்பவர்</item>
+    </plurals>
+    <plurals name="bc_challenges_goal_viewers_plural">
+        <item quantity="other">%d பார்வையாளர்கள்</item>
+        <item quantity="one">%d பார்வையாளர்</item>
+    </plurals>
+    <plurals name="bell_notifications_new_followers">
+        <item quantity="other">%s பின்தொடர்பவர்கள்</item>
+        <item quantity="one">%s பின்தொடர்பவர்</item>
+    </plurals>
+    <plurals name="bell_notifications_new_gifts_in_posts">
+        <item quantity="other">பதிவுகளில் %s கிஃப்ட்கள்</item>
+        <item quantity="one">பதிவுகளில் %s கிஃப்ட்</item>
+    </plurals>
+    <plurals name="bell_notifications_new_subscribers">
+        <item quantity="other">%s சந்தாதாரர்கள்</item>
+        <item quantity="one">%s சந்தாதாரர்</item>
+    </plurals>
+    <plurals name="blocked_countries_hint_toast">
+        <item quantity="other">நீங்கள் %1$d நாடுகள் வரை தேர்ந்தெடுக்கலாம்</item>
+        <item quantity="one">நீங்கள் %1$d நாடு வரை தேர்ந்தெடுக்கலாம்</item>
+    </plurals>
+    <plurals name="blocked_countries_success_days_toast">
+        <item quantity="other">மறைக்கப்பட்ட நாடுகள் புதுப்பிக்கப்பட்டன. %1$d நாட்களில் நீங்கள் இதை மீண்டும் மாற்றலாம்.</item>
+        <item quantity="one">மறைக்கப்பட்ட நாடுகள் புதுப்பிக்கப்பட்டன. %1$d நாளில் நீங்கள் இதை மீண்டும் மாற்றலாம்.</item>
+    </plurals>
+    <plurals name="blocked_countries_success_hours_toast">
+        <item quantity="other">மறைக்கப்பட்ட நாடுகள் புதுப்பிக்கப்பட்டன. %1$d மணிநேரத்தில் நீங்கள் இதை மீண்டும் மாற்றலாம்.</item>
+        <item quantity="one">மறைக்கப்பட்ட நாடுகள் புதுப்பிக்கப்பட்டன. %1$d மணிநேரத்தில் நீங்கள் இதை மீண்டும் மாற்றலாம்.</item>
+    </plurals>
+    <plurals name="chat_cues_photo_count_label">
+        <item quantity="other">%s படங்கள்</item>
+        <item quantity="one">%s படம்</item>
+    </plurals>
+    <plurals name="chat_cues_video_count_label">
+        <item quantity="other">%s வீடியோக்கள்</item>
+        <item quantity="one">%s வீடியோ</item>
+    </plurals>
+    <plurals name="comment_count">
+        <item quantity="other">%s கமெண்ட்கள்</item>
+        <item quantity="one">%s கமெண்ட்</item>
+    </plurals>
+    <plurals name="content_pack_image">
+        <item quantity="other">%d படங்கள்</item>
+        <item quantity="one">%d படம்</item>
+    </plurals>
+    <plurals name="content_pack_select_all_max_reached_toast_plural">
+        <item quantity="other">நீங்கள் %1$d உள்ளடக்கத் தொகுப்புகள் வரை தேர்ந்தெடுக்கலாம்</item>
+        <item quantity="one">நீங்கள் %1$d உள்ளடக்கத் தொகுப்பு வரை தேர்ந்தெடுக்கலாம்</item>
+    </plurals>
+    <plurals name="content_pack_video">
+        <item quantity="other">%d வீடியோக்கள்</item>
+        <item quantity="one">%d வீடியோ</item>
+    </plurals>
+    <plurals name="creator_statistics_thumbnail_pic_count">
+        <item quantity="other">%1$d படங்கள்</item>
+        <item quantity="one">%1$d படம்</item>
+    </plurals>
+    <plurals name="creator_statistics_thumbnail_videos_count">
+        <item quantity="other">%1$d வீடியோக்கள்</item>
+        <item quantity="one">%1$d வீடியோ</item>
+    </plurals>
+    <plurals name="custom_gifts_confirm_video_subtitle">
+        <item quantity="other">"உங்கள் வீடியோ நீள வரம்பை மீறுகிறது.
+முதல் %s வினாடிகள் மட்டுமே பயன்படுத்தப்படும்."</item>
+        <item quantity="one">"உங்கள் வீடியோ நீள வரம்பை மீறுகிறது.
+முதல் %s வினாடி மட்டுமே பயன்படுத்தப்படும்."</item>
+    </plurals>
+    <plurals name="custom_gifts_guidelines_info_duration_limit">
+        <item quantity="other">கிஃபட் &lt;b>%s வினாடிகள் &lt;/b> வரை இருக்கலாம்.</item>
+        <item quantity="one">கிஃபட் &lt;b>%s வினாடி&lt;/b> வரை இருக்கலாம்.</item>
+    </plurals>
+    <plurals name="custom_gifts_guidelines_info_monthly_limit">
+        <item quantity="other">&lt;b>%1$s/%2$s&lt;/b> மாதாந்திர கிஃப்ட்கள் மீதமுள்ளன</item>
+        <item quantity="one">&lt;b>%1$s/%2$s&lt;/b> மாதாந்திர கிஃப்ட் மீதமுள்ளது</item>
+    </plurals>
+    <plurals name="dating_invite_dater_coupons_title">
+        <item quantity="other">முதல் %1$d நிமிடங்களில் உறுதிசெய்யப்பட்ட காசுகள்!</item>
+        <item quantity="one">முதல் %1$d நிமிடத்தில் உறுதிசெய்யப்பட்ட காசுகள்!</item>
+    </plurals>
+    <plurals name="duration_days_plural">
+        <item quantity="other">%d நாட்கள்</item>
+        <item quantity="one">%d நாள்</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="other">%d மணிநேரங்கள்</item>
+        <item quantity="one">%d மணிநேரம்</item>
+    </plurals>
+    <plurals name="duration_hours_plural">
+        <item quantity="other">%d மணிநேரங்கள்</item>
+        <item quantity="one">%d மணிநேரம்</item>
+    </plurals>
+    <plurals name="duration_minutes">
+        <item quantity="other">%d நிமிடங்கள்</item>
+        <item quantity="one">%d நிமிடம்</item>
+    </plurals>
+    <plurals name="duration_minutes_plural">
+        <item quantity="other">%d நிமிடங்கள்</item>
+        <item quantity="one">%d நிமிடம்</item>
+    </plurals>
+    <plurals name="duration_seconds_plural">
+        <item quantity="other">%d விநாடிகள்</item>
+        <item quantity="one">%d விநாடி</item>
+    </plurals>
+    <plurals name="err_gallery_limit_selected">
+        <item quantity="other">நீங்கள் %1$d கோப்புகளை மட்டுமே தேர்வு செய்யலாம்</item>
+        <item quantity="one">நீங்கள் %1$d கோப்பு மட்டுமே தேர்வு செய்யலாம்</item>
+    </plurals>
+    <plurals name="exo_controls_fastforward_by_amount_description">
+        <item quantity="other">%d வினாடிகள் ஃபாஸ்ட் ஃபார்வர்ட் ஆகும்</item>
+        <item quantity="one">%d வினாடி ஃபாஸ்ட் ஃபார்வர்ட் ஆகும்</item>
+    </plurals>
+    <plurals name="exo_controls_rewind_by_amount_description">
+        <item quantity="other">%d வினாடிகள் ரீவைண்ட் ஆகும்</item>
+        <item quantity="one">%d வினாடி ரீவைண்ட் ஆகும்</item>
+    </plurals>
+    <plurals name="followed_by_your_friends">
+        <item quantity="other">உங்கள் %1$d ஃபிரண்ட்கள் பின்தொடர்கிறார்கள்</item>
+        <item quantity="one">உங்கள் %1$d ஃபிரண்ட் பின்தொடர்கிறார்</item>
+    </plurals>
+    <plurals name="follower_title">
+        <item quantity="other">பின் தொடர்பவர்கள்</item>
+        <item quantity="one">பின் தொடர்பவர்</item>
+    </plurals>
+    <plurals name="following_title">
+        <item quantity="other">பின் தொடர்கிறது</item>
+        <item quantity="one">பின் தொடர்கிறது</item>
+    </plurals>
+    <plurals name="gallery_choose_at_least">
+        <item quantity="other">குறைந்தது %1$d கோப்புகளையாவது தேர்ந்தெடுக்கவும்</item>
+        <item quantity="one">குறைந்தது %1$d கோப்பையாவது தேர்ந்தெடுக்கவும்</item>
+    </plurals>
+    <plurals name="hm_archived_moments_count">
+        <item quantity="other">ஆர்சிவ்வில் இன்னும் %1$s Moments உள்ளன</item>
+        <item quantity="one">ஆர்சிவ்வில் இன்னும் %1$s Moment உள்ளது</item>
+    </plurals>
+    <plurals name="invite_and_earn_gifters_share_subtitle">
+        <item quantity="other">Tango-விற்கு நீங்கள் அழைக்கும் ஒவ்வொரு பரிசளிப்பாளரிடமிருந்தும், அவர்கள் செலவழிக்கும் பணத்திற்காக %2$d மாதங்களுக்கு %1$d%% டைமண்ட்ஸ்களைப் பெறுங்கள்.</item>
+        <item quantity="one">Tango-விற்கு நீங்கள் அழைக்கும் ஒவ்வொரு பரிசளிப்பாளரிடமிருந்தும், அவர்கள் செலவழிக்கும் பணத்திற்காக %2$d மாதத்திற்கு %1$d%% டைமண்ட்ஸ்களைப் பெறுங்கள்.</item>
+    </plurals>
+    <plurals name="invite_and_earn_pitch">
+        <item quantity="other">பரிசளிப்பாளர்களை அழைத்து, அவர்களின் செலவினங்களில் இருந்து %2$d மாதங்கள் வரை %1$d%% Diamonds சம்பாதிக்கவும்.</item>
+        <item quantity="one">பரிசளிப்பாளர்களை அழைத்து, அவர்களின் செலவினங்களில் இருந்து %1$d மாதம் வரை %2$d %% Diamonds சம்பாதிக்கவும்.</item>
+    </plurals>
+    <plurals name="language_preferences_minimum_limit">
+        <item quantity="other">குறைந்தது % மொழிகள்</item>
+        <item quantity="one">குறைந்தது % மொழி</item>
+    </plurals>
+    <plurals name="like_count">
+        <item quantity="other">%s லைக்ஸ்</item>
+        <item quantity="one">%s லைக்</item>
+    </plurals>
+    <plurals name="max_media_size_label_plural">
+        <item quantity="other">அதிகபட்சமாக %d கோப்புகளைத் தேர்ந்தெடுக்கவும்</item>
+        <item quantity="one">அதிகபட்சமாக %d கோப்பைத் தேர்ந்தெடுக்கவும்</item>
+    </plurals>
+    <plurals name="max_pinned_chat_count_message_plural">
+        <item quantity="other">நீங்கள் %d அரட்டைகளை மட்டுமே பின் செய்ய முடியும்</item>
+        <item quantity="one">நீங்கள் %d அரட்டையை மட்டுமே பின் செய்ய முடியும்</item>
+    </plurals>
+    <plurals name="members_label_plural">
+        <item quantity="other">உறுப்பினர்கள்</item>
+        <item quantity="one">உறுப்பினர்</item>
+    </plurals>
+    <plurals name="months_ago">
+        <item quantity="other">%1$d மாதங்கள்</item>
+        <item quantity="one">%1$d மாதம்</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d புதிய அறிவிப்புகள்</item>
+        <item quantity="one">%d புதிய அறிவிப்பு</item>
+    </plurals>
+    <plurals name="nickname_limitation_cooldown_days">
+        <item quantity="other">உங்கள் புனைபெயரை %1$d நாட்களில் நீங்கள் மீண்டும் மாற்றிக்கொள்ளலாம்</item>
+        <item quantity="one">உங்கள் புனைபெயரை %1$d நாளில் நீங்கள் மீண்டும் மாற்றிக்கொள்ளலாம்</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_to_join">
+        <item quantity="other">1:1 உடன் சேர %s காசுகள்</item>
+        <item quantity="one">1:1 உடன் சேர %s காசு</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_to_start">
+        <item quantity="other">1:1 ஐத் துவக்க %s காசுகள்</item>
+        <item quantity="one">1:1 ஐத் துவக்க %s காசு</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_waiting">
+        <item quantity="other">காத்திருப்பு · %s நாணயங்கள்</item>
+        <item quantity="one">காத்திருப்பு · %s நாணயம்</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_waiting_for_creator">
+        <item quantity="other">உருவாக்குபவருக்காக காத்திருக்கிறது %s காசுகள்</item>
+        <item quantity="one">உருவாக்குபவருக்காக காத்திருக்கிறது %s காசு</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_waiting_for_gifter">
+        <item quantity="other">பரிசளிப்பாளருக்காக காத்திருக்கிறது %s காசுகள்</item>
+        <item quantity="one">பரிசளிப்பாளருக்காக காத்திருக்கிறது %s காசு</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_your_move">
+        <item quantity="other">உங்கள் நகர்வு %s காசுகள்</item>
+        <item quantity="one">உங்கள் நகர்வு! %s காசு</item>
+    </plurals>
+    <plurals name="referrals_invite_creators_subtitle">
+        <item quantity="other">%2$d மாதங்களுக்கு பரிந்துரைக்கப்பட்ட கிரியேட்டர்களின் வித்டிராயல்களில் %1$d%%💎 பெறவும்</item>
+        <item quantity="one">%2$d மாதத்திற்கு பரிந்துரைக்கப்பட்ட கிரியேட்டர்களின் வித்டிராயல்களில் %1$d%%💎 பெறவும்</item>
+    </plurals>
+    <plurals name="referrals_invite_supporters_subtitle">
+        <item quantity="other">%2$d மாதங்களுக்கு பரிந்துரைக்கப்பட்ட ஆதரவாளர்களின் வாங்குதல்களில் %1$d%%💎 பெறுங்கள்</item>
+        <item quantity="one">%2$d மாதத்திற்கு பரிந்துரைக்கப்பட்ட ஆதரவாளர்களின் வாங்குதல்களில் %1$d%%💎 பெறுங்கள்</item>
+    </plurals>
+    <plurals name="referrals_v5_new_plural">
+        <item quantity="other">%d புதியது</item>
+        <item quantity="one">%d புதியது</item>
+    </plurals>
+    <plurals name="select_countries_plural">
+        <item quantity="other">என்கீழ் %1$d நாடுகளை தேர்வு செய்துகொள்</item>
+        <item quantity="one">எన்கீழ் %1$d நாட்டை தேர்வு செய்துகொள்</item>
+    </plurals>
+    <plurals name="send_n_messages_plural">
+        <item quantity="other">%1$d மெசேஜ்கள் அனுப்பவும்</item>
+        <item quantity="one">%1$d மெசேஜ் அனுப்பவும்</item>
+    </plurals>
+    <plurals name="social_games_lucky_tickets_winners">
+        <item quantity="other">%1$d வெற்றியாளர்கள் %2$d நாட்களுக்குள் அறிவிக்கப்படுவார்கள்</item>
+        <item quantity="one">%1$d வெற்றியாளர் %2$d நாட்களுக்குள் அறிவிக்கப்படுவார்</item>
+    </plurals>
+    <plurals name="start_premium_exclusive_fans">
+        <item quantity="other">+%1$d பிரத்தியேகமான ஃபேன்கள்</item>
+        <item quantity="one">+%1$d பிரத்தியேகமான ஃபேன்</item>
+    </plurals>
+    <plurals name="start_premium_invite_limitation">
+        <item quantity="other">நீங்கள் %1$d நபர்களை வரை Premium-க்கு இன்வைட் செய்யலாம்</item>
+        <item quantity="one">நீங்கள் %1$d நபரை Premium-க்கு இன்வைட் செய்யலாம்</item>
+    </plurals>
+    <plurals name="tc_message_select_actionbar_title_selected">
+        <item quantity="other">%d தேர்ந்தெடுக்கப்பட்டது</item>
+        <item quantity="one">%d தேர்ந்தெடுக்கப்பட்டது</item>
+    </plurals>
+    <plurals name="vip_lounge_x_crowns_required_message">
+        <item quantity="other">%1$d கிரீடங்கள் தேவை</item>
+        <item quantity="one">%1$d கிரீடம் தேவை</item>
+    </plurals>
+    <plurals name="vip_store_item_subtitle_time_left">
+        <item quantity="other">இன்னும் %1$d நாட்கள் உள்ளன</item>
+        <item quantity="one">இன்னும் %1$d நாட்கள் மட்டுமே உள்ளன</item>
+    </plurals>
+    <plurals name="vip_store_purchase_plan_duration">
+        <item quantity="other">%d நாட்கள்</item>
+        <item quantity="one">%d நாள்</item>
+    </plurals>
+    <plurals name="wheel_sticker_maximum_actions">
+        <item quantity="other">அதிகபட்ச %d ஆக்ஷன்கள்</item>
+        <item quantity="one">அதிகபட்ச %d ஆக்ஷன்</item>
+    </plurals>
+    <plurals name="wheel_sticker_minimum_actions">
+        <item quantity="other">குறைந்தபட்ச %d ஆக்ஷன்கள்</item>
+        <item quantity="one">குறைந்தபட்ச %d ஆக்ஷன்</item>
+    </plurals>
+</resources>

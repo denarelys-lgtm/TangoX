@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:icon="@drawable/ic_icon_attach_new" android:id="@id/mediaLibrary" android:title="@string/chat_media" app:showAsAction="never" />
+    <item android:icon="@drawable/ic_family_32_fill_no" android:id="@id/familyPage" android:title="@string/family_page" app:showAsAction="never" />
+    <item android:icon="@drawable/ic_users_32" android:id="@id/manageMembers" android:title="@string/members" app:showAsAction="never" />
+    <item android:icon="@drawable/ic_volume_on_black" android:id="@id/muteChat" android:title="@string/chat_list_menu_unmute" app:showAsAction="never" />
+</menu>

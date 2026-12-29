@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/countriesContainer" android:tag="layout/item_multi_stream_invitation_country_filter_0" android:layout_width="fill_parent" android:layout_height="@dimen/country_height"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.facebook.drawee.view.SimpleDraweeView android:layout_gravity="center" android:id="@id/firstFlag" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginStart="@dimen/margin_4dp" />
+    <com.facebook.drawee.view.SimpleDraweeView android:layout_gravity="center" android:id="@id/secondFlag" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginStart="-4.0dip" />
+    <com.facebook.drawee.view.SimpleDraweeView android:layout_gravity="center" android:id="@id/thirdFlag" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginStart="-4.0dip" />
+    <TextView android:textColor="@color/color_global_white" android:gravity="start|center" android:id="@id/selectedCountries" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="@dimen/margin_8dp" style="@style/Headline6" />
+    <TextView android:textColor="@color/color_global_white" android:gravity="end|center" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/change" android:drawableEnd="@drawable/ic_chev_right" android:layout_marginStart="@dimen/margin_4dp" android:layout_marginEnd="@dimen/margin_4dp" android:drawableTint="@color/color_global_white" style="@style/Headline6" />
+</LinearLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<set
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <objectAnimator android:interpolator="@android:interpolator/fast_out_slow_in" android:duration="300" android:valueFrom="M 8.494 49.506 C 3.057 44.07 0 36.688 0 29 C 0 25.156 0.764 21.388 2.208 17.903 C 3.652 14.417 5.776 11.212 8.494 8.494 C 13.93 3.057 21.312 0 29 0 C 36.688 0 44.07 3.057 49.506 8.494 C 54.943 13.93 58 21.312 58 29 C 58 36.688 54.943 44.07 49.506 49.506 C 44.07 54.943 36.688 58 29 58 C 21.312 58 13.93 54.943 8.494 49.506" android:valueTo="M 13 37.615 C 13 31.871 13 26.129 13 20.385 C 13 20.385 13 20.385 13 20.385 C 13 16.306 16.306 13 20.385 13 C 26.129 13 31.871 13 37.615 13 C 41.694 13 45 16.306 45 20.385 C 45 26.129 45 31.871 45 37.615 C 45 41.694 41.694 45 37.615 45 C 31.871 45 26.129 45 20.385 45 C 16.306 45 13 41.694 13 37.615" android:valueType="pathType" android:propertyName="pathData" />
+    <objectAnimator android:interpolator="@android:anim/accelerate_decelerate_interpolator" android:duration="150" android:startOffset="100" android:valueFrom="@color/neutralLight" android:valueTo="@color/neutralLight" android:valueType="colorType" android:propertyName="fillColor" />
+</set>

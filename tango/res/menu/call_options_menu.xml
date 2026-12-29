@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:icon="@drawable/ic_premium_match_call" android:id="@id/premiumMatchCall" android:orderInCategory="0" android:title="@string/premium_match_call_option" android:actionLayout="@layout/premium_match_call_action_view" app:actionLayout="@layout/premium_match_call_action_view" app:showAsAction="ifRoom" />
+    <item android:icon="@drawable/ic_video_call" android:id="@id/videoCall" android:orderInCategory="2" android:title="@string/video_call" app:showAsAction="ifRoom" />
+    <item android:icon="@drawable/ic_one_to_one_size_32_fill_no" android:id="@id/startStream" android:visible="false" android:orderInCategory="3" android:title="@string/start_stream_option" app:showAsAction="ifRoom" />
+    <item android:icon="@drawable/ic_audio_call" android:id="@id/audioCall" android:orderInCategory="4" android:title="@string/audio_call_option" app:showAsAction="ifRoom" />
+</menu>

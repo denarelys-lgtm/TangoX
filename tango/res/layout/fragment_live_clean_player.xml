@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.LinearLayoutCompat android:gravity="bottom" android:orientation="vertical" android:id="@id/clean_player_root_layout" android:tag="layout/fragment_live_clean_player_0" android:layout_width="fill_parent" android:layout_height="fill_parent" android:paddingEnd="8.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ViewStub android:layout_gravity="end" android:id="@id/pushToTalkView" android:visibility="gone" android:layout="@layout/push_to_talk_layout" android:inflatedId="@id/pushToTalkView" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/ptt_clean_ui_bottom_margin" />
+    <me.tango.widget.TranslucentRecyclerView android:id="@id/clean_mos" android:visibility="gone" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="@dimen/gifts_on_screen_height" android:layout_marginBottom="@dimen/margin_6dp" android:layout_marginEnd="@dimen/send_bar_margin_end_for_ptt" app:fadeLength="16.0dip" app:fadeSide="left_right" />
+</androidx.appcompat.widget.LinearLayoutCompat>

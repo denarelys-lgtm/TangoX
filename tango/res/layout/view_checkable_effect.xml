@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.banuba.sdk.core.ui.widget.BorderedDraweeView android:id="@id/effectImageView" android:layout_width="@dimen/icon_size_56" android:layout_height="@dimen/icon_size_56" android:layout_marginTop="20.0dip" android:elevation="4.0dip" app:bordered_drawee_border_drawable="@drawable/ve_bg_border_default" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <TextView android:id="@id/effectTitleView" app:layout_constraintEnd_toEndOf="@id/effectImageView" app:layout_constraintStart_toStartOf="@id/effectImageView" style="?checkableEffectTitleStyle" />
+    <com.google.android.material.progressindicator.CircularProgressIndicator android:id="@id/downloadingAnimationView" android:visibility="gone" android:elevation="4.0dip" app:layout_constraintBottom_toBottomOf="@id/effectImageView" app:layout_constraintEnd_toEndOf="@id/effectImageView" app:layout_constraintStart_toStartOf="@id/effectImageView" app:layout_constraintTop_toTopOf="@id/effectImageView" style="?checkableProgressIndicatorStyle" />
+    <ImageView android:id="@id/effectDownloadBtn" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:elevation="4.0dip" app:layout_constraintBottom_toBottomOf="@id/effectImageView" app:layout_constraintEnd_toEndOf="@id/effectImageView" />
+</merge>

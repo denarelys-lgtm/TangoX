@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="10.0dip" android:paddingEnd="12.0dip" android:paddingVertical="5.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.facebook.drawee.view.SimpleDraweeView android:id="@id/officerIcon" android:layout_width="20.0dip" android:layout_height="20.0dip" app:actualImageScaleType="centerCrop" />
+    <TextView android:textColor="@color/color_global_white" android:layout_gravity="center_vertical" android:id="@id/textView" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lineSpacingExtra="4.0sp" android:layout_marginStart="6.0dip" style="@style/Paragraph4" />
+</LinearLayout>

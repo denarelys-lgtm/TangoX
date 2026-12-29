@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:id="@id/constraint_layout_menu_item" android:tag="layout/menu_item_version_v2_0" style="@style/ProfileMenuItemLayout"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:tag="binding_1" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/ProfileMenuItemTextView.Primary" />
+    <TextView android:tag="binding_2" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/ProfileMenuItemTextView.Secondary" />
+</LinearLayout>

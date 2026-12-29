@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView android:gravity="center_vertical" android:id="@id/item" android:paddingTop="@dimen/margin_8dp" android:paddingBottom="@dimen/margin_8dp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:drawablePadding="@dimen/margin_8dp" android:paddingStart="@dimen/margin_12dp" android:paddingEnd="@dimen/margin_12dp" style="@style/PopupItemStyle.Error"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

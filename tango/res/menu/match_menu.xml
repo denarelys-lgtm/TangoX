@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:icon="@drawable/language_filter_stroke" android:id="@id/language_prefs" android:title="@string/language_preferences_pick_languages" app:actionLayout="@layout/language_prefs_item_layout" app:iconTint="?colorPrimary" app:showAsAction="always" />
+    <item android:icon="@drawable/slider_stroke" android:id="@id/settings_dating_profile" android:title="@string/dating_profile" app:iconTint="?colorPrimary" app:showAsAction="always" />
+    <item android:id="@id/switcher_match" android:title="@string/dating_match" app:actionLayout="@layout/view_switcher_menu" app:showAsAction="always" />
+    <item android:id="@id/checkbox_match" android:title="@string/dating_match" app:actionLayout="@layout/view_checkbox_menu" app:showAsAction="always" />
+</menu>

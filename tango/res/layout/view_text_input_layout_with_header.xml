@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textColor="?colorPrimary" android:id="@id/text_input_layout_with_header_header_text_view" android:layout_width="0.0dip" android:layout_height="wrap_content" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="@id/text_input_layout_with_header_text_input_layout" app:layout_constraintTop_toTopOf="parent" style="@style/Paragraph2" />
+    <com.google.android.material.textfield.TextInputLayout android:id="@id/text_input_layout_with_header_text_input_layout" android:layout_width="fill_parent" android:layout_height="wrap_content" app:counterTextAppearance="@style/Paragraph4" app:counterTextColor="@color/color_tertiary" app:helperTextTextAppearance="@style/Paragraph4" app:helperTextTextColor="@color/color_primary" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/text_input_layout_with_header_header_text_view" style="@style/TextInputLayoutWithHeaderView.TextInputLayout.OutlinedBox">
+        <com.google.android.material.textfield.TextInputEditText android:id="@id/text_input_layout_with_header_text_input_edit_text" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/TextInputLayoutWithHeaderView.TextInputEditText" />
+    </com.google.android.material.textfield.TextInputLayout>
+</merge>

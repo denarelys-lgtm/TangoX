@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="320.0dip" android:width="321.0dip" android:viewportWidth="321.0" android:viewportHeight="320.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="@drawable/$ic_simple_wheel_circle__0" android:pathData="M160.5,320c88.37,0 160,-71.63 160,-160S248.87,0 160.5,0 0.5,71.63 0.5,160s71.63,160 160,160ZM160.5,300c77.32,0 140,-62.68 140,-140s-62.68,-140 -140,-140 -140,62.68 -140,140 62.68,140 140,140Z" android:fillType="evenOdd" />
+    <path android:fillColor="#00000000" android:pathData="M320,160c0,88.09 -71.41,159.5 -159.5,159.5S1,248.09 1,160 72.41,0.5 160.5,0.5 320,71.91 320,160ZM160.5,300.5c77.6,0 140.5,-62.9 140.5,-140.5S238.1,19.5 160.5,19.5 20,82.4 20,160s62.9,140.5 140.5,140.5Z" android:strokeColor="@color/color_label_cta" android:strokeWidth="1.0" android:strokeAlpha="0.24" />
+    <path android:fillColor="@color/color_label_cta" android:pathData="M160,12a2,2 0,1 0,0 -4,2 2,0 0,0 0,4ZM289.9,87a2,2 0,1 0,0 -4,2 2,0 0,0 0,4ZM312,160a2,2 0,1 1,-4 0,2 2,0 0,1 4,0ZM289.9,237a2,2 0,1 0,0 -4,2 2,0 0,0 0,4ZM237,289.9a2,2 0,1 1,-4 0,2 2,0 0,1 4,0ZM235,32.1a2,2 0,1 0,0 -4,2 2,0 0,0 0,4ZM162,310a2,2 0,1 1,-4 0,2 2,0 0,1 4,0ZM30.1,237a2,2 0,1 0,0 -4,2 2,0 0,0 0,4ZM12,160a2,2 0,1 1,-4 0,2 2,0 0,1 4,0ZM30.1,87a2,2 0,1 0,0 -4,2 2,0 0,0 0,4ZM87,30.1a2,2 0,1 1,-4 0,2 2,0 0,1 4,0ZM85,291.9a2,2 0,1 0,0 -4,2 2,0 0,0 0,4Z" android:fillType="evenOdd" />
+</vector>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_enabled="false" android:drawable="@drawable/tango_gradient_rectangle_disabled" />
+    <item>
+        <ripple android:color="@color/color_black_shader_16">
+            <item android:id="@android:id/mask">
+                <shape android:shape="rectangle">
+                    <solid android:color="@android:color/white" />
+                    <corners android:radius="16.0dip" />
+                </shape>
+            </item>
+            <item android:drawable="@drawable/tango_button_small_sticker_gradient" />
+        </ripple>
+    </item>
+</selector>

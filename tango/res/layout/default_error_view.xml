@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textColor="?colorSecondary" android:gravity="center" android:layout_gravity="center" android:id="@id/errorTextView" android:layout_width="wrap_content" android:layout_height="wrap_content" android:drawablePadding="8.0dip" app:drawableTint="?colorSecondary" app:drawableTopCompat="@drawable/ic_something_went_wrong" style="@style/Paragraph4" />
+    <com.google.android.material.button.MaterialButton android:layout_gravity="center" android:id="@id/errorRetryButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margin_16dp" android:minWidth="@dimen/error_view_retry_button_min_width" android:text="@string/retry" style="@style/LargeButton.Secondary" />
+</merge>

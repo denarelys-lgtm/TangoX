@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="horizontal" android:id="@id/thumbnails" android:layout_width="wrap_content" android:layout_height="@dimen/multi_stream_invite_thumbnail_size" />
+    <TextView android:textColor="@color/color_global_white" android:gravity="center_horizontal" android:id="@id/inviteText" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:text="@string/waiting_for_friends_to_join" android:maxLines="3" android:paddingStart="8.0dip" android:paddingEnd="8.0dip" app:srcCompat="@drawable/ic_thin_bold_users" style="@style/Paragraph3" />
+</LinearLayout>

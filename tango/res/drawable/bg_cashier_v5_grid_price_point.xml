@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ripple android:color="@android:color/darker_gray"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@android:id/mask">
+        <shape android:shape="rectangle">
+            <corners android:radius="@dimen/item_cashier_regular_offer_border_radius" />
+            <solid android:color="?cashierV5GridBgRippleColor" />
+        </shape>
+    </item>
+    <item android:drawable="@drawable/bg_cashier_regular_offer" />
+</ripple>

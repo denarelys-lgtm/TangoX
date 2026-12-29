@@ -1,0 +1,555 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="account_temporary_expiration_days">
+        <item quantity="other">"سيتم إيقافك مؤقتًا 
+ خلال %d يوم"</item>
+        <item quantity="zero">"سيتم إيقافك مؤقتًا 
+ خلال صفر يوم"</item>
+        <item quantity="one">"سيتم إيقافك مؤقتًا 
+ خلال يوم واحد"</item>
+        <item quantity="two">"سيتم إيقافك مؤقتًا 
+ خلال يومين"</item>
+        <item quantity="few">"سيتم إيقافك مؤقتًا 
+ خلال %d أيام"</item>
+        <item quantity="many">"سيتم إيقافك مؤقتًا 
+ خلال %d يومًا"</item>
+    </plurals>
+    <plurals name="add_media_packs_plural">
+        <item quantity="other">إضافة %1$d حزمة محتوى</item>
+        <item quantity="zero">إضافة %1$d حزمة محتوى</item>
+        <item quantity="one">إضافة %1$d حزمة محتوى</item>
+        <item quantity="two">إضافة %1$d حزمة محتوى</item>
+        <item quantity="few">إضافة %1$d حزم محتوى</item>
+        <item quantity="many">إضافة %1$d حزمة محتوى</item>
+    </plurals>
+    <plurals name="attach_media_button_text">
+        <item quantity="other">إرفاق %1$d ملفًا</item>
+        <item quantity="zero">إرفاق %1$d ملف</item>
+        <item quantity="one">إرفاق %1$d ملف</item>
+        <item quantity="two">إرفاق ملفين %1$d</item>
+        <item quantity="few">إرفاق %1$d ملفات</item>
+        <item quantity="many">إرفاق %1$d ملفًا</item>
+    </plurals>
+    <plurals name="bc_challenges_goal_diamonds_plural">
+        <item quantity="other">%d من الجواهر</item>
+        <item quantity="zero">%d من الجواهر</item>
+        <item quantity="one">%d من الجواهر</item>
+        <item quantity="two">%d من الجواهر</item>
+        <item quantity="few">%d من الجواهر</item>
+        <item quantity="many">%d من الجواهر</item>
+    </plurals>
+    <plurals name="bc_challenges_goal_followers_plural">
+        <item quantity="other">%d من المتابعين</item>
+        <item quantity="zero">%d من المتابعين</item>
+        <item quantity="one">%d من المتابعين</item>
+        <item quantity="two">%d من المتابعين</item>
+        <item quantity="few">%d من المتابعين</item>
+        <item quantity="many">%d من المتابعين</item>
+    </plurals>
+    <plurals name="bc_challenges_goal_viewers_plural">
+        <item quantity="other">%d من المشاهدين</item>
+        <item quantity="zero">%d من المشاهدين</item>
+        <item quantity="one">%d من المشاهدين</item>
+        <item quantity="two">%d من المشاهدين</item>
+        <item quantity="few">%d من المشاهدين</item>
+        <item quantity="many">%d من المشاهدين</item>
+    </plurals>
+    <plurals name="bell_notifications_new_followers">
+        <item quantity="other">%s من المتابعين</item>
+        <item quantity="zero">%s من المتابعين</item>
+        <item quantity="one">%s من المتابعين</item>
+        <item quantity="two">%s من المتابعين</item>
+        <item quantity="few">%s من المتابعين</item>
+        <item quantity="many">%s من المتابعين</item>
+    </plurals>
+    <plurals name="bell_notifications_new_gifts_in_posts">
+        <item quantity="other">%s من الهدايا في المنشورات</item>
+        <item quantity="zero">%s من الهدايا في المنشورات</item>
+        <item quantity="one">%s من الهدايا في المنشورات</item>
+        <item quantity="two">%s من الهدايا في المنشورات</item>
+        <item quantity="few">%s من الهدايا في المنشورات</item>
+        <item quantity="many">%s من الهدايا في المنشورات</item>
+    </plurals>
+    <plurals name="bell_notifications_new_subscribers">
+        <item quantity="other">%s من المشتركين</item>
+        <item quantity="zero">%s من المشتركين</item>
+        <item quantity="one">%s من المشتركين</item>
+        <item quantity="two">%s من المشتركين</item>
+        <item quantity="few">%s من المشتركين</item>
+        <item quantity="many">%s من المشتركين</item>
+    </plurals>
+    <plurals name="blocked_countries_hint_toast">
+        <item quantity="other">يمكنك تحديد ما يصل إلى %1$d بلد</item>
+        <item quantity="zero">يمكنك تحديد ما يصل إلى %1$d بلد</item>
+        <item quantity="one">يمكنك تحديد ما يصل إلى بلد واحد</item>
+        <item quantity="two">يمكنك تحديد ما يصل إلى بلدين</item>
+        <item quantity="few">يمكنك تحديد ما يصل إلى %1$d بلدان</item>
+        <item quantity="many">يمكنك تحديد ما يصل إلى %1$d بلدًا</item>
+    </plurals>
+    <plurals name="blocked_countries_success_days_toast">
+        <item quantity="other">تم تحديث البلدان المخفية. يمكنك تغيير هذا مرة أخرى خلال %1$d يوم.</item>
+        <item quantity="zero">تم تحديث البلدان المخفية. يمكنك تغيير هذا مرة أخرى خلال %1$d يوم.</item>
+        <item quantity="one">تم تحديث البلدان المخفية. يمكنك تغيير هذا مرة أخرى خلال يوم واحد.</item>
+        <item quantity="two">تم تحديث البلدان المخفية. يمكنك تغيير هذا مرة أخرى خلال يومين.</item>
+        <item quantity="few">تم تحديث البلدان المخفية. يمكنك تغيير هذا مرة أخرى خلال %1$d أيام.</item>
+        <item quantity="many">تم تحديث البلدان المخفية. يمكنك تغيير هذا مرة أخرى خلال %1$d يومًا.</item>
+    </plurals>
+    <plurals name="blocked_countries_success_hours_toast">
+        <item quantity="other">تم تحديث البلدان المخفية. يمكنك تغيير هذا مرة أخرى خلال %1$d ساعة.</item>
+        <item quantity="zero">تم تحديث البلدان المخفية. يمكنك تغيير هذا مرة أخرى خلال %1$d ساعة.</item>
+        <item quantity="one">تم تحديث البلدان المخفية. يمكنك تغيير هذا مرة أخرى خلال ساعة واحدة.</item>
+        <item quantity="two">تم تحديث البلدان المخفية. يمكنك تغيير هذا مرة أخرى خلال ساعتين.</item>
+        <item quantity="few">تم تحديث البلدان المخفية. يمكنك تغيير هذا مرة أخرى خلال %1$d ساعات.</item>
+        <item quantity="many">تم تحديث البلدان المخفية. يمكنك تغيير هذا مرة أخرى خلال %1$d ساعة.</item>
+    </plurals>
+    <plurals name="chat_cues_photo_count_label">
+        <item quantity="other">%s صورة</item>
+        <item quantity="zero">%s صورة</item>
+        <item quantity="one">%s صورة</item>
+        <item quantity="two">%s صورتان</item>
+        <item quantity="few">%s صور</item>
+        <item quantity="many">%s صورة</item>
+    </plurals>
+    <plurals name="chat_cues_video_count_label">
+        <item quantity="other">%s مقطع فيديو</item>
+        <item quantity="zero">%s مقطع فيديو</item>
+        <item quantity="one">%s مقطع فيديو</item>
+        <item quantity="two">%s مقطعا فيديو</item>
+        <item quantity="few">%s مقاطع فيديو</item>
+        <item quantity="many">%s مقطع فيديو</item>
+    </plurals>
+    <plurals name="comment_count">
+        <item quantity="other">%s تعليقات</item>
+        <item quantity="zero">%s تعليق</item>
+        <item quantity="one">%s تعليق</item>
+        <item quantity="two">%s تعليقات</item>
+        <item quantity="few">%s تعليقات</item>
+        <item quantity="many">%s تعليقات</item>
+    </plurals>
+    <plurals name="content_pack_image">
+        <item quantity="other">%d صورة</item>
+        <item quantity="zero">%d صورة</item>
+        <item quantity="one">%d صورة</item>
+        <item quantity="two">%d صورتان</item>
+        <item quantity="few">%d صور</item>
+        <item quantity="many">%d صورة</item>
+    </plurals>
+    <plurals name="content_pack_select_all_max_reached_toast_plural">
+        <item quantity="other">يمكنك اختيار حتى %1$d حزمة محتوى</item>
+        <item quantity="zero">يمكنك اختيار حتى %1$d حزمة محتوى</item>
+        <item quantity="one">يمكنك اختيار حتى %1$d حزمة محتوى</item>
+        <item quantity="two">يمكنك اختيار حتى %1$d حزمة محتوى</item>
+        <item quantity="few">يمكنك اختيار حتى %1$d حزم محتوى</item>
+        <item quantity="many">يمكنك اختيار حتى %1$d حزمة محتوى</item>
+    </plurals>
+    <plurals name="content_pack_video">
+        <item quantity="other">%d فيديو</item>
+        <item quantity="zero">%d فيديو</item>
+        <item quantity="one">%d فيديو</item>
+        <item quantity="two">%d فيديوهين</item>
+        <item quantity="few">%d فيديوهات</item>
+        <item quantity="many">%d فيديو</item>
+    </plurals>
+    <plurals name="creator_statistics_thumbnail_pic_count">
+        <item quantity="other">%1$d صورة</item>
+        <item quantity="zero">0 صورة</item>
+        <item quantity="one">1 صورة</item>
+        <item quantity="two">2 صورتان</item>
+        <item quantity="few">%1$d صور</item>
+        <item quantity="many">%1$d صورة</item>
+    </plurals>
+    <plurals name="creator_statistics_thumbnail_videos_count">
+        <item quantity="other">%1$d فيديو</item>
+        <item quantity="zero">%1$d فيديو</item>
+        <item quantity="one">%1$d فيديو</item>
+        <item quantity="two">%1$d فيديوهان</item>
+        <item quantity="few">%1$d فيديوهات</item>
+        <item quantity="many">%1$d فيديو</item>
+    </plurals>
+    <plurals name="custom_gifts_confirm_video_subtitle">
+        <item quantity="other">يتجاوز الفيديو الخاص بك حد الطول الأقصى.سيتم استخدام الثواني %s الأولى فقط.</item>
+        <item quantity="zero">"يتجاوز الفيديو الخاص بك حد الطول الأقصى.
+سيتم استخدام الثواني %s الأولى فقط."</item>
+        <item quantity="one">"يتجاوز الفيديو الخاص بك حد الطول الأقصى.
+سيتم استخدام الثواني %s الأولى فقط."</item>
+        <item quantity="two">يتجاوز الفيديو الخاص بك حد الطول الأقصى.سيتم استخدام الثواني %s الأولى فقط.</item>
+        <item quantity="few">يتجاوز الفيديو الخاص بك حد الطول الأقصى.سيتم استخدام الثواني %s الأولى فقط.</item>
+        <item quantity="many">يتجاوز الفيديو الخاص بك حد الطول الأقصى.سيتم استخدام الثواني %s الأولى فقط.</item>
+    </plurals>
+    <plurals name="custom_gifts_guidelines_info_duration_limit">
+        <item quantity="other">يمكن أن تكون الهدية حتى &lt;b>%s من الثواني&lt;/b></item>
+        <item quantity="zero">يمكن أن تكون الهدية حتى &lt;b>%s من الثواني&lt;/b></item>
+        <item quantity="one">يمكن أن تكون الهدية حتى &lt;b>%s من الثواني&lt;/b></item>
+        <item quantity="two">يمكن أن تكون الهدية حتى &lt;b>%s من الثواني&lt;/b></item>
+        <item quantity="few">يمكن أن تكون الهدية حتى &lt;b>%s من الثواني&lt;/b></item>
+        <item quantity="many">يمكن أن تكون الهدية حتى &lt;b>%s من الثواني&lt;/b></item>
+    </plurals>
+    <plurals name="custom_gifts_guidelines_info_monthly_limit">
+        <item quantity="other">&lt;b>%1$s/%2$s&lt;/b> من الهدايا الشهرية متبقية</item>
+        <item quantity="zero">&lt;b>%1$s/%2$s&lt;/b> من الهدايا الشهرية متبقية</item>
+        <item quantity="one">&lt;b>%1$s/%2$s&lt;/b> من الهدايا الشهرية متبقية</item>
+        <item quantity="two">&lt;b>%1$s/%2$s&lt;/b> من الهدايا الشهرية متبقية</item>
+        <item quantity="few">&lt;b>%1$s/%2$s&lt;/b> من الهدايا الشهرية متبقية</item>
+        <item quantity="many">&lt;b>%1$s/%2$s&lt;/b> من الهدايا الشهرية متبقية</item>
+    </plurals>
+    <plurals name="dating_invite_dater_coupons_title">
+        <item quantity="other">العملات المعدنية المضمونة في أول %1$d دقيقة!</item>
+        <item quantity="zero">العملات المعدنية المضمونة في أول 0 دقيقة!</item>
+        <item quantity="one">العملات المعدنية المضمونة في أول %1$d دقيقة!</item>
+        <item quantity="two">العملات المعدنية المضمونة في أول %1$d دقيقتين!</item>
+        <item quantity="few">العملات المعدنية المضمونة في أول %1$d دقائق!</item>
+        <item quantity="many">العملات المعدنية المضمونة في أول %1$d دقيقة!</item>
+    </plurals>
+    <plurals name="duration_days_plural">
+        <item quantity="other">%d من الأيام</item>
+        <item quantity="zero">%d يوم</item>
+        <item quantity="one">%d يوم واحد</item>
+        <item quantity="two">%d يومان</item>
+        <item quantity="few">%d من الأيام</item>
+        <item quantity="many">%d من الأيام</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="other">%d من الساعات</item>
+        <item quantity="zero">%d من الساعات</item>
+        <item quantity="one">%d من الساعات</item>
+        <item quantity="two">%d من الساعات</item>
+        <item quantity="few">%d من الساعات</item>
+        <item quantity="many">%d من الساعات</item>
+    </plurals>
+    <plurals name="duration_hours_plural">
+        <item quantity="other">%d من الساعات</item>
+        <item quantity="zero">%d ساعة</item>
+        <item quantity="one">%d ساعة واحدة</item>
+        <item quantity="two">%d ساعتان</item>
+        <item quantity="few">%d من الساعات</item>
+        <item quantity="many">%d من الساعات</item>
+    </plurals>
+    <plurals name="duration_minutes">
+        <item quantity="other">%d من الدقائق</item>
+        <item quantity="zero">%d من الدقائق</item>
+        <item quantity="one">%d من الدقائق</item>
+        <item quantity="two">%d من الدقائق</item>
+        <item quantity="few">%d من الدقائق</item>
+        <item quantity="many">%d من الدقائق</item>
+    </plurals>
+    <plurals name="duration_minutes_plural">
+        <item quantity="other">%d من الدقائق</item>
+        <item quantity="zero">%d دقيقة</item>
+        <item quantity="one">%d دقيقة واحدة</item>
+        <item quantity="two">%d دقيقتان</item>
+        <item quantity="few">%d من الدقائق</item>
+        <item quantity="many">%d من الدقائق</item>
+    </plurals>
+    <plurals name="duration_seconds_plural">
+        <item quantity="other">%d من الثواني</item>
+        <item quantity="zero">%d ثانية</item>
+        <item quantity="one">%d ثانية واحدة</item>
+        <item quantity="two">%d ثانيتان</item>
+        <item quantity="few">%d من الثواني</item>
+        <item quantity="many">%d من الثواني</item>
+    </plurals>
+    <plurals name="err_gallery_limit_selected">
+        <item quantity="other">يمكنك تحديد %1$d ملفًا فقط</item>
+        <item quantity="zero">يمكنك تحديد %1$d ملف فقط</item>
+        <item quantity="one">يمكنك تحديد %1$d ملف فقط</item>
+        <item quantity="two">يمكنك تحديد %1$d ملف فقط</item>
+        <item quantity="few">يمكنك تحديد %1$d ملفات فقط</item>
+        <item quantity="many">يمكنك تحديد %1$d ملفًا فقط</item>
+    </plurals>
+    <plurals name="exo_controls_fastforward_by_amount_description">
+        <item quantity="other">تقديم سريع للفيديو بمقدار %d ثانية</item>
+        <item quantity="zero">تقديم سريع للفيديو بمقدار %d ثانية</item>
+        <item quantity="one">تقديم سريع للفيديو بمقدار ثانية واحدة (%d)</item>
+        <item quantity="two">تقديم سريع للفيديو بمقدار ثانيتَين (%d)</item>
+        <item quantity="few">تقديم سريع للفيديو بمقدار %d ثوانٍ</item>
+        <item quantity="many">تقديم سريع للفيديو بمقدار %d ثانية</item>
+    </plurals>
+    <plurals name="exo_controls_rewind_by_amount_description">
+        <item quantity="other">ترجيع الفيديو بمقدار %d ثانية</item>
+        <item quantity="zero">ترجيع الفيديو بمقدار %d ثانية</item>
+        <item quantity="one">ترجيع الفيديو بمقدار ثانية واحدة (%d)</item>
+        <item quantity="two">ترجيع الفيديو بمقدار ثانيتَين (%d)</item>
+        <item quantity="few">ترجيع الفيديو بمقدار %d ثوانٍ</item>
+        <item quantity="many">ترجيع الفيديو بمقدار %d ثانية</item>
+    </plurals>
+    <plurals name="followed_by_your_friends">
+        <item quantity="other">تتم المتابعة من قبل %1$d من الأصدقاء</item>
+        <item quantity="zero">تتم المتابعة من قبل %1$d من الأصدقاء</item>
+        <item quantity="one">تتم المتابعة من قبل %1$d من الأصدقاء</item>
+        <item quantity="two">تتم المتابعة من قبل %1$d من الأصدقاء</item>
+        <item quantity="few">تتم المتابعة من قبل %1$d من الأصدقاء</item>
+        <item quantity="many">تتم المتابعة من قبل %1$d من الأصدقاء</item>
+    </plurals>
+    <plurals name="follower_title">
+        <item quantity="other">متابعون</item>
+        <item quantity="zero">متابع</item>
+        <item quantity="one">متابع</item>
+        <item quantity="two">متابعون</item>
+        <item quantity="few">متابعون</item>
+        <item quantity="many">متابعون</item>
+    </plurals>
+    <plurals name="following_title">
+        <item quantity="other">متابعة</item>
+        <item quantity="zero">متابعة</item>
+        <item quantity="one">متابعة</item>
+        <item quantity="two">متابعة</item>
+        <item quantity="few">متابعة</item>
+        <item quantity="many">متابعة</item>
+    </plurals>
+    <plurals name="gallery_choose_at_least">
+        <item quantity="other">حدد ما لا يقل عن %1$d ملفًا</item>
+        <item quantity="zero">حدد ما لا يقل عن %1$d ملف</item>
+        <item quantity="one">حدد ما لا يقل عن %1$d ملف</item>
+        <item quantity="two">حدد ما لا يقل عن %1$d ملف</item>
+        <item quantity="few">حدد ما لا يقل عن %1$d ملفات</item>
+        <item quantity="many">حدد ما لا يقل عن %1$d ملفًا</item>
+    </plurals>
+    <plurals name="hm_archived_moments_count">
+        <item quantity="other">لديك %1$s من اللحظات الأخرى في الأرشيف</item>
+        <item quantity="zero">لديك %1$s من اللحظات الأخرى في الأرشيف</item>
+        <item quantity="one">لديك %1$s من اللحظات الأخرى في الأرشيف</item>
+        <item quantity="two">لديك %1$s من اللحظات الأخرى في الأرشيف</item>
+        <item quantity="few">لديك %1$s من اللحظات الأخرى في الأرشيف</item>
+        <item quantity="many">لديك %1$s من اللحظات الأخرى في الأرشيف</item>
+    </plurals>
+    <plurals name="invite_and_earn_gifters_share_subtitle">
+        <item quantity="other">احصل على %1$d%% من قيمة ما ينفقه كل مانح هدايا جديد تدعوه إلى تانجو، على هيئة ألماس، لمدة %2$d شهرًا.</item>
+        <item quantity="zero">احصل على %1$d%% من قيمة ما ينفقه كل مانح هدايا جديد تدعوه إلى تانجو، على هيئة ألماس، لمدة %2$d شهر.</item>
+        <item quantity="one">احصل على %1$d%% من قيمة ما ينفقه كل مانح هدايا جديد تدعوه إلى تانجو، على هيئة ألماس، لمدة %2$d شهر.</item>
+        <item quantity="two">احصل على %1$d%% من قيمة ما ينفقه كل مانح هدايا جديد تدعوه إلى تانجو، على هيئة ألماس، لمدة %2$d شهرين.</item>
+        <item quantity="few">احصل على %1$d%% من قيمة ما ينفقه كل مانح هدايا جديد تدعوه إلى تانجو، على هيئة ألماس، لمدة %2$d أشهر.</item>
+        <item quantity="many">احصل على %1$d%% من قيمة ما ينفقه كل مانح هدايا جديد تدعوه إلى تانجو، على هيئة ألماس، لمدة %2$d شهرًا.</item>
+    </plurals>
+    <plurals name="invite_and_earn_pitch">
+        <item quantity="other">ادعُ مانحي الهدايا واكسب %1$d%% من الألماس من إنفاقهم لمدة %2$d من الشهور.</item>
+        <item quantity="zero">ادعُ مانحي الهدايا واكسب %1$d%% من الألماس من إنفاقهم لمدة صفر شهرًا</item>
+        <item quantity="one">ادعُ مانحي الهدايا واكسب %1$d%% من الألماس من إنفاقهم لمدة %2$d شهرًا</item>
+        <item quantity="two">ادعُ مانحي الهدايا واكسب %1$d%% من الألماس من إنفاقهم لمدة شهرين</item>
+        <item quantity="few">ادعُ مانحي الهدايا واكسب %1$d%% من الألماس من إنفاقهم لمدة %2$d من الشهور.</item>
+        <item quantity="many">ادعُ مانحي الهدايا واكسب %1$d%% من الألماس من إنفاقهم لمدة %2$d شهرًا.</item>
+    </plurals>
+    <plurals name="language_preferences_minimum_limit">
+        <item quantity="other">الحد الأدنى %d لغة</item>
+        <item quantity="zero">الحد الأدنى %d لغة</item>
+        <item quantity="one">الحد الأدنى %d لغة</item>
+        <item quantity="two">الحد الأدنى لغتان %d</item>
+        <item quantity="few">الحد الأدنى %d لغات</item>
+        <item quantity="many">الحد الأدنى %d لغة</item>
+    </plurals>
+    <plurals name="like_count">
+        <item quantity="other">%s إعجابات</item>
+        <item quantity="zero">%s إعجاب</item>
+        <item quantity="one">%s إعجاب</item>
+        <item quantity="two">%s إعجابات</item>
+        <item quantity="few">%s إعجابات</item>
+        <item quantity="many">%s إعجابات</item>
+    </plurals>
+    <plurals name="max_media_size_label_plural">
+        <item quantity="other">حدد %d من الملفات بحد أقصى</item>
+        <item quantity="zero">حدد %d من الملفات بحد أقصى</item>
+        <item quantity="one">حدد %d من الملفات بحد أقصى</item>
+        <item quantity="two">حدد %d من الملفات بحد أقصى</item>
+        <item quantity="few">حدد %d من الملفات بحد أقصى</item>
+        <item quantity="many">حدد %d من الملفات بحد أقصى</item>
+    </plurals>
+    <plurals name="max_pinned_chat_count_message_plural">
+        <item quantity="other">يمكنك تثبيت %d من الدردشات</item>
+        <item quantity="zero">يمكنك تثبيت %d من الدردشات</item>
+        <item quantity="one">يمكنك تثبيت %d من الدردشات</item>
+        <item quantity="two">يمكنك تثبيت %d من الدردشات</item>
+        <item quantity="few">يمكنك تثبيت %d من الدردشات</item>
+        <item quantity="many">يمكنك تثبيت %d من الدردشات</item>
+    </plurals>
+    <plurals name="members_label_plural">
+        <item quantity="other">%s من الأعضاء</item>
+        <item quantity="zero">%s من الأعضاء</item>
+        <item quantity="one">%s من الأعضاء</item>
+        <item quantity="two">%s من الأعضاء</item>
+        <item quantity="few">%s من الأعضاء</item>
+        <item quantity="many">%s من الأعضاء</item>
+    </plurals>
+    <plurals name="months_ago">
+        <item quantity="other">%1$d من الشهور</item>
+        <item quantity="zero">%1$d من الشهور</item>
+        <item quantity="one">%1$d من الشهور</item>
+        <item quantity="two">%1$d من الشهور</item>
+        <item quantity="few">%1$d من الشهور</item>
+        <item quantity="many">%1$d من الشهور</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d إشعار جديد</item>
+        <item quantity="zero">%d إشعار جديد</item>
+        <item quantity="one">إشعار جديد واحد (%d)</item>
+        <item quantity="two">إشعاران جديدان (%d)</item>
+        <item quantity="few">%d إشعارات جديدة</item>
+        <item quantity="many">%d إشعارًا جديدًا</item>
+    </plurals>
+    <plurals name="nickname_limitation_cooldown_days">
+        <item quantity="other">يمكنك تغيير اسمك المستعار مرة أخرى خلال %1$d يومًا</item>
+        <item quantity="zero">يمكنك تغيير اسمك المستعار مرة أخرى خلال %1$d يومًا</item>
+        <item quantity="one">يمكنك تغيير اسمك المستعار مرة أخرى خلال %1$d يومًا</item>
+        <item quantity="two">يمكنك تغيير اسمك المستعار مرة أخرى خلال يومين %1$d</item>
+        <item quantity="few">يمكنك تغيير اسمك المستعار مرة أخرى خلال %1$d أيام</item>
+        <item quantity="many">يمكنك تغيير اسمك المستعار مرة أخرى خلال %1$d يومًا</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_to_join">
+        <item quantity="other">للانضمام إلى محادثة فردية . %s عملة</item>
+        <item quantity="zero">للانضمام إلى محادثة فردية . %s عملة</item>
+        <item quantity="one">للانضمام إلى محادثة فردية . %s عملة</item>
+        <item quantity="two">للانضمام إلى محادثة فردية . %s عملتان</item>
+        <item quantity="few">للانضمام إلى محادثة فردية . %s عملات</item>
+        <item quantity="many">للانضمام إلى محادثة فردية . %s عملة</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_to_start">
+        <item quantity="other">لبدء محاثة فردية · %s عملة</item>
+        <item quantity="zero">لبدء محاثة فردية · %s عملة</item>
+        <item quantity="one">لبدء محاثة فردية · %s عملة</item>
+        <item quantity="two">لبدء محاثة فردية · %s عملتان</item>
+        <item quantity="few">لبدء محاثة فردية · %s عملات</item>
+        <item quantity="many">لبدء محاثة فردية · %s عملة</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_waiting">
+        <item quantity="other">في الانتظار · %s عملة</item>
+        <item quantity="zero">في الانتظار · %s عملة</item>
+        <item quantity="one">في الانتظار · %s عملة</item>
+        <item quantity="two">في الانتظار · %s عملتان</item>
+        <item quantity="few">في الانتظار · %s عملات</item>
+        <item quantity="many">في الانتظار · %s عملة</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_waiting_for_creator">
+        <item quantity="other">بانتظار منشئ محتوى . %s عملة</item>
+        <item quantity="zero">بانتظار منشئ محتوى . %s عملة</item>
+        <item quantity="one">بانتظار منشئ محتوى . %s عملة</item>
+        <item quantity="two">بانتظار منشئ محتوى . %s عملتان</item>
+        <item quantity="few">بانتظار منشئ محتوى . %s عملات</item>
+        <item quantity="many">بانتظار منشئ محتوى . %s عملة</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_waiting_for_gifter">
+        <item quantity="other">في انتظار مانح الهدايا · %s من العملات المعدنية</item>
+        <item quantity="zero">في انتظار مانح الهدايا · %s من العملات المعدنية</item>
+        <item quantity="one">في انتظار مانح الهدايا · %s عملة معدنية</item>
+        <item quantity="two">في انتظار مانح الهدايا · %s عملة معدنية</item>
+        <item quantity="few">في انتظار مانح الهدايا · %s عملات معدنية</item>
+        <item quantity="many">في انتظار مانح الهدايا · %s عملة معدنية</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_your_move">
+        <item quantity="other">حان دورك · %s عملة</item>
+        <item quantity="zero">حان دورك · %s عملة</item>
+        <item quantity="one">حان دورك · %s عملة</item>
+        <item quantity="two">حان دورك · %s عملتان</item>
+        <item quantity="few">حان دورك · %s عملات</item>
+        <item quantity="many">حان دورك · %s عملة</item>
+    </plurals>
+    <plurals name="referrals_invite_creators_subtitle">
+        <item quantity="other">احصل على %1$d%%💎 من سحوبات منشئي المحتوى المُحالين مدة %2$d من الأشهر</item>
+        <item quantity="zero">احصل على %1$d%%💎 من سحوبات منشئي المحتوى المُحالين مدة %2$d من الأشهر</item>
+        <item quantity="one">احصل على %1$d%%💎 من سحوبات منشئي المحتوى المُحالين مدة %2$d من الأشهر</item>
+        <item quantity="two">احصل على %1$d%%💎 من سحوبات منشئي المحتوى المُحالين مدة %2$d من الأشهر</item>
+        <item quantity="few">احصل على %1$d%%💎 من سحوبات منشئي المحتوى المُحالين مدة %2$d من الأشهر</item>
+        <item quantity="many">احصل على %1$d%%💎 من سحوبات منشئي المحتوى المُحالين مدة %2$d من الأشهر</item>
+    </plurals>
+    <plurals name="referrals_invite_supporters_subtitle">
+        <item quantity="other">احصل على %1$d%%💎 من مشتريات الداعمين المُحالين مدة %2$d من الأشهر</item>
+        <item quantity="zero">احصل على %1$d%%💎 من مشتريات الداعمين المُحالين مدة %2$d من الأشهر</item>
+        <item quantity="one">احصل على %1$d%%💎 من مشتريات الداعمين المُحالين مدة %2$d من الأشهر</item>
+        <item quantity="two">احصل على %1$d%%💎 من مشتريات الداعمين المُحالين مدة %2$d من الأشهر</item>
+        <item quantity="few">احصل على %1$d%%💎 من مشتريات الداعمين المُحالين مدة %2$d من الأشهر</item>
+        <item quantity="many">احصل على %1$d%%💎 من مشتريات الداعمين المُحالين مدة %2$d من الأشهر</item>
+    </plurals>
+    <plurals name="referrals_v5_new_plural">
+        <item quantity="other">%d جديد</item>
+        <item quantity="zero">%d جديد</item>
+        <item quantity="one">%d جديد</item>
+        <item quantity="two">%d جديدان</item>
+        <item quantity="few">%d جُدد</item>
+        <item quantity="many">%d جديدًا</item>
+    </plurals>
+    <plurals name="select_countries_plural">
+        <item quantity="other">اختر على الأقل %1$d دول</item>
+        <item quantity="zero">اختر على الأقل %1$d دول</item>
+        <item quantity="one">اختر على الأقل %1$d دولة</item>
+        <item quantity="two">اختر على الأقل %1$d دولتين</item>
+        <item quantity="few">اختر على الأقل %1$d دول</item>
+        <item quantity="many">اختر على الأقل %1$d دول</item>
+    </plurals>
+    <plurals name="send_n_messages_plural">
+        <item quantity="other">أرسل %d من الرسائل</item>
+        <item quantity="zero">أرسل %d من الرسائل</item>
+        <item quantity="one">أرسل %d من الرسائل</item>
+        <item quantity="two">أرسل %d من الرسائل</item>
+        <item quantity="few">أرسل %d من الرسائل</item>
+        <item quantity="many">أرسل %d من الرسائل</item>
+    </plurals>
+    <plurals name="social_games_lucky_tickets_winners">
+        <item quantity="other">%1$d فائزين سيتم الإعلان عنهم في غضون %2$d أيام</item>
+        <item quantity="zero">%1$d,فائزين سيتم الإعلان عنهم في غضون %2$d يوم</item>
+        <item quantity="one">%1$d فائز سيتم الإعلان عنه في غضون %2$d يوم</item>
+        <item quantity="two">%1$d فائزين سيتم الإعلان عنهم في غضون %2$d يوم</item>
+        <item quantity="few">%1$d فائزين سيتم الإعلان عنهم في غضون %2$d أيام</item>
+        <item quantity="many">%1$d فائزين سيتم الإعلان عنهم في غضون %2$d يوم</item>
+    </plurals>
+    <plurals name="start_premium_exclusive_fans">
+        <item quantity="other">+%1$d من المعجبين الحصريين</item>
+        <item quantity="zero">+%1$d من المعجبين الحصريين</item>
+        <item quantity="one">+%1$d من المعجبين الحصريين</item>
+        <item quantity="two">+%1$d من المعجبين الحصريين</item>
+        <item quantity="few">+%1$d من المعجبين الحصريين</item>
+        <item quantity="many">+%1$d من المعجبين الحصريين</item>
+    </plurals>
+    <plurals name="start_premium_invite_limitation">
+        <item quantity="other">يمكنك دعوة %1$d من الأشخاص إلى Premium</item>
+        <item quantity="zero">يمكنك دعوة %1$d من الأشخاص إلى Premium</item>
+        <item quantity="one">يمكنك دعوة %1$d من الأشخاص إلى Premium</item>
+        <item quantity="two">يمكنك دعوة %1$d من الأشخاص إلى Premium</item>
+        <item quantity="few">يمكنك دعوة %1$d من الأشخاص إلى Premium</item>
+        <item quantity="many">يمكنك دعوة %1$d من الأشخاص إلى Premium</item>
+    </plurals>
+    <plurals name="tc_message_select_actionbar_title_selected">
+        <item quantity="other">%d المحدد</item>
+        <item quantity="zero">%d المحدد</item>
+        <item quantity="one">%d المحدد</item>
+        <item quantity="two">%d المحدد</item>
+        <item quantity="few">%d المحدد</item>
+        <item quantity="many">%d المحدد</item>
+    </plurals>
+    <plurals name="vip_lounge_x_crowns_required_message">
+        <item quantity="other">%1$d تاج</item>
+        <item quantity="zero">%1$d تاج</item>
+        <item quantity="one">%1$d تاج</item>
+        <item quantity="two">%1$d تاجان</item>
+        <item quantity="few">%1$d تيجان</item>
+        <item quantity="many">%1$d تاجًا</item>
+    </plurals>
+    <plurals name="vip_store_item_subtitle_time_left">
+        <item quantity="other">بقي %1$d يومًا</item>
+        <item quantity="zero">بقي أقل من %1$d يوم</item>
+        <item quantity="one">بقي أقل من %1$d يوم</item>
+        <item quantity="two">بقي %1$d يومان</item>
+        <item quantity="few">بقي %1$d أيام</item>
+        <item quantity="many">بقي %1$d يومًا</item>
+    </plurals>
+    <plurals name="vip_store_purchase_plan_duration">
+        <item quantity="other">%1$s يومًا</item>
+        <item quantity="zero">%1$s يوم</item>
+        <item quantity="one">%1$s يوم</item>
+        <item quantity="two">%1$s يومان</item>
+        <item quantity="few">%1$s أيام</item>
+        <item quantity="many">%1$s يومًا</item>
+    </plurals>
+    <plurals name="wheel_sticker_maximum_actions">
+        <item quantity="other">أقصى %d من الإجراءات</item>
+        <item quantity="zero">أقصى %d من الإجراءات</item>
+        <item quantity="one">أقصى %d من الإجراءات</item>
+        <item quantity="two">أقصى %d من الإجراءات</item>
+        <item quantity="few">أقصى %d من الإجراءات</item>
+        <item quantity="many">أقصى %d من الإجراءات</item>
+    </plurals>
+    <plurals name="wheel_sticker_minimum_actions">
+        <item quantity="other">أدنى %d من الإجراءات</item>
+        <item quantity="zero">أدنى %d من الإجراءات</item>
+        <item quantity="one">أدنى %d من الإجراءات</item>
+        <item quantity="two">أدنى %d من الإجراءات</item>
+        <item quantity="few">أدنى %d من الإجراءات</item>
+        <item quantity="many">أدنى %d من الإجراءات</item>
+    </plurals>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:icon="@drawable/ic_delete_black" android:id="@id/delete" android:title="@string/tc_media_delete" app:iconTint="?colorPrimary" app:showAsAction="never" />
+    <item android:icon="@drawable/ic_option_report" android:id="@id/report" android:title="@string/profile_report_content" app:iconTint="?colorPrimary" app:showAsAction="never" />
+    <item android:icon="@drawable/ic_inbox" android:id="@id/archive" android:title="@string/moments_archive" app:iconTint="?colorPrimary" app:showAsAction="never" />
+</menu>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/handsFreeParentView" android:layout_width="fill_parent" android:layout_height="fill_parent" style="?handsFreeBottomSheetStyle"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.banuba.sdk.cameraui.ui.widget.ItemPickerView android:id="@id/handsFreeTimerItemsParent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="?handsFreeTimerPickerStyle" />
+    <androidx.constraintlayout.widget.Group android:id="@id/handsFreeTimelineGroup" android:layout_width="0.0dip" android:layout_height="0.0dip" app:constraint_referenced_ids="handsFreeTimelineHint,handsFreeTimelineMaxDuration,handsFreeTimeline" />
+    <TextView android:id="@id/handsFreeTimelineHint" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/handsFreeTimerItemsParent" style="?handsFreeTimelineHintStyle" />
+    <TextView android:id="@id/handsFreeTimelineMinDuration" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/handsFreeTimelineHint" style="?handsFreeTimelineRangeDurationStyle" />
+    <TextView android:id="@id/handsFreeTimelineMaxDuration" app:layout_constraintBaseline_toBaselineOf="@id/handsFreeTimelineMinDuration" app:layout_constraintEnd_toEndOf="parent" style="?handsFreeTimelineRangeDurationStyle" />
+    <TextView android:id="@id/handsFreeTimelineCurrentDuration" app:layout_constraintBaseline_toBaselineOf="@id/handsFreeTimelineMinDuration" style="?handsFreeTimelineCurrentDurationStyle" />
+    <com.banuba.sdk.cameraui.ui.widget.VideoDurationTimeline android:id="@id/handsFreeTimeline" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/handsFreeTimelineMinDuration" style="?handsFreeTimelineStyle" />
+    <androidx.appcompat.widget.AppCompatButton android:id="@id/handsFreeRecordButton" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/handsFreeTimeline" app:layout_constraintVertical_bias="0.0" style="?handsFreeRecordButtonStyle" />
+    <View android:id="@id/snackbarAnchor" android:layout_width="fill_parent" android:layout_height="1.0dip" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

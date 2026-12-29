@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/separator" android:background="?colorSecondaryBackground" android:layout_width="0.0dip" android:layout_height="40.0dip" app:layout_constraintBottom_toTopOf="@id/label" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/ai_enable_warning" />
+    <View android:background="@drawable/bg_rounded_bottom" android:layout_width="0.0dip" android:layout_height="16.0dip" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="@id/separator" />
+    <View android:background="@drawable/bg_rounded_top" android:layout_width="0.0dip" android:layout_height="16.0dip" app:layout_constraintBottom_toBottomOf="@id/separator" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" />
+</merge>

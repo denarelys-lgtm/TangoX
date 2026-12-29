@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/popupContainer" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.cardview.widget.CardView android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/margin_4dp" app:cardCornerRadius="16.0dip" style="?popupStyle">
+        <LinearLayout android:orientation="vertical" android:id="@id/options_container" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:id="@id/title" android:paddingTop="@dimen/margin_12dp" android:paddingBottom="@dimen/margin_8dp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/mb_who_can_invite" android:paddingStart="@dimen/margin_16dp" android:paddingEnd="@dimen/margin_16dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="?popupHeaderStyle" />
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+</FrameLayout>

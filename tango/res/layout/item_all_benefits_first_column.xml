@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="?colorBackground" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:id="@id/tiersColumnTitle" android:background="@drawable/bg_table_item_with_bottom_end_stroke" android:paddingTop="@dimen/margin_20dp" android:paddingBottom="@dimen/margin_8dp" android:visibility="gone" android:layout_width="96.0dip" android:layout_height="48.0dip" android:text="@string/referrals_agency_tiers_tier" android:paddingStart="@dimen/margin_16dp" android:paddingEnd="@dimen/margin_8dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Paragraph5" />
+    <View android:id="@id/isCurrentLevelMarker" android:background="@drawable/bg_horizontal_line" android:layout_width="4.0dip" android:layout_height="0.0dip" android:layout_marginStart="4.0dip" android:elevation="1.0dip" android:layout_marginVertical="8.0dip" app:layout_constraintBottom_toBottomOf="@id/tierTitle" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="@id/tierTitle" />
+    <TextView android:id="@id/tierTitle" android:text="@string/referrals_v4_new_rookie" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/AllBenefits.BenefitsTable.TitleColumnItem" />
+</androidx.constraintlayout.widget.ConstraintLayout>

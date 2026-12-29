@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<me.tango.widget.shimmer.AppShimmerFrameLayout android:orientation="vertical" android:id="@id/shimmerFrameLayout" android:tag="layout/shimmer_streams_list_0" android:layout_width="fill_parent" android:layout_height="fill_parent" app:shimmer_auto_start="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:tag="binding_1" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <include layout="@layout/shimmer_streams_item" />
+        <include layout="@layout/shimmer_streams_item" />
+        <include layout="@layout/shimmer_streams_item" />
+        <include layout="@layout/shimmer_streams_item" />
+        <include layout="@layout/shimmer_streams_item" />
+        <include layout="@layout/shimmer_streams_item" />
+        <include layout="@layout/shimmer_streams_item" />
+        <include layout="@layout/shimmer_streams_item" />
+        <include layout="@layout/shimmer_streams_item" />
+    </LinearLayout>
+</me.tango.widget.shimmer.AppShimmerFrameLayout>

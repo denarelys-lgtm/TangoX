@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RadioButton android:textColor="@drawable/selector_radiobutton" android:gravity="start|center" android:padding="@dimen/margin_8dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:button="@drawable/tango_radiobutton_default_small" android:textDirection="locale" android:layout_marginEnd="@dimen/margin_12dp" app:useMaterialThemeColors="false" style="@style/Paragraph3"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />

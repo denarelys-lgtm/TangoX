@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@drawable/all_goals_completed_bg" android:clipChildren="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@drawable/all_goals_completed_center_flare" android:scaleType="center" android:contentDescription="@null" />
+    <ImageView android:layout_gravity="center|left|top" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/all_goals_completed_left_part" android:scaleType="centerCrop" android:contentDescription="@null" />
+    <ImageView android:layout_gravity="center|right|top" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/all_goals_completed_right_part" android:scaleType="centerCrop" android:contentDescription="@null" />
+    <TextView android:textAppearance="@style/Hero4" android:textColor="@color/color_global_white" android:gravity="center_horizontal" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/bc_challenges_all_goals_completed" android:shadowColor="@color/color_white_shader_24" android:shadowDx="0.0" android:shadowDy="0.0" android:shadowRadius="25.0" />
+</FrameLayout>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="start|center" android:orientation="horizontal" android:tag="layout/menu_item_ai_twin_creation_banner_0" android:background="?surface_tinted_ai_active" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingHorizontal="@dimen/margin_16dp" android:paddingVertical="@dimen/margin_12dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.facebook.drawee.view.SimpleDraweeView android:id="@id/aiTwinBannerIcon" android:tag="binding_1" android:layout_width="24.0dip" android:layout_height="24.0dip" android:importantForAccessibility="no" app:actualImageScaleType="fitCenter" app:placeholderImage="@drawable/ai_stroke" app:placeholderImageScaleType="fitCenter" />
+    <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="@dimen/margin_16dp">
+        <me.tango.profile_menu_settings.presentation.view.AiTwinShimmerTextView android:textAppearance="@style/Paragraph1" android:textColor="?colorPrimary" android:id="@id/aiTwinBannerTitle" android:tag="binding_2" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <TextView android:textAppearance="@style/Paragraph2" android:textColor="?colorPrimary" android:id="@id/aiTwinBannerSubtitle" android:tag="binding_3" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </LinearLayout>
+</LinearLayout>

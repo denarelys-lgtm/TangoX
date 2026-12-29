@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<me.tango.sale_after_sale.presentation.wheel.SectorView android:id="@id/sector" android:layout_width="fill_parent" android:layout_height="fill_parent" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:layout_gravity="center_horizontal" android:id="@id/img_jackpot" android:layout_width="79.0dip" android:layout_height="24.0dip" android:layout_marginTop="@dimen/margin_10dp" android:src="@drawable/jackpot_badge" android:contentDescription="@null" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_gravity="center_horizontal" android:id="@id/priceHolder" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margin_36dp">
+        <ImageView android:id="@id/img_coin" android:background="@drawable/ic_coin_16dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:contentDescription="@null" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/txt_label" app:layout_constraintTop_toTopOf="parent" />
+        <TextView android:id="@id/txt_label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/margin_4dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toEndOf="@id/img_coin" app:layout_constraintTop_toTopOf="parent" style="?wheelSectorValueTextStyle" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</me.tango.sale_after_sale.presentation.wheel.SectorView>

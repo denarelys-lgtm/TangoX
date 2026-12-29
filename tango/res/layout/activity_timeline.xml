@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:id="@id/rootView" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.fragment.app.FragmentContainerView android:id="@id/timelineFragmentContainer" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <androidx.fragment.app.FragmentContainerView android:id="@id/gift_drawer_container" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <me.tango.android.biganimation.view.BigAnimationView android:id="@id/big_animation" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

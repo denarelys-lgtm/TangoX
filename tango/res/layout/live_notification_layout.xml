@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:tag="base" android:background="@drawable/tango_notification_background" android:layout_width="fill_parent" android:layout_height="90.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/notification_header" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:layout_marginStart="20.0dip">
+        <ImageView android:id="@id/icon" android:layout_width="24.0dip" android:layout_height="24.0dip" android:contentDescription="@null" android:layout_marginEnd="3.0dip" />
+        <TextView android:textAppearance="@style/TextAppearance.Compat.Notification.Time" android:textColor="@color/color_global_white" android:id="@id/header_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:layout_marginStart="3.0dip" android:layout_marginEnd="3.0dip" />
+    </LinearLayout>
+    <ImageView android:layout_gravity="end|center|top" android:id="@id/right_icon" android:layout_width="112.0dip" android:layout_height="112.0dip" android:scaleType="fitXY" android:adjustViewBounds="true" android:alpha="0.6" android:translationX="@dimen/notification_lg_icon_translation_x" android:rotation="@integer/notification_lg_icon_rotation" android:importantForAccessibility="no" />
+    <LinearLayout android:layout_gravity="top" android:orientation="horizontal" android:id="@id/notification_main_column" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="40.0dip" android:layout_marginBottom="8.0dip" android:layout_marginStart="20.0dip" android:layout_marginEnd="16.0dip">
+        <ImageView android:id="@id/left_icon" android:layout_width="40.0dip" android:layout_height="40.0dip" />
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginStart="8.0dip">
+            <TextView android:textAppearance="@style/TextAppearance.Compat.Notification.Title" android:textStyle="bold" android:textColor="@color/color_global_white" android:ellipsize="marquee" android:id="@id/title" android:fadingEdge="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:textAlignment="viewStart" />
+            <TextView android:textColor="@color/color_global_white" android:ellipsize="marquee" android:id="@id/text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" style="@style/TextAppearance.Compat.Notification.Info" />
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

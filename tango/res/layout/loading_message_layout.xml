@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<me.tango.widget.shimmer.AppShimmerFrameLayout android:id="@id/shimmer_frame_layout" android:tag="layout/loading_message_layout_0" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" android:paddingHorizontal="@dimen/margin_8dp">
+        <View android:id="@id/message3" android:background="@drawable/bg_shimmer_item_rounded_16" android:layout_width="0.0dip" android:layout_height="40.0dip" android:layout_marginBottom="@dimen/margin_4dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintHorizontal_bias="0.0" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:layout_constraintWidth_percent="0.6" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</me.tango.widget.shimmer.AppShimmerFrameLayout>

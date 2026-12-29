@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:icon="@drawable/ic_menu_option_reply" android:id="@id/menuReply" android:title="@string/tc_notification_action_reply" android:iconTint="?colorPrimary" app:showAsAction="never" />
+    <item android:icon="@drawable/ic_menu_option_translate" android:id="@id/menuTranslate" android:title="@string/translate" android:iconTint="?colorPrimary" app:showAsAction="never" />
+    <item android:icon="@drawable/ic_menu_option_make_admin" android:id="@id/menuSetAdmin" android:title="@string/make_admin" android:iconTint="?colorPrimary" app:showAsAction="never" />
+    <item android:icon="@drawable/ic_menu_option_mute" android:id="@id/menuMute" android:title="@string/admin_option_mute" android:iconTint="?colorPrimary" app:showAsAction="never" />
+    <item android:icon="@drawable/ic_menu_option_kick" android:id="@id/menuKickOut" android:title="@string/kick_user" android:iconTint="?colorPrimary" app:showAsAction="never" />
+    <item android:icon="@drawable/ic_option_report_24" android:id="@id/menuReport" android:title="@string/profile_report_content" android:iconTint="?colorPrimary" app:showAsAction="never" />
+    <item android:icon="@drawable/ic_menu_option_block" android:id="@id/menuBlock" android:title="@string/block_user" android:iconTint="?colorPrimary" app:showAsAction="never" />
+</menu>

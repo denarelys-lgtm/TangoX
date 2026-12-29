@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/draftItemParent" style="?draftItemParentStyle"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.banuba.sdk.core.ui.widget.RoundedImageView android:id="@id/draftItemThumbnailImage" android:contentDescription="@null" app:layout_constraintDimensionRatio="H,1:1" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="?draftItemThumbnailStyle" />
+    <androidx.appcompat.widget.AppCompatImageView android:id="@id/draftOptionsButton" app:layout_constraintEnd_toEndOf="@id/draftItemThumbnailImage" app:layout_constraintTop_toTopOf="@id/draftItemThumbnailImage" style="?draftItemOptionsButtonStyle" />
+    <TextView android:id="@id/draftNameText" app:layout_constraintBottom_toTopOf="@id/draftDurationText" app:layout_constraintStart_toStartOf="@id/draftItemThumbnailImage" style="?draftItemNameStyle" />
+    <TextView android:id="@id/draftDurationText" app:layout_constraintBottom_toBottomOf="@id/draftItemThumbnailImage" app:layout_constraintStart_toStartOf="@id/draftItemThumbnailImage" style="?draftItemDurationStyle" />
+</androidx.constraintlayout.widget.ConstraintLayout>

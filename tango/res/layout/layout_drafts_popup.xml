@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingHorizontal="24.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:orientation="vertical" style="?draftOptionsPopupStyle">
+        <TextView android:id="@id/draftOptionsEditButton" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="?draftOptionsEditButtonStyle" />
+        <TextView android:id="@id/draftOptionsDeleteButton" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/draftOptionsEditButton" style="?draftOptionsDeleteButtonStyle" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</FrameLayout>

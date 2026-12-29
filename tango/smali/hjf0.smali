@@ -1,0 +1,62 @@
+.class public final synthetic Lhjf0;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Landroidx/camera/core/impl/utils/futures/AsyncFunction;
+
+
+# instance fields
+.field public final synthetic a:I
+
+.field public final synthetic b:Lncr;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lncr;I)V
+    .locals 0
+
+    iput p2, p0, Lhjf0;->a:I
+
+    iput-object p1, p0, Lhjf0;->b:Lncr;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final apply(Ljava/lang/Object;)Lncr;
+    .locals 1
+
+    iget v0, p0, Lhjf0;->a:I
+
+    iget-object p0, p0, Lhjf0;->b:Lncr;
+
+    packed-switch v0, :pswitch_data_0
+
+    check-cast p1, Ljava/lang/Void;
+
+    invoke-static {p0, p1}, Landroidx/camera/core/streamsharing/VirtualCameraControl;->b(Lncr;Ljava/lang/Void;)Lncr;
+
+    move-result-object p0
+
+    return-object p0
+
+    :pswitch_0
+    check-cast p1, Landroidx/camera/core/imagecapture/CameraCapturePipeline;
+
+    invoke-static {p0, p1}, Landroidx/camera/core/streamsharing/VirtualCameraControl;->c(Lncr;Landroidx/camera/core/imagecapture/CameraCapturePipeline;)Lncr;
+
+    move-result-object p0
+
+    return-object p0
+
+    nop
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method

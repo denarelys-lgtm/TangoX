@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/item_family_page_section_no_members_0" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textAppearance="@style/Headline6" android:textColor="?colorPrimary" android:gravity="start|center" android:id="@id/text_view_section_title" android:layout_width="fill_parent" android:layout_height="@dimen/item_family_members_section_title_height" android:text="@string/top_earners" android:paddingHorizontal="@dimen/item_family_members_section_title_padding_horizontal" />
+    <TextView android:textAppearance="@style/Paragraph4" android:textColor="?colorSecondary" android:gravity="center_horizontal" android:id="@id/text_view_no_accepted_invitations" android:tag="binding_1" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/item_family_members_section_empty_space_height" />
+</LinearLayout>

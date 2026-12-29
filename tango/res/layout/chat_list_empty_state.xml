@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:tag="layout/chat_list_empty_state_0" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <me.tango.widget.empty.EmptyView android:layout_gravity="top" android:tag="binding_1" android:paddingTop="@dimen/bottom_navigation_bar_height" android:paddingBottom="@dimen/bottom_navigation_bar_height" android:layout_width="fill_parent" android:layout_height="wrap_content" app:description="@string/chat_write_someone_to_start_conversation" app:icon="@drawable/ic_wave_64" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:secondaryActionText="@string/chat_list_empty_state_button" app:title="@string/chat_no_messages_here_yet" />
+</FrameLayout>

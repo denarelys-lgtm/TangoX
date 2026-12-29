@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ScrollView android:id="@id/scrollView" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/criteria_table" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <View android:id="@id/first_column_shadow" android:background="@drawable/bg_table_first_column_shadow" android:layout_width="12.0dip" android:layout_height="0.0dip" android:elevation="2.0dip" app:layout_constraintBottom_toBottomOf="@id/titles_column" app:layout_constraintStart_toEndOf="@id/titles_column" app:layout_constraintTop_toTopOf="parent" />
+            <LinearLayout android:orientation="vertical" android:id="@id/titles_column" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+                <TextView android:id="@id/title" android:background="@drawable/bg_table_item_with_bottom_end_stroke" android:paddingTop="@dimen/margin_20dp" android:paddingBottom="@dimen/margin_8dp" android:layout_width="96.0dip" android:layout_height="48.0dip" android:text="@string/referrals_agency_tiers_tier" android:paddingStart="@dimen/margin_16dp" android:paddingEnd="@dimen/margin_8dp" style="@style/Paragraph5" />
+                <TextView android:text="@string/referrals_v4_new_rookie" style="@style/Tiers.CriteriaTable.TitleColumnItem" />
+                <TextView android:background="@drawable/bg_table_item_with_end_stroke_secondary" android:text="@string/referrals_v4_new_bronze" style="@style/Tiers.CriteriaTable.TitleColumnItem" />
+                <TextView android:text="@string/referrals_v4_new_silver" style="@style/Tiers.CriteriaTable.TitleColumnItem" />
+                <TextView android:background="@drawable/bg_table_item_with_end_stroke_secondary" android:text="@string/referrals_v4_new_gold" style="@style/Tiers.CriteriaTable.TitleColumnItem" />
+                <TextView android:text="@string/referrals_v4_new_elite" style="@style/Tiers.CriteriaTable.TitleColumnItem" />
+                <TextView android:background="@drawable/bg_table_item_with_end_stroke_secondary" android:text="@string/referrals_v4_new_royal" style="@style/Tiers.CriteriaTable.TitleColumnItem" />
+            </LinearLayout>
+            <androidx.recyclerview.widget.RecyclerView android:orientation="horizontal" android:id="@id/content_recycler_view" android:layout_width="0.0dip" android:layout_height="wrap_content" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" app:layout_constraintBottom_toBottomOf="@id/titles_column" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toEndOf="@id/titles_column" app:layout_constraintTop_toTopOf="parent" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </ScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>

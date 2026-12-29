@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/gifters_battle_root" android:tag="layout/gifters_battle_fragment_0" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:layout_width="fill_parent" android:layout_height="@dimen/racing_game_view_height">
+        <me.tango.gifters_battle.presentation.view.RacingBattleView android:id="@id/carRacingBattleView" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <TextView android:id="@id/streamerStartLabelView" android:tag="binding_1" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/streamer_start_label_top_margin" android:layout_marginBottom="@dimen/margin_16dp" android:text="@string/racing_ask_to_join" style="@style/StartBattleLabel" />
+        <TextView android:textColor="@color/color_global_white" android:layout_gravity="bottom|center|right" android:id="@id/battleTimerView" android:paddingTop="@dimen/margin_2dp" android:paddingBottom="@dimen/margin_2dp" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margin_6dp" android:layout_marginBottom="@dimen/margin_6dp" android:singleLine="true" android:includeFontPadding="false" android:shadowColor="@color/color_black_shader_48" android:shadowRadius="6.0" android:layout_marginEnd="@dimen/margin_6dp" android:paddingHorizontal="@dimen/margin_6dp" style="@style/Headline6" />
+    </FrameLayout>
+</FrameLayout>

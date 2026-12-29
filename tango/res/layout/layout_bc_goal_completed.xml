@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView android:layout_gravity="center" android:id="@id/goalsCompletedLabel" android:background="@drawable/bc_goal_completed_bg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/bc_challenges_goal_completed_text" android:rotation="-4.0" style="@style/GoalCompletedAnimatedLabel"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

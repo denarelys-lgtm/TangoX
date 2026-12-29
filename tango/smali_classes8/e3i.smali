@@ -1,0 +1,70 @@
+.class public final synthetic Le3i;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function0;
+
+
+# instance fields
+.field public final synthetic a:I
+
+.field public final synthetic b:Lme/tango/widget/error/ErrorView;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lme/tango/widget/error/ErrorView;I)V
+    .locals 0
+
+    iput p2, p0, Le3i;->a:I
+
+    iput-object p1, p0, Le3i;->b:Lme/tango/widget/error/ErrorView;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke()Ljava/lang/Object;
+    .locals 1
+
+    iget v0, p0, Le3i;->a:I
+
+    iget-object p0, p0, Le3i;->b:Lme/tango/widget/error/ErrorView;
+
+    packed-switch v0, :pswitch_data_0
+
+    sget v0, Lme/tango/widget/error/ErrorView;->e:I
+
+    const v0, 0x7f0b06e7
+
+    invoke-virtual {p0, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object p0
+
+    check-cast p0, Landroid/widget/Button;
+
+    return-object p0
+
+    :pswitch_0
+    sget v0, Lme/tango/widget/error/ErrorView;->e:I
+
+    const v0, 0x7f0b06ed
+
+    invoke-virtual {p0, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object p0
+
+    check-cast p0, Landroid/widget/TextView;
+
+    return-object p0
+
+    nop
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method

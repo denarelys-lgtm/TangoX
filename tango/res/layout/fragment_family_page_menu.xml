@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_gravity="bottom" android:orientation="vertical" android:tag="layout/fragment_family_page_menu_0" android:background="@drawable/bottom_sheet_background_daynight_with_line" android:paddingTop="@dimen/fragment_family_page_menu_padding_top" android:paddingBottom="@dimen/fragment_family_page_menu_padding_bottom" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:id="@id/text_view_edit_family" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/edit_family" app:drawableStartCompat="@drawable/ic_pencil_edit_32dp" style="@style/FamilyPageMenuItem" />
+    <TextView android:id="@id/text_view_members" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/members" app:drawableStartCompat="@drawable/ic_users_32" style="@style/FamilyPageMenuItem" />
+    <TextView android:id="@id/text_view_administrators" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/admins" app:drawableStartCompat="@drawable/ic_profile_menu_secure" style="@style/FamilyPageMenuItem" />
+    <TextView android:id="@id/text_view_leave_family" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/leave_family" app:drawableStartCompat="@drawable/ic_logout" style="@style/FamilyPageMenuItem" />
+    <TextView android:id="@id/text_view_report_family" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/report_family" app:drawableStartCompat="@drawable/ic_option_report" style="@style/FamilyPageMenuItem" />
+</LinearLayout>

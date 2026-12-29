@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<me.tango.bc_challenges.presentation.views.BcGoalItemLayout android:id="@id/goal_layout" android:tag="layout/item_bc_goal_0" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />

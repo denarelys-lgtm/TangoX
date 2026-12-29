@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <me.tango.widget.TranslucentRecyclerView android:id="@id/gifts_on_player_panel_screen" android:paddingTop="@dimen/gifts_on_screen_padding_top" android:visibility="gone" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="@dimen/gifts_on_screen_height" app:fadeLength="16.0dip" app:fadeSide="left_right" app:layout_constraintBottom_toTopOf="@id/chat_button_grid" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <ImageButton android:id="@id/chat_button_grid" android:layout_width="56.0dip" android:layout_height="56.0dip" android:layout_marginTop="8.0dip" android:contentDescription="@null" android:layout_marginStart="8.0dip" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/gifts_on_player_panel_screen" app:srcCompat="@drawable/ic_chat_32_fill_no" style="@style/CircleGlobalShaderButton" />
+</androidx.constraintlayout.widget.ConstraintLayout>

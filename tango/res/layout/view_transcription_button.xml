@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:tag="layout/view_transcription_button_0" android:layout_width="22.0dip" android:layout_height="22.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/button" android:background="@drawable/bg_rounded_white_8dp" android:padding="2.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent" android:foreground="@drawable/bg_transcription_ripple" app:tint="@color/color_global_white" />
+    <ProgressBar android:id="@id/progress" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

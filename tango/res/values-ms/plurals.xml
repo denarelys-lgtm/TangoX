@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="account_temporary_expiration_days">
+        <item quantity="other">"Penggantungan anda akan dibatalkan 
+ dalam %d hari"</item>
+    </plurals>
+    <plurals name="add_media_packs_plural">
+        <item quantity="other">Tambah %1$d Pek Kandungan</item>
+    </plurals>
+    <plurals name="attach_media_button_text">
+        <item quantity="other">Lampirkan %1$d fail</item>
+    </plurals>
+    <plurals name="bc_challenges_goal_diamonds_plural">
+        <item quantity="other">%d diamond</item>
+    </plurals>
+    <plurals name="bc_challenges_goal_followers_plural">
+        <item quantity="other">%d pengikut</item>
+    </plurals>
+    <plurals name="bc_challenges_goal_viewers_plural">
+        <item quantity="other">%d penonton</item>
+    </plurals>
+    <plurals name="bell_notifications_new_followers">
+        <item quantity="other">%s Pengikut</item>
+    </plurals>
+    <plurals name="bell_notifications_new_gifts_in_posts">
+        <item quantity="other">%s Hadiah dalam Siaran</item>
+    </plurals>
+    <plurals name="bell_notifications_new_subscribers">
+        <item quantity="other">%s Pelanggan</item>
+    </plurals>
+    <plurals name="blocked_countries_hint_toast">
+        <item quantity="other">Anda boleh memilih sehingga %1$d negara</item>
+    </plurals>
+    <plurals name="blocked_countries_success_days_toast">
+        <item quantity="other">Negara tersembunyi dikemas kini. Anda boleh mengubah ini lagi dalam tempoh %1$d hari.</item>
+    </plurals>
+    <plurals name="blocked_countries_success_hours_toast">
+        <item quantity="other">Negara tersembunyi dikemas kini. Anda boleh mengubah ini lagi dalam tempoh %1$d jam.</item>
+    </plurals>
+    <plurals name="chat_cues_photo_count_label">
+        <item quantity="other">%s GAMBAR</item>
+    </plurals>
+    <plurals name="chat_cues_video_count_label">
+        <item quantity="other">%s VIDEO</item>
+    </plurals>
+    <plurals name="comment_count">
+        <item quantity="other">%s Ulasan</item>
+    </plurals>
+    <plurals name="content_pack_image">
+        <item quantity="other">%d GAMBAR</item>
+    </plurals>
+    <plurals name="content_pack_select_all_max_reached_toast_plural">
+        <item quantity="other">You can select up to %1$d Content Pack</item>
+    </plurals>
+    <plurals name="content_pack_video">
+        <item quantity="other">%d VIDEO</item>
+    </plurals>
+    <plurals name="creator_statistics_thumbnail_pic_count">
+        <item quantity="other">%1$d gambar</item>
+    </plurals>
+    <plurals name="creator_statistics_thumbnail_videos_count">
+        <item quantity="other">%1$d video</item>
+    </plurals>
+    <plurals name="custom_gifts_confirm_video_subtitle">
+        <item quantity="other">"Video anda melebihi had panjang.
+Hanya %s saat yang pertama akan digunakan."</item>
+    </plurals>
+    <plurals name="custom_gifts_guidelines_info_duration_limit">
+        <item quantity="other">Hadiah boleh bertempoh hingga &lt;b>%s saat&lt;/b></item>
+    </plurals>
+    <plurals name="custom_gifts_guidelines_info_monthly_limit">
+        <item quantity="other">&lt;b>%1$s/%2$s&lt;/b> hadiah bulanan yang berbaki</item>
+    </plurals>
+    <plurals name="dating_invite_dater_coupons_title">
+        <item quantity="other">Syiling dijamin dalam %1$d minit pertama!</item>
+    </plurals>
+    <plurals name="duration_days_plural">
+        <item quantity="other">%d hari</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="other">%d jam</item>
+    </plurals>
+    <plurals name="duration_hours_plural">
+        <item quantity="other">%d jam</item>
+    </plurals>
+    <plurals name="duration_minutes">
+        <item quantity="other">%d minit</item>
+    </plurals>
+    <plurals name="duration_minutes_plural">
+        <item quantity="other">%d minit</item>
+    </plurals>
+    <plurals name="duration_seconds_plural">
+        <item quantity="other">%d saat</item>
+    </plurals>
+    <plurals name="err_gallery_limit_selected">
+        <item quantity="other">Anda hanya boleh memilih %1$d fail sahaja</item>
+    </plurals>
+    <plurals name="exo_controls_fastforward_by_amount_description">
+        <item quantity="other">Mundar laju %d saat</item>
+        <item quantity="one">Mundar laju %d saat</item>
+    </plurals>
+    <plurals name="exo_controls_rewind_by_amount_description">
+        <item quantity="other">Mandir %d saat</item>
+        <item quantity="one">Mandir %d saat</item>
+    </plurals>
+    <plurals name="followed_by_your_friends">
+        <item quantity="other">Diikuti oleh %d rakan anda</item>
+    </plurals>
+    <plurals name="follower_title">
+        <item quantity="other">Pengikut</item>
+    </plurals>
+    <plurals name="following_title">
+        <item quantity="other">Mengikuti</item>
+    </plurals>
+    <plurals name="gallery_choose_at_least">
+        <item quantity="other">Select at least %1$d file</item>
+    </plurals>
+    <plurals name="hm_archived_moments_count">
+        <item quantity="other">Anda mempunyai %1$s Moments lagi dalam Arkib</item>
+    </plurals>
+    <plurals name="invite_and_earn_gifters_share_subtitle">
+        <item quantity="other">Dapatkan %1$d%% dalam bentuk Berlian daripada perbelanjaan Pemberi Hadiah baharu yang anda jemput ke Tango selama %2$d bulan.</item>
+    </plurals>
+    <plurals name="invite_and_earn_pitch">
+        <item quantity="other">Jemput Pemberi Hadiah dan jana %1$d%% Berlian daripada perbelanjaan mereka selama %2$d bulan.</item>
+    </plurals>
+    <plurals name="language_preferences_minimum_limit">
+        <item quantity="other">Min. %d Bahasa</item>
+    </plurals>
+    <plurals name="like_count">
+        <item quantity="other">%s Suka</item>
+    </plurals>
+    <plurals name="max_media_size_label_plural">
+        <item quantity="other">Pilih Maksimum %d Fail</item>
+    </plurals>
+    <plurals name="max_pinned_chat_count_message_plural">
+        <item quantity="other">Anda boleh menyematkan hingga %d sembang</item>
+    </plurals>
+    <plurals name="members_label_plural">
+        <item quantity="other">%s Ahli</item>
+    </plurals>
+    <plurals name="months_ago">
+        <item quantity="other">%1$d Bulan</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d pemberitahuan baharu</item>
+        <item quantity="one">%d pemberitahuan baharu</item>
+    </plurals>
+    <plurals name="nickname_limitation_cooldown_days">
+        <item quantity="other">Anda boleh mengubah nama panggilan anda lagi dalam masa %1$d hari</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_to_join">
+        <item quantity="other">untuk menyertai 1:1 · %s Syiling</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_to_start">
+        <item quantity="other">untuk memulakan 1:1 · %s Syiling</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_waiting">
+        <item quantity="other">Menunggu · %s Syiling</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_waiting_for_creator">
+        <item quantity="other">menunggu Pencipta · %s Syiling</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_waiting_for_gifter">
+        <item quantity="other">menunggu Pemberi Hadiah · %s Syiling</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_your_move">
+        <item quantity="other">Giliran anda! · %s Syiling</item>
+    </plurals>
+    <plurals name="referrals_invite_creators_subtitle">
+        <item quantity="other">Dapatkan %1$d%%💎 bagi pengeluaran oleh Pencipta yang Disyorkan untuk %2$d bulan.</item>
+    </plurals>
+    <plurals name="referrals_invite_supporters_subtitle">
+        <item quantity="other">Dapatkan %1$d%%💎 Pembelian oleh Penyokong yang Disyorkan untuk %2$d bulan.</item>
+    </plurals>
+    <plurals name="referrals_v5_new_plural">
+        <item quantity="other">%d BAHARU</item>
+    </plurals>
+    <plurals name="select_countries_plural">
+        <item quantity="other">Pilih sekurang-kurangnya %1$d negara</item>
+    </plurals>
+    <plurals name="send_n_messages_plural">
+        <item quantity="other">Hantar %d Mesej</item>
+    </plurals>
+    <plurals name="social_games_lucky_tickets_winners">
+        <item quantity="other">%1$d pemenang akan diumumkan dalam %2$d hari</item>
+    </plurals>
+    <plurals name="start_premium_exclusive_fans">
+        <item quantity="other">"+%1$d Peminat Ekslusif
++%1$d Peminat Ekslusif"</item>
+    </plurals>
+    <plurals name="start_premium_invite_limitation">
+        <item quantity="other">Anda boleh menjemput sehingga %1$d orang ke Premium</item>
+    </plurals>
+    <plurals name="tc_message_select_actionbar_title_selected">
+        <item quantity="other">%d dipilih</item>
+    </plurals>
+    <plurals name="vip_lounge_x_crowns_required_message">
+        <item quantity="other">%1$d Mahkota diperlukan</item>
+    </plurals>
+    <plurals name="vip_store_item_subtitle_time_left">
+        <item quantity="other">%1$dh yang tinggal</item>
+    </plurals>
+    <plurals name="vip_store_purchase_plan_duration">
+        <item quantity="other">%d hari</item>
+    </plurals>
+    <plurals name="wheel_sticker_maximum_actions">
+        <item quantity="other">Maksimum %d tindakan</item>
+    </plurals>
+    <plurals name="wheel_sticker_minimum_actions">
+        <item quantity="other">Maksimum %d tindakan</item>
+    </plurals>
+</resources>

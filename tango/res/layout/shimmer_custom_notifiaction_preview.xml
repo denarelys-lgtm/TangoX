@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:layout_gravity="start|center|top" android:background="@drawable/bg_shimmer_item_inversed" android:layout_width="fill_parent" android:layout_height="12.0dip" />
+    <View android:layout_gravity="start|bottom|center" android:background="@drawable/bg_shimmer_item_inversed" android:layout_width="112.0dip" android:layout_height="34.0dip" />
+</FrameLayout>

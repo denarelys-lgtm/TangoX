@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:tag="layout/create_group_item_0" android:background="?selectableItemBackground" android:layout_width="fill_parent" android:layout_height="64.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatImageView android:gravity="center_vertical" android:id="@id/ivInvite" android:layout_width="32.0dip" android:layout_height="32.0dip" android:src="@drawable/users_group_stroke" android:layout_marginStart="24.0dip" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:tint="@color/color_tango" />
+    <TextView android:textColor="@color/color_tango" android:ellipsize="marquee" android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/new_group" android:layout_marginStart="24.0dip" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toEndOf="@id/ivInvite" app:layout_constraintTop_toTopOf="parent" style="@style/Paragraph1" />
+</androidx.constraintlayout.widget.ConstraintLayout>

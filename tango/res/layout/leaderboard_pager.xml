@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:tag="layout/leaderboard_pager_0" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.appbar.AppBarLayout android:id="@id/app_bar" android:tag="binding_1" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.google.android.material.appbar.CollapsingToolbarLayout android:id="@id/toolbar_layout" android:layout_width="fill_parent" android:layout_height="fill_parent" app:layout_scrollFlags="scroll" app:toolbarId="@id/staticControls" style="@style/Widget.Tango.ToolBar.EmptyNoInset.DayNight">
+            <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/actionsContainer" android:tag="binding_2" android:layout_width="fill_parent" android:layout_height="@dimen/leaderboard_actions_container_height" android:layout_marginStart="@dimen/margin_16dp" android:layout_marginEnd="@dimen/margin_16dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+                <include layout="@layout/filter_layout" />
+                <include layout="@layout/family_type_filter_layout" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </com.google.android.material.appbar.CollapsingToolbarLayout>
+    </com.google.android.material.appbar.AppBarLayout>
+    <me.tango.widget.util.NestedScrollableHost android:layout_width="fill_parent" android:layout_height="fill_parent" app:layout_behavior="@string/appbar_scrolling_view_behavior">
+        <androidx.viewpager2.widget.ViewPager2 android:id="@id/leaderboardPager" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </me.tango.widget.util.NestedScrollableHost>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

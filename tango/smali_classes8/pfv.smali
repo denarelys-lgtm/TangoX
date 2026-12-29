@@ -1,0 +1,134 @@
+.class public final Lpfv;
+.super Lr1p;
+.source "SourceFile"
+
+# interfaces
+.implements Lj670;
+
+
+# instance fields
+.field public final b:Ljava/util/function/Consumer;
+
+.field public final c:Ljava/util/function/Consumer;
+
+.field public final d:Ljava/util/function/LongConsumer;
+
+.field public final e:Ljava/lang/Runnable;
+
+
+# direct methods
+.method public constructor <init>(Lscv;Ljava/util/function/Consumer;Ljava/util/function/Consumer;Ljava/util/function/LongConsumer;Ljava/lang/Runnable;)V
+    .locals 0
+
+    invoke-direct {p0, p1}, Lr1p;-><init>(Lscv;)V
+
+    iput-object p2, p0, Lpfv;->b:Ljava/util/function/Consumer;
+
+    iput-object p3, p0, Lpfv;->c:Ljava/util/function/Consumer;
+
+    iput-object p4, p0, Lpfv;->d:Ljava/util/function/LongConsumer;
+
+    iput-object p5, p0, Lpfv;->e:Ljava/lang/Runnable;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final J()Ljava/lang/Runnable;
+    .locals 0
+
+    const/4 p0, 0x0
+
+    return-object p0
+.end method
+
+.method public final N()Ljava/util/function/Consumer;
+    .locals 0
+
+    iget-object p0, p0, Lpfv;->c:Ljava/util/function/Consumer;
+
+    return-object p0
+.end method
+
+.method public final W0()Ljava/lang/Runnable;
+    .locals 0
+
+    iget-object p0, p0, Lpfv;->e:Ljava/lang/Runnable;
+
+    return-object p0
+.end method
+
+.method public final e(Ls5a;)Ls5a;
+    .locals 1
+
+    instance-of v0, p1, Lxal;
+
+    if-eqz v0, :cond_0
+
+    new-instance v0, Lo5k;
+
+    check-cast p1, Lxal;
+
+    invoke-direct {v0, p1, p0}, Lo5k;-><init>(Lxal;Lj670;)V
+
+    return-object v0
+
+    :cond_0
+    new-instance v0, Lm5k;
+
+    invoke-direct {v0, p1, p0}, Lm5k;-><init>(Ls5a;Lj670;)V
+
+    return-object v0
+.end method
+
+.method public final i0()Ljava/util/function/Consumer;
+    .locals 0
+
+    iget-object p0, p0, Lpfv;->b:Ljava/util/function/Consumer;
+
+    return-object p0
+.end method
+
+.method public final l0()Ljava/util/function/Consumer;
+    .locals 0
+
+    const/4 p0, 0x0
+
+    return-object p0
+.end method
+
+.method public final o0()Ljava/util/function/LongConsumer;
+    .locals 0
+
+    iget-object p0, p0, Lpfv;->d:Ljava/util/function/LongConsumer;
+
+    return-object p0
+.end method
+
+.method public final scanUnsafe(Lqk50;)Ljava/lang/Object;
+    .locals 1
+
+    sget-object v0, Lqk50;->r:Lqk50;
+
+    if-ne p1, v0, :cond_0
+
+    sget-object p0, Lpk50;->c:Lpk50;
+
+    return-object p0
+
+    :cond_0
+    invoke-super {p0, p1}, Lofv;->scanUnsafe(Lqk50;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public final y0()Ljava/lang/Runnable;
+    .locals 0
+
+    const/4 p0, 0x0
+
+    return-object p0
+.end method

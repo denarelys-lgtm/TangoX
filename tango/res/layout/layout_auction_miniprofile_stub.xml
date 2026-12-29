@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/auctionGroup" android:tag="layout/layout_auction_miniprofile_stub_0" android:paddingTop="@dimen/margin_8dp" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.viewpager2.widget.ViewPager2 android:id="@id/auctionCardsView" android:layout_width="fill_parent" android:layout_height="@dimen/nft_card_info_collection_item_height" android:layout_marginTop="@dimen/margin_16dp" />
+    <com.google.android.material.button.MaterialButton android:id="@id/openFullAuction" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/auction_link" app:icon="@drawable/ic_chev_right" app:iconGravity="end" app:iconSize="@dimen/margin_24dp" app:iconTint="@color/tango_button_text" style="@style/LargeButton.Secondary" />
+</LinearLayout>

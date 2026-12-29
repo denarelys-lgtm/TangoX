@@ -1,0 +1,61 @@
+.class public final Lf0f;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# static fields
+.field public static final e:Lwqs;
+
+
+# instance fields
+.field public final a:Lkpq;
+
+.field public final b:Lkpq;
+
+.field public final c:Lkpq;
+
+.field public final d:Lkotlin/Lazy;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 3
+
+    new-instance v0, Lwqs;
+
+    sget-object v1, Lg5b0;->l:Lg5b0;
+
+    const-string v2, "DefaultObserveAllStarsBadgeUpdatesUseCase"
+
+    invoke-direct {v0, v1, v2}, Lwqs;-><init>(Lg5b0;Ljava/lang/String;)V
+
+    sput-object v0, Lf0f;->e:Lwqs;
+
+    return-void
+.end method
+
+.method public constructor <init>(Lkpq;Lkpq;Lkpq;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lf0f;->a:Lkpq;
+
+    iput-object p2, p0, Lf0f;->b:Lkpq;
+
+    iput-object p3, p0, Lf0f;->c:Lkpq;
+
+    new-instance p1, Lqhd;
+
+    const/16 p2, 0x1c
+
+    invoke-direct {p1, p0, p2}, Lqhd;-><init>(Ljava/lang/Object;I)V
+
+    invoke-static {p1}, Lkotlin/LazyKt;->lazy(Lkotlin/jvm/functions/Function0;)Lkotlin/Lazy;
+
+    move-result-object p1
+
+    iput-object p1, p0, Lf0f;->d:Lkotlin/Lazy;
+
+    return-void
+.end method

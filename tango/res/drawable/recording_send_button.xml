@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:height="@dimen/chat_send_button_size" android:width="@dimen/chat_send_button_size" android:drawable="@drawable/tango_gradient_oval" />
+    <item android:drawable="@drawable/ic_plane_24_fill_yes" android:left="@dimen/margin_8dp" android:top="@dimen/margin_8dp" android:right="@dimen/margin_8dp" android:bottom="@dimen/margin_8dp" />
+</layer-list>

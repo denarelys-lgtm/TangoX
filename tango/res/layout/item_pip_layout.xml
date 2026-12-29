@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/pipLayoutSettingParent" style="?pipLayoutItemParentStyle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.banuba.sdk.core.ui.widget.BorderedImageView android:id="@id/pipLayoutSettingImage" style="?pipLayoutItemImageStyle" />
+    <TextView android:id="@id/pipLayoutSettingDescription" style="?pipLayoutItemTextStyle" />
+</LinearLayout>

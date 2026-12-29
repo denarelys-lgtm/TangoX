@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView android:textColor="?colorPrimary" android:gravity="center_vertical" android:id="@id/feed_more_text_view" android:tag="layout/item_feed_more_0" android:background="?selectableItemBackground" android:layout_width="fill_parent" android:layout_height="64.0dip" android:maxLines="1" android:drawablePadding="@dimen/margin_16dp" android:paddingStart="?padding_horizontal_sections" android:paddingEnd="?padding_horizontal_sections" android:paddingVertical="8.0dip" app:drawableTint="?colorPrimary" style="@style/paragraph_body_l"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />

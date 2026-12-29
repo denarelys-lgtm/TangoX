@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<me.tango.widget.empty.EmptyView android:tag="layout/chat_request_inbox_error_state_0" android:layout_width="fill_parent" android:layout_height="wrap_content" app:description="@string/no_connection_error_text" app:icon="@drawable/ic_empty_state_connection_64" app:secondaryActionText="@string/retry" app:title="@string/something_went_wrong"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />

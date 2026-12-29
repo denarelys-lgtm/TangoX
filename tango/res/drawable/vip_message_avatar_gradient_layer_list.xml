@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@id/backgroundAvatarGradient" android:drawable="@drawable/vip_avatar_animation_fg" />
+    <item android:id="@id/foregroundAvatarGradient" android:drawable="@drawable/vip_avatar_animation_bg" />
+</layer-list>

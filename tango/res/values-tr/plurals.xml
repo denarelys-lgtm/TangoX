@@ -1,0 +1,311 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="account_temporary_expiration_days">
+        <item quantity="other">"Hesabının askıya alınma durumu 
+ %d gün içinde kaldırılacak"</item>
+        <item quantity="one">"Hesabının askıya alınma durumu 
+ 1 gün içinde kaldırılacak"</item>
+    </plurals>
+    <plurals name="add_media_packs_plural">
+        <item quantity="other">%1$d İçerik Paketi ekle</item>
+        <item quantity="one">%1$d İçerik Paketi ekle</item>
+    </plurals>
+    <plurals name="attach_media_button_text">
+        <item quantity="other">%1$d dosya ekle</item>
+        <item quantity="one">%1$d dosya ekle</item>
+    </plurals>
+    <plurals name="bc_challenges_goal_diamonds_plural">
+        <item quantity="other">%d elmas</item>
+        <item quantity="one">%d elmas</item>
+    </plurals>
+    <plurals name="bc_challenges_goal_followers_plural">
+        <item quantity="other">%d takipçi</item>
+        <item quantity="one">%d takipçi</item>
+    </plurals>
+    <plurals name="bc_challenges_goal_viewers_plural">
+        <item quantity="other">%d izleyici</item>
+        <item quantity="one">%d izleyici</item>
+    </plurals>
+    <plurals name="bell_notifications_new_followers">
+        <item quantity="other">%s Takipçi</item>
+        <item quantity="one">%s Takipçi</item>
+    </plurals>
+    <plurals name="bell_notifications_new_gifts_in_posts">
+        <item quantity="other">%s Gönderi Hediyesi</item>
+        <item quantity="one">%s Gönderi Hediyesi</item>
+    </plurals>
+    <plurals name="bell_notifications_new_subscribers">
+        <item quantity="other">%s Abone</item>
+        <item quantity="one">%s Abone</item>
+    </plurals>
+    <plurals name="blocked_countries_cooldown_hours">
+        <item quantity="other">%d saat</item>
+        <item quantity="one">%d saat</item>
+    </plurals>
+    <plurals name="blocked_countries_cooldown_minutes">
+        <item quantity="other">%d dakika</item>
+        <item quantity="one">%d dakika</item>
+    </plurals>
+    <plurals name="blocked_countries_hint_toast">
+        <item quantity="other">En fazla %1$d ülke seçebilirsin</item>
+        <item quantity="one">En fazla %1$d ülke seçebilirsin</item>
+    </plurals>
+    <plurals name="blocked_countries_success_days_toast">
+        <item quantity="other">Gizli ülkeler güncellendi. Bunu %1$d gün sonra tekrar değiştirebilirsin.</item>
+        <item quantity="one">Gizli ülkeler güncellendi. Bunu %1$d gün sonra tekrar değiştirebilirsin.</item>
+    </plurals>
+    <plurals name="blocked_countries_success_hours_toast">
+        <item quantity="other">Gizli ülkeler güncellendi. Bunu %1$d saat sonra tekrar değiştirebilirsin.</item>
+        <item quantity="one">Gizli ülkeler güncellendi. Bunu %1$d saat sonra tekrar değiştirebilirsin.</item>
+    </plurals>
+    <plurals name="chat_cues_photo_count_label">
+        <item quantity="other">%s RESİM</item>
+        <item quantity="one">%s RESİM</item>
+    </plurals>
+    <plurals name="chat_cues_video_count_label">
+        <item quantity="other">%s VİDEO</item>
+        <item quantity="one">%s VİDEO</item>
+    </plurals>
+    <plurals name="comment_count">
+        <item quantity="other">%s Yorum</item>
+        <item quantity="one">%s Yorum</item>
+    </plurals>
+    <plurals name="content_pack_image">
+        <item quantity="other">%d RESİM</item>
+        <item quantity="one">%d RESİM</item>
+    </plurals>
+    <plurals name="content_pack_select_all_max_reached_toast_plural">
+        <item quantity="other">En fazla %1$d İçerik Paketi seçebilirsin</item>
+        <item quantity="one">En fazla %1$d İçerik Paketi seçebilirsin</item>
+    </plurals>
+    <plurals name="content_pack_sticker_images_count">
+        <item quantity="other">%d resim</item>
+        <item quantity="one">%d resim</item>
+    </plurals>
+    <plurals name="content_pack_sticker_videos_count">
+        <item quantity="other">%d video</item>
+        <item quantity="one">%d video</item>
+    </plurals>
+    <plurals name="content_pack_video">
+        <item quantity="other">%d VİDEO</item>
+        <item quantity="one">%d VİDEO</item>
+    </plurals>
+    <plurals name="count_images_plural">
+        <item quantity="other">%1$d Görüntü</item>
+        <item quantity="one">%1$d Görüntü</item>
+    </plurals>
+    <plurals name="count_videos_plural">
+        <item quantity="other">%1$d Video</item>
+        <item quantity="one">%1$d Video</item>
+    </plurals>
+    <plurals name="creator_statistics_thumbnail_pic_count">
+        <item quantity="other">%1$d resim</item>
+        <item quantity="one">%1$d resim</item>
+    </plurals>
+    <plurals name="creator_statistics_thumbnail_videos_count">
+        <item quantity="other">%1$d video</item>
+        <item quantity="one">%1$d video</item>
+    </plurals>
+    <plurals name="custom_gift_create_magic_subtitle">
+        <item quantity="other">%1$s deneme kaldı</item>
+        <item quantity="one">%1$s deneme kaldı</item>
+    </plurals>
+    <plurals name="custom_gifts_confirm_video_subtitle">
+        <item quantity="other">"Videonuz süre limitini aşıyor exceeds.
+Yalnızca ilk %s saniye kullanılacaktır."</item>
+        <item quantity="one">"Videonuz süre limitini aşıyor exceeds.
+Yalnızca ilk %s saniye kullanılacaktır."</item>
+    </plurals>
+    <plurals name="custom_gifts_guidelines_info_duration_limit">
+        <item quantity="other">Hediye &lt;b>%s saniyeye&lt;/b> kadar olabilir</item>
+        <item quantity="one">Hediye &lt;b>%s saniyeye&lt;/b> kadar olabilir</item>
+    </plurals>
+    <plurals name="custom_gifts_guidelines_info_monthly_limit">
+        <item quantity="other">&lt;b>%1$s/%2$s&lt;/b> aylık hediye kaldı</item>
+        <item quantity="one">&lt;b>%1$s/%2$s&lt;/b> aylık hediye kaldı</item>
+    </plurals>
+    <plurals name="dating_invite_dater_coupons_title">
+        <item quantity="other">İlk %1$d dakika içinde garantili Jeton!</item>
+        <item quantity="one">İlk %1$d dakika içinde garantili Jeton!</item>
+    </plurals>
+    <plurals name="duration_days_plural">
+        <item quantity="other">%d gün</item>
+        <item quantity="one">%d gün</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="other">%d Saat</item>
+        <item quantity="one">%d Saat</item>
+    </plurals>
+    <plurals name="duration_hours_plural">
+        <item quantity="other">%d saat</item>
+        <item quantity="one">%d saat</item>
+    </plurals>
+    <plurals name="duration_minutes">
+        <item quantity="other">%d dakika</item>
+        <item quantity="one">%d dakika</item>
+    </plurals>
+    <plurals name="duration_minutes_plural">
+        <item quantity="other">%d dakika</item>
+        <item quantity="one">%d dakika</item>
+    </plurals>
+    <plurals name="duration_seconds_plural">
+        <item quantity="other">%d saniye</item>
+        <item quantity="one">%d saniye</item>
+    </plurals>
+    <plurals name="err_gallery_limit_selected">
+        <item quantity="other">Yalnızca %1$d dosya seçebilirsin</item>
+        <item quantity="one">Yalnızca %1$d dosya seçebilirsin</item>
+    </plurals>
+    <plurals name="exo_controls_fastforward_by_amount_description">
+        <item quantity="other">%d saniye ileri sar</item>
+        <item quantity="one">%d saniye ileri sar</item>
+    </plurals>
+    <plurals name="exo_controls_rewind_by_amount_description">
+        <item quantity="other">%d saniye geri sar</item>
+        <item quantity="one">%d saniye geri sar</item>
+    </plurals>
+    <plurals name="followed_by_your_friends">
+        <item quantity="other">%1$d arkadaşınız tarafından takip ediliyor</item>
+        <item quantity="one">%1$d arkadaşınız tarafından takip ediliyor</item>
+    </plurals>
+    <plurals name="follower_title">
+        <item quantity="other">Takipçiler</item>
+        <item quantity="one">Takipçi</item>
+    </plurals>
+    <plurals name="following_title">
+        <item quantity="other">Takip Ediyor</item>
+        <item quantity="one">Takip Ediyor</item>
+    </plurals>
+    <plurals name="gallery_choose_at_least">
+        <item quantity="other">En az %1$d dosya seç</item>
+        <item quantity="one">En az %1$d dosya seç</item>
+    </plurals>
+    <plurals name="hm_archived_moments_count">
+        <item quantity="other">Arşivde %1$s Anınız daha var</item>
+        <item quantity="one">Arşivde %1$s Anınız daha var</item>
+    </plurals>
+    <plurals name="invite_and_earn_gifters_share_subtitle">
+        <item quantity="other">"Tango'ya davet ettiğin yeni bir Hediye Gönderenin %2$d ay boyunca yaptığı harcamalardan %%%1$d oranında Elmas kazan"</item>
+        <item quantity="one">"Tango'ya davet ettiğin yeni bir Hediye Gönderenin %2$d ay boyunca yaptığı harcamalardan %%%1$d oranında Elmas kazan"</item>
+    </plurals>
+    <plurals name="invite_and_earn_pitch">
+        <item quantity="other">Hediye Gönderenleri davet et ve onların yaptıkları harcamalardan %2$d ay için %1$d%% Diamonds kazan</item>
+        <item quantity="one">Hediye Gönderenleri davet et ve onların yaptıkları harcamalardan %2$d ay için %1$d%% Diamonds kazan</item>
+    </plurals>
+    <plurals name="language_preferences_minimum_limit">
+        <item quantity="other">Min. %d Dil</item>
+        <item quantity="one">Min. %d Dil</item>
+    </plurals>
+    <plurals name="like_count">
+        <item quantity="other">%s Beğeni</item>
+        <item quantity="one">%s Beğeni</item>
+    </plurals>
+    <plurals name="max_media_size_label_plural">
+        <item quantity="other">En Fazla %d Dosya Seçin</item>
+        <item quantity="one">En Fazla %d Dosya Seçin</item>
+    </plurals>
+    <plurals name="max_pinned_chat_count_message_plural">
+        <item quantity="other">Sadece %d sohbeti sabitleyebilirsiniz</item>
+        <item quantity="one">Sadece %d sohbeti sabitleyebilirsiniz</item>
+    </plurals>
+    <plurals name="members_label_plural">
+        <item quantity="other">%s Üye</item>
+        <item quantity="one">%s Üye</item>
+    </plurals>
+    <plurals name="months_ago">
+        <item quantity="other">%1$d Ay</item>
+        <item quantity="one">%1$d Ay</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d yeni bildirim</item>
+        <item quantity="one">%d yeni bildirim</item>
+    </plurals>
+    <plurals name="nickname_limitation_cooldown_days">
+        <item quantity="other">Rumuzunu tekrar %1$d gün sonra değiştirebilirsin</item>
+        <item quantity="one">Rumuzunu tekrar %1$d gün sonra değiştirebilirsin</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_to_join">
+        <item quantity="other">"1'e 1 yayına katılmak için · %s Jeton"</item>
+        <item quantity="one">"1'e 1 yayına katılmak için · %s Jeton"</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_to_start">
+        <item quantity="other">"1'e 1 yayın başlatmak için · %s Jeton"</item>
+        <item quantity="one">"1'e 1 yayın başlatmak için · %s Jeton"</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_waiting">
+        <item quantity="other">Bekleniyor · %s Jeton</item>
+        <item quantity="one">Bekleniyor · %s Jeton</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_waiting_for_creator">
+        <item quantity="other">İçerik Üretici bekleniyor · %s Jeton</item>
+        <item quantity="one">İçerik Üretici bekleniyor · %s Jeton</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_waiting_for_gifter">
+        <item quantity="other">Hediye Veren bekleniyor · %s Jeton</item>
+        <item quantity="one">Hediye Veren bekleniyor · %s Jeton</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_your_move">
+        <item quantity="other">Sıra sende! · %s Jeton</item>
+        <item quantity="one">Sıra sende! · %s Jeton</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_ratings_plural">
+        <item quantity="other">%d ratings</item>
+        <item quantity="one">%d rating</item>
+    </plurals>
+    <plurals name="referrals_invite_creators_subtitle">
+        <item quantity="other">%2$d ay boyunca Yönlendirilen İçerik Üreticilerinin çekim işlemleri üzerinden %%%1$d 💎 kazanın.</item>
+        <item quantity="one">%2$d ay boyunca Yönlendirilen İçerik Üreticilerinin çekim işlemleri üzerinden %%%1$d 💎 kazanın.</item>
+    </plurals>
+    <plurals name="referrals_invite_supporters_subtitle">
+        <item quantity="other">%2$d ay boyunca Yönlendirilen Destekçilerin alımları üzerinden %%%1$d 💎 kazanın.</item>
+        <item quantity="one">%2$d ay boyunca Yönlendirilen Destekçilerin alımları üzerinden %%%1$d 💎 kazanın.</item>
+    </plurals>
+    <plurals name="referrals_v5_new_plural">
+        <item quantity="other">%d YENİ</item>
+        <item quantity="one">%d YENİ</item>
+    </plurals>
+    <plurals name="select_countries_plural">
+        <item quantity="other">En az %1$d ülke seçin</item>
+        <item quantity="one">En az %1$d ülke seçin</item>
+    </plurals>
+    <plurals name="send_n_messages_plural">
+        <item quantity="other">%d Mesaj Gönder</item>
+        <item quantity="one">%d Mesaj Gönder</item>
+    </plurals>
+    <plurals name="social_games_lucky_tickets_winners">
+        <item quantity="other">%1$d kazananlar en fazla %2$d gün içinde duyurulacaktır</item>
+        <item quantity="one">%1$d kazanan en fazla %2$d gün içinde duyurulacaktır</item>
+    </plurals>
+    <plurals name="start_premium_exclusive_fans">
+        <item quantity="other">+%1$d Özel Hayran</item>
+        <item quantity="one">+%1$d Özel Hayran</item>
+    </plurals>
+    <plurals name="start_premium_invite_limitation">
+        <item quantity="other">"Premium'a %1$d kişiye kadar davet edebilirsiniz"</item>
+        <item quantity="one">"Premium'a %1$d kişi davet edebilirsiniz"</item>
+    </plurals>
+    <plurals name="tc_message_select_actionbar_title_selected">
+        <item quantity="other">%d seçildi</item>
+        <item quantity="one">%d seçildi</item>
+    </plurals>
+    <plurals name="vip_lounge_x_crowns_required_message">
+        <item quantity="other">Taç gerekli</item>
+        <item quantity="one">Taç gerekli</item>
+    </plurals>
+    <plurals name="vip_store_item_subtitle_time_left">
+        <item quantity="other">%1$d d kaldı</item>
+        <item quantity="one">daha az %1$d d kaldı</item>
+    </plurals>
+    <plurals name="vip_store_purchase_plan_duration">
+        <item quantity="other">%d gün</item>
+        <item quantity="one">%d gün</item>
+    </plurals>
+    <plurals name="wheel_sticker_maximum_actions">
+        <item quantity="other">Maksimum %d hareket</item>
+        <item quantity="one">Maksimum %d hareket</item>
+    </plurals>
+    <plurals name="wheel_sticker_minimum_actions">
+        <item quantity="other">Minimum %d hareket</item>
+        <item quantity="one">Minimum %d hareket</item>
+    </plurals>
+</resources>

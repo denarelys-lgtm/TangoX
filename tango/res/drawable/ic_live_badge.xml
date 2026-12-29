@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="20.0dip" android:width="46.0dip" android:viewportWidth="46.0" android:viewportHeight="20.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="@drawable/$ic_live_badge__0" android:pathData="M0.7148,10C0.7148,4.7533 4.9681,0.5 10.2148,0.5H35.786C41.0327,0.5 45.2861,4.7533 45.2861,10C45.2861,15.2467 41.0328,19.5 35.7861,19.5H10.2149C4.9682,19.5 0.7148,15.2467 0.7148,10Z" />
+    <path android:fillColor="@color/color_label_cta" android:pathData="M8.7148,14.4362H15.1361V12.6489H10.6808V5.5H8.7148V14.4362Z" />
+    <path android:fillColor="@color/color_label_cta" android:pathData="M16.7081,14.4362H18.6741V5.5H16.7081V14.4362Z" />
+    <path android:fillColor="@color/color_label_cta" android:pathData="M23.7541,14.5H25.4903L29.1031,5.5H26.9839L24.6478,11.7936L22.3116,5.5H20.1414L23.7541,14.5Z" />
+    <path android:fillColor="@color/color_label_cta" android:pathData="M30.4818,14.4362H37.2861V12.6872H32.435V10.8106H36.6478V9.0617H32.435V7.2489H37.2222V5.5H30.4818V14.4362Z" />
+</vector>

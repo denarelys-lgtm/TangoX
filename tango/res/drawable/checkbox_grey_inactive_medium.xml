@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:gravity="center" android:height="@dimen/checkbox_medium_size" android:width="@dimen/checkbox_medium_size">
+        <shape android:shape="ring" android:innerRadiusRatio="@integer/checkbox_medium_inner_radius_ratio" android:useLevel="false" android:thickness="@dimen/checkbox_ring_thickness">
+            <solid android:color="@color/color_tertiary_light_theme" />
+        </shape>
+    </item>
+</layer-list>

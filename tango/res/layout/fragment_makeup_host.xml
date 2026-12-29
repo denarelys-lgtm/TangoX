@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/makeupHostRoot" android:tag="layout/fragment_makeup_host_0" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RadioGroup android:orientation="horizontal" android:id="@id/makeupSections" android:padding="@dimen/margin_2dp" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/margin_12dp" android:layout_marginHorizontal="@dimen/reset_button_max_size" app:layout_constrainedWidth="true" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintWidth_default="wrap" app:layout_constraintWidth_max="250.0dip">
+        <RadioButton android:id="@id/makeupLooks" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/live_filters_settings_tab_makeup_makeover_section" android:layout_weight="1.0" style="@style/MakeupToggleButtonText" />
+        <RadioButton android:id="@id/makeupElements" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/live_filters_settings_tab_makeup_elements_section" android:layout_weight="1.0" style="@style/MakeupToggleButtonText" />
+    </RadioGroup>
+    <View android:layout_width="fill_parent" android:layout_height="300.0dip" app:layout_constraintBottom_toBottomOf="parent" />
+    <FrameLayout android:id="@id/fragmentContainer" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

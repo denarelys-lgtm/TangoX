@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:tag="layout/captcha_verification_fragment_0" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.facebook.drawee.view.SimpleDraweeView android:id="@id/captcha_bg" android:layout_width="fill_parent" android:layout_height="fill_parent" android:foreground="@color/color_black_shader_48" app:actualImageScaleType="centerCrop" app:placeholderImage="@drawable/blurred_container_default_bg" app:placeholderImageScaleType="centerCrop" />
+    <androidx.appcompat.widget.LinearLayoutCompat android:gravity="center" android:layout_gravity="end|center|top" android:orientation="vertical" android:id="@id/captcha_container" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <TextView android:textColor="@color/color_global_white" android:gravity="center|top" android:id="@id/security_verification_label" android:layout_width="264.0dip" android:layout_height="36.0dip" android:text="@string/security_verification" style="@style/Hero4" />
+        <TextView android:textColor="@color/color_global_white" android:gravity="center|top" android:id="@id/security_verification_description" android:layout_width="248.0dip" android:layout_height="48.0dip" android:layout_marginTop="@dimen/margin_8dp" android:text="@string/complete_security_check_to_use_tango" style="@style/Paragraph2" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:tag="binding_1" android:background="@drawable/bg_captcha_im_not_robot" android:layout_width="250.0dip" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margin_24dp">
+            <CheckBox android:id="@id/checkBoxButton" android:tag="binding_2" android:padding="@dimen/margin_0dp" android:clickable="false" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginStart="@dimen/margin_8dp" android:layout_marginEnd="0.0dip" style="@style/TangoCheckBox.Orange" />
+            <TextView android:textColor="@color/color_primary_light_theme" android:ellipsize="end" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/im_not_a_robot" android:maxLines="2" android:includeFontPadding="false" android:layout_weight="1.0" android:layout_marginEnd="@dimen/margin_16dp" android:paddingVertical="14.0dip" style="@style/Paragraph3" />
+        </LinearLayout>
+    </androidx.appcompat.widget.LinearLayoutCompat>
+</FrameLayout>

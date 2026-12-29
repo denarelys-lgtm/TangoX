@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingHorizontal="@dimen/margin_16dp" android:paddingVertical="@dimen/margin_8dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:ellipsize="end" android:id="@id/name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" style="@style/TextAppearance_GiftDrawer.CategoryHeader" />
+    <ImageView android:id="@id/edit" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/edit_filled" android:contentDescription="@string/edit" android:layout_marginStart="@dimen/margin_8dp" app:tint="?label_secondary_active" />
+    <Space android:layout_width="0.0dip" android:layout_height="0.0dip" android:layout_weight="1.0" />
+    <TextView android:gravity="center_vertical" android:id="@id/share" android:tag="customGiftsShareButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/share" style="@style/TextAppearance_GiftDrawer.CategoryEdit" />
+</LinearLayout>

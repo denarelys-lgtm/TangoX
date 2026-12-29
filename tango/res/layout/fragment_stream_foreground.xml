@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<me.tango.feature.stream.chat.presentation.utils.TouchableFrameLayout android:id="@id/root_layout" android:tag="layout/fragment_stream_foreground_0" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.fragment.app.FragmentContainerView android:id="@id/fragment_stream_pip_states_container" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <FrameLayout android:id="@id/layout_controls" android:background="@color/color_black_shader_24" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <ImageButton android:layout_gravity="start|center|top" android:id="@id/button_expand" android:background="@drawable/ripple_background" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_margin="8.0dip" android:src="@drawable/ic_fullscreen_outlined_24" android:contentDescription="@string/action_close" app:tint="@color/color_global_white" />
+        <ImageButton android:layout_gravity="end|center|top" android:id="@id/button_close" android:background="@drawable/ripple_background" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_margin="8.0dip" android:src="@drawable/ic_close_24_white" android:contentDescription="@string/action_close" app:tint="@color/color_global_white" />
+        <ImageButton android:layout_gravity="end|bottom|center" android:id="@id/button_mute" android:tag="binding_1" android:background="@drawable/ripple_background" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_margin="8.0dip" android:contentDescription="@string/mute_button_text" app:tint="@color/color_global_white" />
+    </FrameLayout>
+</me.tango.feature.stream.chat.presentation.utils.TouchableFrameLayout>

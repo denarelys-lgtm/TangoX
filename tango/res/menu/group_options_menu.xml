@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:icon="@drawable/ic_icon_attach_new" android:id="@id/mediaLibrary" android:title="@string/chat_media" app:showAsAction="never" />
+    <item android:icon="@drawable/ic_edit_blue_grey" android:id="@id/editChats" android:title="@string/tc_edit_chat_label" app:showAsAction="never" />
+    <item android:icon="@drawable/ic_volume_on_black" android:id="@id/muteChat" android:title="@string/chat_list_menu_unmute" app:showAsAction="never" />
+    <item android:icon="@drawable/ic_option_report" android:id="@id/report" android:title="@string/history_report_button" app:showAsAction="never" />
+    <item android:icon="@drawable/ic_delete_black" android:id="@id/deleteAndLeaveGroup" android:title="@string/tc_conversation_action_delete_leave" app:showAsAction="never" />
+</menu>

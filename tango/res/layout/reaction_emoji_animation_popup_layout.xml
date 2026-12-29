@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<me.tango.widget.lottie.TraceableLottieAnimationView android:id="@id/reactionAnimationView" android:tag="layout/reaction_emoji_animation_popup_layout_0" android:layout_width="@dimen/emoji_reaction_animation_size" android:layout_height="@dimen/emoji_reaction_animation_size" app:lottie_autoPlay="false"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />

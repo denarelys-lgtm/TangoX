@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<me.tango.widget.ProgressButton android:id="@id/button" android:tag="layout/item_get_money_confirmation_button_primary_0" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/LargeButton.Primary"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:paddingTop="@dimen/margin_4dp" android:layout_width="fill_parent" android:layout_height="80.0dip" android:paddingHorizontal="@dimen/margin_16dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:layout_gravity="center_vertical" android:background="@drawable/bg_shimmer_circle" android:layout_width="66.0dip" android:layout_height="66.0dip" />
+    <View android:layout_gravity="center_vertical" android:background="@drawable/bg_shimmer_item_rounded" android:layout_width="130.0dip" android:layout_height="16.0dip" android:layout_marginStart="@dimen/margin_16dp" />
+</LinearLayout>

@@ -1,0 +1,275 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="account_temporary_expiration_days">
+        <item quantity="other">"Sua suspensão será removida
+ em %d dias"</item>
+        <item quantity="one">"Sua suspensão será removida
+ em %d dia"</item>
+    </plurals>
+    <plurals name="add_media_packs_plural">
+        <item quantity="other">Adicionar %1$d Pacotes de Conteúdo</item>
+        <item quantity="one">Adicionar %1$d Pacote de Conteúdo</item>
+    </plurals>
+    <plurals name="attach_media_button_text">
+        <item quantity="other">Anexar %1$d arquivos</item>
+        <item quantity="one">Anexar %1$d arquivo</item>
+    </plurals>
+    <plurals name="bc_challenges_goal_diamonds_plural">
+        <item quantity="other">%d diamantes</item>
+        <item quantity="one">%d diamante</item>
+    </plurals>
+    <plurals name="bc_challenges_goal_followers_plural">
+        <item quantity="other">%d seguidores</item>
+        <item quantity="one">%d seguidor</item>
+    </plurals>
+    <plurals name="bc_challenges_goal_viewers_plural">
+        <item quantity="other">%d visualizadores</item>
+        <item quantity="one">%d visualizador</item>
+    </plurals>
+    <plurals name="bell_notifications_new_followers">
+        <item quantity="other">%s Seguidores</item>
+        <item quantity="one">%s Seguidor</item>
+    </plurals>
+    <plurals name="bell_notifications_new_gifts_in_posts">
+        <item quantity="other">%s Presentes nas publicações</item>
+        <item quantity="one">%s Presente nas publicações</item>
+    </plurals>
+    <plurals name="bell_notifications_new_subscribers">
+        <item quantity="other">%s Subscritores</item>
+        <item quantity="one">%s Subscritor</item>
+    </plurals>
+    <plurals name="blocked_countries_hint_toast">
+        <item quantity="other">Você pode selecionar até %1$d países</item>
+        <item quantity="one">Você pode selecionar até %1$d país</item>
+    </plurals>
+    <plurals name="blocked_countries_success_days_toast">
+        <item quantity="other">Países ocultos atualizados. Você pode alterar isso novamente em %1$d dias.</item>
+        <item quantity="one">Países ocultos atualizados. Você pode alterar isso novamente em %1$d dia.</item>
+    </plurals>
+    <plurals name="blocked_countries_success_hours_toast">
+        <item quantity="other">Países ocultos atualizados. Você pode alterar isso novamente em %1$d horas.</item>
+        <item quantity="one">Países ocultos atualizados. Você pode alterar isso novamente em %1$d hora.</item>
+    </plurals>
+    <plurals name="chat_cues_photo_count_label">
+        <item quantity="other">%s FOTOS</item>
+        <item quantity="one">%s FOTO</item>
+    </plurals>
+    <plurals name="chat_cues_video_count_label">
+        <item quantity="other">%s VÍDEOS</item>
+        <item quantity="one">%s VÍDEO</item>
+    </plurals>
+    <plurals name="comment_count">
+        <item quantity="other">%s comentários</item>
+        <item quantity="one">%s comentário</item>
+    </plurals>
+    <plurals name="content_pack_image">
+        <item quantity="other">%d FOTOS</item>
+        <item quantity="one">%d FOTO</item>
+    </plurals>
+    <plurals name="content_pack_select_all_max_reached_toast_plural">
+        <item quantity="other">Você pode escolher até %1$d Pacotes de Conteúdo</item>
+        <item quantity="one">Você pode escolher até %1$d Pacote de Conteúdo</item>
+    </plurals>
+    <plurals name="content_pack_video">
+        <item quantity="other">%d VÍDEOS</item>
+        <item quantity="one">%d VÍDEO</item>
+    </plurals>
+    <plurals name="creator_statistics_thumbnail_pic_count">
+        <item quantity="other">%1$d imagens</item>
+        <item quantity="one">%1$d imagem</item>
+    </plurals>
+    <plurals name="creator_statistics_thumbnail_videos_count">
+        <item quantity="other">%1$d vídeos</item>
+        <item quantity="one">%1$d vídeo</item>
+    </plurals>
+    <plurals name="custom_gifts_confirm_video_subtitle">
+        <item quantity="other">"O vídeo excede o limite de duração.
+Apenas o primeiro %s segundo será utilizado."</item>
+        <item quantity="one">"O vídeo excede o limite de duração.
+Apenas os primeiros %s segundos serão utilizados."</item>
+    </plurals>
+    <plurals name="custom_gifts_guidelines_info_duration_limit">
+        <item quantity="other">O presente pode ser até &lt;b>%s segundos&lt;/b></item>
+        <item quantity="one">O presente pode ser até &lt;b>%s segundo&lt;/b></item>
+    </plurals>
+    <plurals name="custom_gifts_guidelines_info_monthly_limit">
+        <item quantity="other">&lt;b>%1$s/%2$s&lt;/b> presentes mensais restantes</item>
+        <item quantity="one">&lt;b>%1$s/%2$s&lt;/b> presente mensal restante</item>
+    </plurals>
+    <plurals name="dating_invite_dater_coupons_title">
+        <item quantity="other">Moedas garantidas nos primeiros %1$d minutos!</item>
+        <item quantity="one">Moedas garantidas no primeiro %1$d minuto!</item>
+    </plurals>
+    <plurals name="duration_days_plural">
+        <item quantity="other">%d dias</item>
+        <item quantity="one">%d dia</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="other">%d horas</item>
+        <item quantity="one">%d hora</item>
+    </plurals>
+    <plurals name="duration_hours_plural">
+        <item quantity="other">%d horas</item>
+        <item quantity="one">%d hora</item>
+    </plurals>
+    <plurals name="duration_minutes">
+        <item quantity="other">%d minutos</item>
+        <item quantity="one">%d minuto</item>
+    </plurals>
+    <plurals name="duration_minutes_plural">
+        <item quantity="other">%d minutos</item>
+        <item quantity="one">%d minuto</item>
+    </plurals>
+    <plurals name="duration_seconds_plural">
+        <item quantity="other">%d segundos</item>
+        <item quantity="one">%d segundo</item>
+    </plurals>
+    <plurals name="err_gallery_limit_selected">
+        <item quantity="other">Você pode selecionar apenas %1$d arquivos</item>
+        <item quantity="one">Você pode selecionar apenas %1$d arquivo</item>
+    </plurals>
+    <plurals name="exo_controls_fastforward_by_amount_description">
+        <item quantity="other">Avançar %d segundos</item>
+        <item quantity="one">Avançar %d segundo</item>
+    </plurals>
+    <plurals name="exo_controls_rewind_by_amount_description">
+        <item quantity="other">Voltar %d segundos</item>
+        <item quantity="one">Voltar %d segundo</item>
+    </plurals>
+    <plurals name="followed_by_your_friends">
+        <item quantity="other">Seguido pelos seus %1$d amigos</item>
+        <item quantity="one">Seguido pelo seu %1$d amigo</item>
+    </plurals>
+    <plurals name="follower_title">
+        <item quantity="other">Seguidores</item>
+        <item quantity="one">Seguidor</item>
+    </plurals>
+    <plurals name="following_title">
+        <item quantity="other">A seguir</item>
+        <item quantity="one">A seguir</item>
+    </plurals>
+    <plurals name="gallery_choose_at_least">
+        <item quantity="other">Selecione pelo menos %1$d arquivos</item>
+        <item quantity="one">Selecione pelo menos %1$d arquivo</item>
+    </plurals>
+    <plurals name="hm_archived_moments_count">
+        <item quantity="other">Tem mais %1$s momentos no arquivo</item>
+        <item quantity="one">Tem mais %1$s momento no arquivo</item>
+    </plurals>
+    <plurals name="invite_and_earn_gifters_share_subtitle">
+        <item quantity="other">Ganhe %1$d%% em diamantes com os gastos de cada novo presenteador que convidar para o Tango por %2$d meses</item>
+        <item quantity="one">Ganhe %1$d%% em diamantes com os gastos de cada novo presenteador que convidar para o Tango por %2$d mês</item>
+    </plurals>
+    <plurals name="invite_and_earn_pitch">
+        <item quantity="other">Convide presenteadores e ganhe %1$d%% em diamantes com os gastos deles por %2$d meses</item>
+        <item quantity="one">Convide presenteadores e ganhe %1$d%% em diamantes com os gastos deles por %2$d mês</item>
+    </plurals>
+    <plurals name="language_preferences_minimum_limit">
+        <item quantity="other">Mín. %d Idiomas</item>
+        <item quantity="one">Mín. %d Idioma</item>
+    </plurals>
+    <plurals name="like_count">
+        <item quantity="other">%s Gostos</item>
+        <item quantity="one">%s Gosto</item>
+    </plurals>
+    <plurals name="max_media_size_label_plural">
+        <item quantity="other">Selecione %d ficheiros no máximo</item>
+        <item quantity="one">Selecione %d ficheiro no máximo</item>
+    </plurals>
+    <plurals name="max_pinned_chat_count_message_plural">
+        <item quantity="other">Apenas pode afixar %d conversas</item>
+        <item quantity="one">Apenas pode afixar %d conversa</item>
+    </plurals>
+    <plurals name="members_label_plural">
+        <item quantity="other">%s Membros</item>
+        <item quantity="one">%s Membro</item>
+    </plurals>
+    <plurals name="months_ago">
+        <item quantity="other">%1$d meses</item>
+        <item quantity="one">%1$d mês</item>
+    </plurals>
+    <plurals name="nickname_limitation_cooldown_days">
+        <item quantity="other">Você poderá alterar seu apelido novamente em %1$d dias</item>
+        <item quantity="one">Você poderá alterar seu apelido novamente em %1$d dia</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_to_join">
+        <item quantity="other">para entrar no 1:1 · %s moedas</item>
+        <item quantity="one">para entrar no 1:1 · %s moeda</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_to_start">
+        <item quantity="other">para iniciar o 1:1 · %s moedas</item>
+        <item quantity="one">para iniciar o 1:1 · %s moeda</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_waiting">
+        <item quantity="other">A aguardar · %s Moedas</item>
+        <item quantity="one">A aguardar · %s Moeda</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_waiting_for_creator">
+        <item quantity="other">aguardando o criador · %s moedas</item>
+        <item quantity="one">aguardando o criador · %s moeda</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_waiting_for_gifter">
+        <item quantity="other">aguardando o presenteador · %s moedas</item>
+        <item quantity="one">aguardando o presenteador · %s moeda</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_your_move">
+        <item quantity="other">Sua vez! · %s moedas</item>
+        <item quantity="one">Sua vez! · %s moeda</item>
+    </plurals>
+    <plurals name="referrals_invite_creators_subtitle">
+        <item quantity="other">Obtenha %1$d%%💎 com os levantamentos dos criadores referidos durante %2$d meses.</item>
+        <item quantity="one">Obtenha %1$d%%💎 com os levantamentos dos criadores referidos durante %2$d mês.</item>
+    </plurals>
+    <plurals name="referrals_invite_supporters_subtitle">
+        <item quantity="other">Obtenha %1$d%%💎 com as compras dos apoiadores referidos durante %2$d meses.</item>
+        <item quantity="one">Obtenha %1$d%%💎 com as compras dos apoiadores referidos durante %2$d mês.</item>
+    </plurals>
+    <plurals name="referrals_v5_new_plural">
+        <item quantity="other">%d NOVAS</item>
+        <item quantity="one">%d NOVA</item>
+    </plurals>
+    <plurals name="select_countries_plural">
+        <item quantity="other">Selecione pelo menos %1$d países</item>
+        <item quantity="one">Selecione pelo menos %1$d país</item>
+    </plurals>
+    <plurals name="send_n_messages_plural">
+        <item quantity="other">Enviar %d mensagens</item>
+        <item quantity="one">Enviar %d mensagem</item>
+    </plurals>
+    <plurals name="social_games_lucky_tickets_winners">
+        <item quantity="other">%1$d vencedores serão anunciados em até %2$d dias</item>
+        <item quantity="one">%1$d vencedor será anunciado em até %2$d dia</item>
+    </plurals>
+    <plurals name="start_premium_exclusive_fans">
+        <item quantity="other">+%1$d fãs exclusivos/as</item>
+        <item quantity="one">+%1$d fã exclusivo/a</item>
+    </plurals>
+    <plurals name="start_premium_invite_limitation">
+        <item quantity="other">Pode convidar %1$d pessoas para o Premium</item>
+        <item quantity="one">Pode convidar %1$d pessoa para o Premium</item>
+    </plurals>
+    <plurals name="tc_message_select_actionbar_title_selected">
+        <item quantity="other">%d selecionado</item>
+        <item quantity="one">%d selecionado</item>
+    </plurals>
+    <plurals name="vip_lounge_x_crowns_required_message">
+        <item quantity="other">%1$d Coroas necessárias</item>
+        <item quantity="one">%1$d Coroa necessária</item>
+    </plurals>
+    <plurals name="vip_store_item_subtitle_time_left">
+        <item quantity="other">menos de %1$dd restantes</item>
+        <item quantity="one">menos de %1$dd restante</item>
+    </plurals>
+    <plurals name="vip_store_purchase_plan_duration">
+        <item quantity="other">%d dias</item>
+        <item quantity="one">%d dia</item>
+    </plurals>
+    <plurals name="wheel_sticker_maximum_actions">
+        <item quantity="other">No máximo %d ações</item>
+        <item quantity="one">No máximo %d ação</item>
+    </plurals>
+    <plurals name="wheel_sticker_minimum_actions">
+        <item quantity="other">No mínimo %d ações</item>
+        <item quantity="one">No mínimo %d ação</item>
+    </plurals>
+</resources>

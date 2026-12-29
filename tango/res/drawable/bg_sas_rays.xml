@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="1600.0dip" android:width="1600.0dip" android:viewportWidth="1600.0" android:viewportHeight="1600.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="@drawable/$bg_sas_rays__0" android:pathData="M800,1600C659.6,1600 521.6,1563 400,1492.8L800,800V1600Z" android:strokeAlpha="0.4" android:fillAlpha="0.4" />
+    <path android:fillColor="@drawable/$bg_sas_rays__1" android:pathData="M1492.8,1200C1422.6,1321.6 1321.6,1422.6 1200,1492.8L800,800L1492.8,1200Z" android:strokeAlpha="0.4" android:fillAlpha="0.4" />
+    <path android:fillColor="@drawable/$bg_sas_rays__2" android:pathData="M107.2,1200C37,1078.4 0,940.4 0,800H800L107.2,1200Z" android:strokeAlpha="0.4" android:fillAlpha="0.4" />
+    <path android:fillColor="@drawable/$bg_sas_rays__3" android:pathData="M800,0C940.4,-0 1078.4,37 1200,107.2L800,800V0Z" android:strokeAlpha="0.4" android:fillAlpha="0.4" />
+    <path android:fillColor="@drawable/$bg_sas_rays__4" android:pathData="M1492.8,400C1563,521.6 1600,659.6 1600,800H800L1492.8,400Z" android:strokeAlpha="0.4" android:fillAlpha="0.4" />
+    <path android:fillColor="@drawable/$bg_sas_rays__5" android:pathData="M800,800L107.2,400C177.4,278.4 278.4,177.4 400,107.2L800,800Z" android:strokeAlpha="0.4" android:fillAlpha="0.4" />
+</vector>

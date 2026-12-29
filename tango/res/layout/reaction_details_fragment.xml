@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:tag="layout/reaction_details_fragment_0" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.recyclerview.widget.RecyclerView android:orientation="vertical" android:id="@id/recycler" android:tag="binding_1" android:paddingBottom="@dimen/margin_32dp" android:clipToPadding="false" android:layout_width="0.0dip" android:layout_height="0.0dip" android:layout_marginTop="@dimen/margin_8dp" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <me.tango.widget.shimmer.AppShimmerFrameLayout android:id="@id/shimmer_frame_layout" android:tag="binding_2" android:layout_width="0.0dip" android:layout_height="0.0dip" android:layout_marginTop="@dimen/margin_8dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <include layout="@layout/reactions_shimmer_layout" />
+    </me.tango.widget.shimmer.AppShimmerFrameLayout>
+    <me.tango.widget.empty.EmptyView android:tag="binding_3" android:layout_width="fill_parent" android:layout_height="wrap_content" app:description="@string/no_connection_error_text" app:icon="@drawable/ic_empty_state_connection_64" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:secondaryActionText="@string/retry" app:title="@string/something_went_wrong" />
+</androidx.constraintlayout.widget.ConstraintLayout>

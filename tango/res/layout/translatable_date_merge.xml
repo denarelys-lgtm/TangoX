@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:gravity="bottom" android:orientation="horizontal"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ViewStub android:id="@id/progress" android:layout="@layout/translatable_date_progress_layout" android:inflatedId="@id/progress" android:layout_width="20.0dip" android:layout_height="14.0dip" />
+    <androidx.appcompat.widget.AppCompatTextView android:id="@id/date" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/TextAppearance.Message.Text.Date" />
+</merge>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="rectangle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <corners android:topLeftRadius="@dimen/stream_sticker_wheel_bg_corner_top" android:topRightRadius="@dimen/stream_sticker_wheel_bg_corner_top" android:bottomLeftRadius="@dimen/stream_sticker_wheel_bg_corner_bottom" android:bottomRightRadius="@dimen/stream_sticker_wheel_bg_corner_bottom" />
+    <solid android:color="@color/color_white_shader_16" />
+</shape>

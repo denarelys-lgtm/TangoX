@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView android:id="@id/scrollView" android:tag="layout/auction_broadcaster_tango_card_0" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <androidx.constraintlayout.widget.Guideline android:orientation="horizontal" android:id="@id/titleGuideline" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintGuide_begin="36.0dip" />
+        <androidx.recyclerview.widget.RecyclerView android:orientation="horizontal" android:id="@id/activeCardsList" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/titleGuideline" />
+        <me.tango.widget.layout.SpoilerLayout android:id="@id/showAuctionRules" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginStart="@dimen/margin_24dp" android:layout_marginEnd="@dimen/margin_24dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/activeCardsList" app:spoilerCheckMark="@drawable/btn_checkbox_up_down_chevron" app:spoilerCheckMarkTint="@color/color_tango" app:title="@string/what_is_tango_cards_auction_header" app:titleStyle="@style/Headline6" app:titleTextColor="@color/color_tango">
+            <TextView android:textColor="?colorPrimary" android:id="@id/auctionRules" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/what_is_tango_cards_auction" style="@style/Paragraph3" />
+        </me.tango.widget.layout.SpoilerLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.core.widget.NestedScrollView>

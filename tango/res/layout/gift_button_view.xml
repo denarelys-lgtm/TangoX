@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.button.MaterialButton android:id="@id/buttonGift" android:clickable="false" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/RoundButton.Primary" />
+    <com.facebook.drawee.view.SimpleDraweeView android:layout_gravity="center" android:id="@id/iconGift" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="@id/buttonGift" app:layout_constraintEnd_toEndOf="@id/buttonGift" app:layout_constraintStart_toStartOf="@id/buttonGift" app:layout_constraintTop_toTopOf="@id/buttonGift" />
+    <TextView android:textAppearance="@style/MiscMini" android:textColor="?colorPrimary" android:gravity="center_vertical" android:id="@id/priceText" android:background="@drawable/shader_rounded_rectangle_64" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:drawablePadding="@dimen/margin_2dp" android:paddingHorizontal="@dimen/margin_4dp" app:layout_constraintBottom_toBottomOf="@id/buttonGift" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/buttonGift" />
+</merge>

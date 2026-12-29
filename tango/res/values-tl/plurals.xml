@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="account_temporary_expiration_days">
+        <item quantity="other">"Mawawala ang suspensyon mo 
+ pagkalipas ng %d (na) araw"</item>
+        <item quantity="one">"Mawawala ang suspensyon mo 
+ pagkalipas ng %d araw"</item>
+    </plurals>
+    <plurals name="add_media_packs_plural">
+        <item quantity="other">Magdagdag ng %1$d (na) Content Pack</item>
+        <item quantity="one">Magdagdag ng %1$d Content Pack</item>
+    </plurals>
+    <plurals name="attach_media_button_text">
+        <item quantity="other">Mag-attach ng mga %1$d file</item>
+        <item quantity="one">Mag-attach ng %1$d file</item>
+    </plurals>
+    <plurals name="bc_challenges_goal_diamonds_plural">
+        <item quantity="other">%d diamond</item>
+        <item quantity="one">%d diamond</item>
+    </plurals>
+    <plurals name="bc_challenges_goal_followers_plural">
+        <item quantity="other">%d followers</item>
+        <item quantity="one">%d follower</item>
+    </plurals>
+    <plurals name="bc_challenges_goal_viewers_plural">
+        <item quantity="other">%d viewers</item>
+        <item quantity="one">%d viewer</item>
+    </plurals>
+    <plurals name="bell_notifications_new_followers">
+        <item quantity="other">%s Follower</item>
+        <item quantity="one">%s Follower</item>
+    </plurals>
+    <plurals name="bell_notifications_new_gifts_in_posts">
+        <item quantity="other">%s Regalo sa Mga Post</item>
+        <item quantity="one">%s Regalo sa Mga Post</item>
+    </plurals>
+    <plurals name="bell_notifications_new_subscribers">
+        <item quantity="other">%s Subscriber</item>
+        <item quantity="one">%s Subscriber</item>
+    </plurals>
+    <plurals name="blocked_countries_hint_toast">
+        <item quantity="other">Maaari kang pumili ng hanggang %1$d (na) bansa</item>
+        <item quantity="one">Maaari kang pumili ng hanggang %1$d bansa</item>
+    </plurals>
+    <plurals name="blocked_countries_success_days_toast">
+        <item quantity="other">Na-update ang mga naka-hide na bansa. Maaari mo uli itong baguhin pagkalipas ng %1$d (na) araw.</item>
+        <item quantity="one">Na-update ang mga naka-hide na bansa. Maaari mo uli itong baguhin pagkalipas ng %1$d araw.</item>
+    </plurals>
+    <plurals name="blocked_countries_success_hours_toast">
+        <item quantity="other">Na-update ang mga naka-hide na bansa. Maaari mo uli itong baguhin pagkalipas ng %1$d (na) oras.</item>
+        <item quantity="one">Na-update ang mga naka-hide na bansa. Maaari mo uli itong baguhin pagkalipas ng %1$d oras.</item>
+    </plurals>
+    <plurals name="chat_cues_photo_count_label">
+        <item quantity="other">%s (NA) LARAWAN</item>
+        <item quantity="one">%s LARAWAN</item>
+    </plurals>
+    <plurals name="chat_cues_video_count_label">
+        <item quantity="other">%s (NA) VIDEO</item>
+        <item quantity="one">%s VIDEO</item>
+    </plurals>
+    <plurals name="comment_count">
+        <item quantity="other">%s Komento</item>
+        <item quantity="one">%s Komento</item>
+    </plurals>
+    <plurals name="content_pack_image">
+        <item quantity="other">%d NA PIC</item>
+        <item quantity="one">%d PIC</item>
+    </plurals>
+    <plurals name="content_pack_select_all_max_reached_toast_plural">
+        <item quantity="other">Makakapili ka ng hanggang %1$d (na) Content Pack</item>
+        <item quantity="one">Makakapili ka ng hanggang %1$d Content Pack</item>
+    </plurals>
+    <plurals name="content_pack_video">
+        <item quantity="other">%d NA VIDEO</item>
+        <item quantity="one">%d VIDEO</item>
+    </plurals>
+    <plurals name="creator_statistics_thumbnail_pic_count">
+        <item quantity="other">%1$d mga larawan</item>
+        <item quantity="one">%1$d larawan</item>
+    </plurals>
+    <plurals name="creator_statistics_thumbnail_videos_count">
+        <item quantity="other">%1$d mga Video</item>
+        <item quantity="one">%1$d Video</item>
+    </plurals>
+    <plurals name="custom_gifts_confirm_video_subtitle">
+        <item quantity="other">"Lampas sa limitasyon ng tagal ang video mo.
+Ang unang %s (na) segundo lang ang gagamitin."</item>
+        <item quantity="one">"Lampas sa limitasyon ng tagal ang video mo.
+Ang unang %s segundo lang ang gagamitin."</item>
+    </plurals>
+    <plurals name="custom_gifts_guidelines_info_duration_limit">
+        <item quantity="other">Puwedeng magtagal ang regalo nang hanggang &lt;b>%s (na) segundo&lt;/b></item>
+        <item quantity="one">Puwedeng magtagal ang regalo nang hanggang &lt;b>%s segundo&lt;/b></item>
+    </plurals>
+    <plurals name="custom_gifts_guidelines_info_monthly_limit">
+        <item quantity="other">&lt;b>%1$s/%2$s&lt;/b> buwanang regalo na lang ang natitira</item>
+        <item quantity="one">b>%1$s/%2$s&lt;/b> buwanang regalo na lang ang natitira</item>
+    </plurals>
+    <plurals name="dating_invite_dater_coupons_title">
+        <item quantity="other">Garantisadong Coins sa unang %1$d minuto!</item>
+        <item quantity="one">Garantisadong Coins sa unang %1$d minuto!</item>
+    </plurals>
+    <plurals name="duration_days_plural">
+        <item quantity="other">%d araw</item>
+        <item quantity="one">%d araw</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="other">%d oras</item>
+        <item quantity="one">%d oras</item>
+    </plurals>
+    <plurals name="duration_hours_plural">
+        <item quantity="other">%d oras</item>
+        <item quantity="one">%d oras</item>
+    </plurals>
+    <plurals name="duration_minutes">
+        <item quantity="other">%d minuto</item>
+        <item quantity="one">%d minuto</item>
+    </plurals>
+    <plurals name="duration_minutes_plural">
+        <item quantity="other">%d minuto</item>
+        <item quantity="one">%d minuto</item>
+    </plurals>
+    <plurals name="duration_seconds_plural">
+        <item quantity="other">%d segundo</item>
+        <item quantity="one">%d segundo</item>
+    </plurals>
+    <plurals name="err_gallery_limit_selected">
+        <item quantity="other">Maaari ka lang pumili ng %1$d (na) file</item>
+        <item quantity="one">Maaari ka lang pumili ng %1$d file</item>
+    </plurals>
+    <plurals name="exo_controls_fastforward_by_amount_description">
+        <item quantity="other">I-fast forward nang %d na segundo</item>
+        <item quantity="one">I-fast forward nang %d segundo</item>
+    </plurals>
+    <plurals name="exo_controls_rewind_by_amount_description">
+        <item quantity="other">I-rewind nang %d na segundo</item>
+        <item quantity="one">I-rewind nang %d segundo</item>
+    </plurals>
+    <plurals name="followed_by_your_friends">
+        <item quantity="other">Pina-follow ng iyong %d kaibigan</item>
+        <item quantity="one">Pina-follow ng iyong %d kaibigan</item>
+    </plurals>
+    <plurals name="follower_title">
+        <item quantity="other">Mga tagasunod</item>
+        <item quantity="one">Tagasunod</item>
+    </plurals>
+    <plurals name="following_title">
+        <item quantity="other">Pina-follow</item>
+        <item quantity="one">Pina-follow</item>
+    </plurals>
+    <plurals name="gallery_choose_at_least">
+        <item quantity="other">Pumili ng hindi bababa sa %1$d file</item>
+        <item quantity="one">Pumili ng hindi bababa sa %1$d file</item>
+    </plurals>
+    <plurals name="hm_archived_moments_count">
+        <item quantity="other">Mayroon kang %1$s pang Moment sa Archive</item>
+        <item quantity="one">Mayroon kang %1$s pang Moment sa Archive</item>
+    </plurals>
+    <plurals name="invite_and_earn_gifters_share_subtitle">
+        <item quantity="other">Makakakuha ng %1$d%% sa mga Diamond na ginastos ng bagong Gifter na inimbitahan mo sa Tango sa loob ng %2$d (na) buwan.</item>
+        <item quantity="one">Makakakuha ng %1$d%% sa mga Diamond na ginastos ng bagong Gifter na inimbitahan mo sa Tango sa loob ng %2$d buwan.</item>
+    </plurals>
+    <plurals name="invite_and_earn_pitch">
+        <item quantity="other">Imbitahan ang mga Gifter at kumita ng %1$d%% sa mga Diamond mula sa kanilang paggastos sa loob ng %2$d (na) buwan.</item>
+        <item quantity="one">Imbitahan ang mga Gifter at kumita ng %1$d%% sa mga Diamond mula sa kanilang paggastos sa loob ng %2$d buwan.</item>
+    </plurals>
+    <plurals name="language_preferences_minimum_limit">
+        <item quantity="other">Min. %d (na) Wika</item>
+        <item quantity="one">Min. %d Wika</item>
+    </plurals>
+    <plurals name="like_count">
+        <item quantity="other">%s Like</item>
+        <item quantity="one">%s Like</item>
+    </plurals>
+    <plurals name="max_media_size_label_plural">
+        <item quantity="other">Pumili ng %d File sa Maximum</item>
+        <item quantity="one">Pumili ng %d File sa Maximum</item>
+    </plurals>
+    <plurals name="max_pinned_chat_count_message_plural">
+        <item quantity="other">Makakapag-pin ka lang ng %d chat</item>
+        <item quantity="one">Makakapag-pin ka lang ng %d chat</item>
+    </plurals>
+    <plurals name="members_label_plural">
+        <item quantity="other">%s Miyembro</item>
+        <item quantity="one">%s Miyembro</item>
+    </plurals>
+    <plurals name="months_ago">
+        <item quantity="other">%1$d Buwan</item>
+        <item quantity="one">%1$d Buwan</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d na bagong notification</item>
+        <item quantity="one">%d bagong notification</item>
+    </plurals>
+    <plurals name="nickname_limitation_cooldown_days">
+        <item quantity="other">Maaari mong palitan muli ang palayaw mo pagkalipas ng %1$d (na) araw</item>
+        <item quantity="one">Maaari mong palitan muli ang palayaw mo pagkalipas ng %1$d araw</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_to_join">
+        <item quantity="other">para sumali sa 1:1 · %s (na) Coin</item>
+        <item quantity="one">para sumali 1:1 · %s Coin</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_to_start">
+        <item quantity="other">para magsimula ng 1:1 · %s Mga Coin</item>
+        <item quantity="one">para magsimula 1:1 · %s Coin</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_waiting">
+        <item quantity="other">Naghihintay · %s (na) Coin</item>
+        <item quantity="one">Naghihintay · %s Coin</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_waiting_for_creator">
+        <item quantity="other">naghihintay sa Creator · %s (na) Coin</item>
+        <item quantity="one">naghihintay sa Creator · %s Coin</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_waiting_for_gifter">
+        <item quantity="other">naghihintay sa Nagregalo · %s (na) Coin</item>
+        <item quantity="one">naghihintay sa Nagregalo · %s Coin</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_your_move">
+        <item quantity="other">Ikaw naman! · %s (na) Coin</item>
+        <item quantity="one">Ikaw naman! · %s Coin</item>
+    </plurals>
+    <plurals name="referrals_invite_creators_subtitle">
+        <item quantity="other">Makakuha ng %1$d%%💎 sa mga withdrawal ng mga Na-refer na Creator para sa %2$d buwan.</item>
+        <item quantity="one">Makakuha ng %1$d%%💎 sa mga withdrawal ng mga Na-refer na Creator para sa %2$d buwan.</item>
+    </plurals>
+    <plurals name="referrals_invite_supporters_subtitle">
+        <item quantity="other">Makakuha ng %1$d%%💎 sa pagbili ng mga Na-refer na Tagasuporta para sa %2$d buwan.</item>
+        <item quantity="one">Makakuha ng %1$d%%💎 sa pagbili ng mga Na-refer na Tagasuporta para sa %2$d buwan.</item>
+    </plurals>
+    <plurals name="referrals_v5_new_plural">
+        <item quantity="other">%d BAGO</item>
+        <item quantity="one">%d BAGO</item>
+    </plurals>
+    <plurals name="select_countries_plural">
+        <item quantity="other">Pumili ng hindi bababa sa %1$d mga bansa</item>
+        <item quantity="one">Pumili ng hindi bababa sa %1$d bansa</item>
+    </plurals>
+    <plurals name="send_n_messages_plural">
+        <item quantity="other">Magpadala ng %d Mensahe</item>
+        <item quantity="one">Magpadala ng %d Mensahe</item>
+    </plurals>
+    <plurals name="social_games_lucky_tickets_winners">
+        <item quantity="other">%1$d mga panalo ang ipapahayag sa loob ng hanggang %2$d araw</item>
+        <item quantity="one">%1$d panalo ang ipapahayag sa loob ng hanggang %2$d araw</item>
+    </plurals>
+    <plurals name="start_premium_exclusive_fans">
+        <item quantity="other">Eksklusibong Fan</item>
+        <item quantity="one">Eksklusibong Fan</item>
+    </plurals>
+    <plurals name="start_premium_invite_limitation">
+        <item quantity="other">Puwede kang mag-imbita nang hanggang %1$d (na) tao sa Premium</item>
+        <item quantity="one">Puwede kang mag-imbita ng %1$d tao sa Premium</item>
+    </plurals>
+    <plurals name="tc_message_select_actionbar_title_selected">
+        <item quantity="other">%d pinili</item>
+        <item quantity="one">%d pinili</item>
+    </plurals>
+    <plurals name="vip_lounge_x_crowns_required_message">
+        <item quantity="other">%1$d Kinakailangan ang mga korona</item>
+        <item quantity="one">%1$d Kinakailangan ang korona</item>
+    </plurals>
+    <plurals name="vip_store_item_subtitle_time_left">
+        <item quantity="other">%1$dd natitira</item>
+        <item quantity="one">wala ng %1$dd natitira</item>
+    </plurals>
+    <plurals name="vip_store_purchase_plan_duration">
+        <item quantity="other">%d araw</item>
+        <item quantity="one">%d araw</item>
+    </plurals>
+    <plurals name="wheel_sticker_maximum_actions">
+        <item quantity="other">Maximum na %d pag-aksyon</item>
+        <item quantity="one">Maximum na %d pag-aksyon</item>
+    </plurals>
+    <plurals name="wheel_sticker_minimum_actions">
+        <item quantity="other">Minimum na %d pag-aksyon</item>
+        <item quantity="one">Minimum na %d pag-aksyon</item>
+    </plurals>
+</resources>

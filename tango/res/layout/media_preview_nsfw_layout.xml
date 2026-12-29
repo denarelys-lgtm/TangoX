@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:tag="layout/media_preview_nsfw_layout_0" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.facebook.drawee.view.SimpleDraweeView android:id="@id/image" android:tag="binding_1" android:layout_width="fill_parent" android:layout_height="fill_parent" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <View android:background="@color/color_black_shader_48" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <me.tango.nsfw.contract.ui.view.NsfwView android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:id="@id/nsfwView" android:tag="binding_2" android:layout_width="fill_parent" android:layout_height="wrap_content" app:viewSize="large" />
+</FrameLayout>

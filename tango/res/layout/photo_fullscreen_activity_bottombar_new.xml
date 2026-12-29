@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.LinearLayoutCompat android:orientation="vertical" android:background="@color/color_shader_android" android:paddingTop="12.0dip" android:paddingBottom="24.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/thumbnails" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="@dimen/nav_bar_size" android:paddingStart="16.0dip" android:paddingEnd="16.0dip" />
+    <FrameLayout android:id="@id/buttons_container" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:layout_marginStart="16.0dip" android:layout_marginEnd="16.0dip">
+        <com.google.android.material.button.MaterialButton android:id="@id/chat_drawer_send_button" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/send" style="@style/LargeButton.Primary" />
+        <com.google.android.material.button.MaterialButton android:id="@id/chat_drawer_send_button_subs" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/social_post" style="@style/LargeButton.Primary.BecomeFan" />
+    </FrameLayout>
+    <androidx.appcompat.widget.LinearLayoutCompat android:gravity="center_horizontal" android:orientation="horizontal" android:id="@id/for_subs_container" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:layout_marginStart="16.0dip" android:layout_marginEnd="16.0dip">
+        <androidx.appcompat.widget.SwitchCompat android:id="@id/subscribers_only" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/TangoSwitch.Pink" />
+        <TextView android:textAppearance="@style/Paragraph4" android:textColor="@color/color_global_white" android:id="@id/subscribers_only_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="8.0dip" />
+    </androidx.appcompat.widget.LinearLayoutCompat>
+</androidx.appcompat.widget.LinearLayoutCompat>

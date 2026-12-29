@@ -1,0 +1,349 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="account_temporary_expiration_days">
+        <item quantity="other">"Suspendarea va fi anulată în 
+ %d de zile"</item>
+        <item quantity="one">"Suspendarea va fi anulată în 
+ 1 zi"</item>
+        <item quantity="few">"Suspendarea va fi anulată în 
+ %d zile"</item>
+    </plurals>
+    <plurals name="add_media_packs_plural">
+        <item quantity="other">Adaugă %1$d de pachete de conținut</item>
+        <item quantity="one">Adaugă %1$d pachet de conținut</item>
+        <item quantity="few">Adaugă %1$d pachete de conținut</item>
+    </plurals>
+    <plurals name="attach_media_button_text">
+        <item quantity="other">Atașează %1$d de fișiere</item>
+        <item quantity="one">Atașează %1$d fișier</item>
+        <item quantity="few">Atașează %1$d fișiere</item>
+    </plurals>
+    <plurals name="bc_challenges_goal_diamonds_plural">
+        <item quantity="other">%d diamante</item>
+        <item quantity="one">%d diamant</item>
+        <item quantity="few">%d diamante</item>
+    </plurals>
+    <plurals name="bc_challenges_goal_followers_plural">
+        <item quantity="other">%d urmăritori</item>
+        <item quantity="one">%d urmăritor</item>
+        <item quantity="few">%d urmăritori</item>
+    </plurals>
+    <plurals name="bc_challenges_goal_viewers_plural">
+        <item quantity="other">%d spectatori</item>
+        <item quantity="one">%d spectator</item>
+        <item quantity="few">%d spectatori</item>
+    </plurals>
+    <plurals name="bell_notifications_new_followers">
+        <item quantity="other">%s urmăritori</item>
+        <item quantity="one">%s urmăritor</item>
+        <item quantity="few">%s urmăritori</item>
+    </plurals>
+    <plurals name="bell_notifications_new_gifts_in_posts">
+        <item quantity="other">%s cadouri în postări</item>
+        <item quantity="one">%s cadou în postări</item>
+        <item quantity="few">%s cadouri în postări</item>
+    </plurals>
+    <plurals name="bell_notifications_new_subscribers">
+        <item quantity="other">%s abonați</item>
+        <item quantity="one">%s abonat</item>
+        <item quantity="few">%s abonați</item>
+    </plurals>
+    <plurals name="blocked_countries_hint_toast">
+        <item quantity="other">Poți selecta cel mult %1$d de țări</item>
+        <item quantity="one">Poți selecta cel mult %1$d țară</item>
+        <item quantity="few">Poți selecta cel mult %1$d țări</item>
+    </plurals>
+    <plurals name="blocked_countries_success_days_toast">
+        <item quantity="other">Țările ascunse au fost actualizate. Poți schimba acest lucru din nou în %1$d de zile.</item>
+        <item quantity="one">Țările ascunse au fost actualizate. Poți schimba acest lucru din nou în %1$d zi.</item>
+        <item quantity="few">Țările ascunse au fost actualizate. Poți schimba acest lucru din nou în %1$d zile.</item>
+    </plurals>
+    <plurals name="blocked_countries_success_hours_toast">
+        <item quantity="other">Țările ascunse au fost actualizate. Poți schimba acest lucru din nou în %1$d de ore.</item>
+        <item quantity="one">Țările ascunse au fost actualizate. Poți schimba acest lucru din nou în %1$d oră.</item>
+        <item quantity="few">Țările ascunse au fost actualizate. Poți schimba acest lucru din nou în %1$d ore.</item>
+    </plurals>
+    <plurals name="chat_cues_photo_count_label">
+        <item quantity="other">%s DE POZE</item>
+        <item quantity="one">%s POZĂ</item>
+        <item quantity="few">%s POZE</item>
+    </plurals>
+    <plurals name="chat_cues_video_count_label">
+        <item quantity="other">%s DE VIDEOCLIPURI</item>
+        <item quantity="one">%s VIDEOCLIP</item>
+        <item quantity="few">%s VIDEOCLIPURI</item>
+    </plurals>
+    <plurals name="comment_count">
+        <item quantity="other">%s comentarii</item>
+        <item quantity="one">%s comentariu</item>
+        <item quantity="few">%s comentarii</item>
+    </plurals>
+    <plurals name="content_pack_image">
+        <item quantity="other">%d DE POZE</item>
+        <item quantity="one">%d POZĂ</item>
+        <item quantity="few">%d POZE</item>
+    </plurals>
+    <plurals name="content_pack_select_all_max_reached_toast_plural">
+        <item quantity="other">Poți selecta până la %1$d de pachete de conținut</item>
+        <item quantity="one">Poți selecta până la %1$d pachet de conținut</item>
+        <item quantity="few">Poți selecta până la %1$d pachete de conținut</item>
+    </plurals>
+    <plurals name="content_pack_video">
+        <item quantity="other">%d DE VIDEOCLIPURI</item>
+        <item quantity="one">%d VIDEOCLIP</item>
+        <item quantity="few">%d VIDEOCLIPURI</item>
+    </plurals>
+    <plurals name="creator_statistics_thumbnail_pic_count">
+        <item quantity="other">%1$d de imagini</item>
+        <item quantity="one">%1$d imagine</item>
+        <item quantity="few">%1$d imagini</item>
+    </plurals>
+    <plurals name="creator_statistics_thumbnail_videos_count">
+        <item quantity="other">%1$d de videoclipuri</item>
+        <item quantity="one">%1$d videoclip</item>
+        <item quantity="few">%1$d videoclipuri</item>
+    </plurals>
+    <plurals name="custom_gifts_confirm_video_subtitle">
+        <item quantity="other">"Videoclipul dvs. depășește lungimea permisă.
+Se vor folosi doar primele %s secunde."</item>
+        <item quantity="one">"Videoclipul dvs. depășește lungimea permisă.
+Se va folosi doar prima %s secundă."</item>
+        <item quantity="few">"Videoclipul dvs. depășește lungimea permisă.
+Se vor folosi doar primele %s secunde."</item>
+    </plurals>
+    <plurals name="custom_gifts_guidelines_info_duration_limit">
+        <item quantity="other">Cadoul poate dura până la &lt;b>%s secunde&lt;/b></item>
+        <item quantity="one">Cadoul poate dura până la &lt;b>%s secundă&lt;/b></item>
+        <item quantity="few">Cadoul poate dura până la &lt;b>%s secunde&lt;/b></item>
+    </plurals>
+    <plurals name="custom_gifts_guidelines_info_monthly_limit">
+        <item quantity="other">ONE &lt;b>%1$s/%2$s&lt;/b> cadouri lunare rămase</item>
+        <item quantity="one">ONE &lt;b>%1$s/%2$s&lt;/b> cadou lunar rămas</item>
+        <item quantity="few">ONE &lt;b>%1$s/%2$s&lt;/b> cadouri lunare rămase</item>
+    </plurals>
+    <plurals name="dating_invite_dater_coupons_title">
+        <item quantity="other">Monede garantate în primele %1$d de minute!</item>
+        <item quantity="one">Monede garantate în primul %1$d minut!</item>
+        <item quantity="few">Monede garantate în primele %1$d minute!</item>
+    </plurals>
+    <plurals name="duration_days_plural">
+        <item quantity="other">%d zile</item>
+        <item quantity="one">%d zi</item>
+        <item quantity="few">%d zile</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="other">%d ore</item>
+        <item quantity="one">%d oră</item>
+        <item quantity="few">%d ore</item>
+    </plurals>
+    <plurals name="duration_hours_plural">
+        <item quantity="other">%d ore</item>
+        <item quantity="one">%d oră</item>
+        <item quantity="few">%d ore</item>
+    </plurals>
+    <plurals name="duration_minutes">
+        <item quantity="other">%d minute</item>
+        <item quantity="one">%d minut</item>
+        <item quantity="few">%d minute</item>
+    </plurals>
+    <plurals name="duration_minutes_plural">
+        <item quantity="other">%d minute</item>
+        <item quantity="one">%d minut</item>
+        <item quantity="few">%d minute</item>
+    </plurals>
+    <plurals name="duration_seconds_plural">
+        <item quantity="other">%d secunde</item>
+        <item quantity="one">%d secundă</item>
+        <item quantity="few">%d secunde</item>
+    </plurals>
+    <plurals name="err_gallery_limit_selected">
+        <item quantity="other">Poți selecta doar %1$d de fișiere</item>
+        <item quantity="one">Poți selecta doar %1$d fișier</item>
+        <item quantity="few">Poți selecta doar %1$d fișiere</item>
+    </plurals>
+    <plurals name="exo_controls_fastforward_by_amount_description">
+        <item quantity="other">Derulează rapid înainte cu %d de secunde</item>
+        <item quantity="one">Derulează rapid înainte cu %d secundă</item>
+        <item quantity="few">Derulează rapid înainte cu %d secunde</item>
+    </plurals>
+    <plurals name="exo_controls_rewind_by_amount_description">
+        <item quantity="other">Derulează înapoi cu %d de secunde</item>
+        <item quantity="one">Derulează înapoi cu %d secundă</item>
+        <item quantity="few">Derulează înapoi cu %d secunde</item>
+    </plurals>
+    <plurals name="followed_by_your_friends">
+        <item quantity="other">Vă urmăresc %d prieteni</item>
+        <item quantity="one">Vă urmărește %d prieten</item>
+        <item quantity="few">Vă urmăresc %d prieteni</item>
+    </plurals>
+    <plurals name="follower_title">
+        <item quantity="other">Urmăritori</item>
+        <item quantity="one">Urmăritor</item>
+        <item quantity="few">Urmăritori</item>
+    </plurals>
+    <plurals name="following_title">
+        <item quantity="other">Urmăresc</item>
+        <item quantity="one">Urmărește</item>
+        <item quantity="few">Urmăresc</item>
+    </plurals>
+    <plurals name="gallery_choose_at_least">
+        <item quantity="other">Selectează cel puțin %1$d de fișiere</item>
+        <item quantity="one">Selectează cel puțin %1$d fișier</item>
+        <item quantity="few">Selectează cel puțin %1$d fișiere</item>
+    </plurals>
+    <plurals name="hm_archived_moments_count">
+        <item quantity="other">Mai aveți %1$s momente în arhivă</item>
+        <item quantity="one">Mai aveți %1$s moment în arhivă</item>
+        <item quantity="few">Mai aveți %1$s momente în arhivă</item>
+    </plurals>
+    <plurals name="invite_and_earn_gifters_share_subtitle">
+        <item quantity="other">Primești %1$d%% în Diamante din tot ce cheltuiește un Donator nou invitat de tine pe Tango, timp de %2$d de luni</item>
+        <item quantity="one">Primești %1$d%% în Diamante din tot ce cheltuiește un Donator nou invitat de tine pe Tango, timp de %2$d lună.</item>
+        <item quantity="few">Primești %1$d%% în Diamante din tot ce cheltuiește un Donator nou invitat de tine pe Tango, timp de %2$d luni</item>
+    </plurals>
+    <plurals name="invite_and_earn_pitch">
+        <item quantity="other">Invită Sponsori și câștigă %1$d%% în Diamante din cheltuielile lor timp de %2$d de luni.</item>
+        <item quantity="one">Invită Sponsori și câștigă %1$d%% în Diamante din cheltuielile lor timp de %2$d lună.</item>
+        <item quantity="few">Invită Sponsori și câștigă %1$d%% în Diamante din cheltuielile lor timp de %2$d luni.</item>
+    </plurals>
+    <plurals name="language_preferences_minimum_limit">
+        <item quantity="other">Minimum %d de limbi</item>
+        <item quantity="one">Minimum %d limbă</item>
+        <item quantity="few">Minimum %d limbi</item>
+    </plurals>
+    <plurals name="like_count">
+        <item quantity="other">%s aprecieri</item>
+        <item quantity="one">%s apreciere</item>
+        <item quantity="few">%s aprecieri</item>
+    </plurals>
+    <plurals name="max_media_size_label_plural">
+        <item quantity="other">Selectați maximum %d fișiere</item>
+        <item quantity="one">Selectați maximum %d fișier</item>
+        <item quantity="few">Selectați maximum %d fișiere</item>
+    </plurals>
+    <plurals name="max_pinned_chat_count_message_plural">
+        <item quantity="other">Puteți fixa doar %d chaturi</item>
+        <item quantity="one">Puteți fixa doar %d chat</item>
+        <item quantity="few">Puteți fixa doar %d chaturi</item>
+    </plurals>
+    <plurals name="members_label_plural">
+        <item quantity="other">%s membri</item>
+        <item quantity="one">%s membru</item>
+        <item quantity="few">%s membri</item>
+    </plurals>
+    <plurals name="months_ago">
+        <item quantity="other">%1$d luni</item>
+        <item quantity="one">%1$d lună</item>
+        <item quantity="few">%1$d luni</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d de notificări noi</item>
+        <item quantity="one">%d notificare nouă</item>
+        <item quantity="few">%d notificări noi</item>
+    </plurals>
+    <plurals name="nickname_limitation_cooldown_days">
+        <item quantity="other">Îți poți schimba pseudonimul din nou în %1$d de zile</item>
+        <item quantity="one">Îți poți schimba pseudonimul din nou în %1$d zi</item>
+        <item quantity="few">Îți poți schimba pseudonimul din nou în %1$d zile</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_to_join">
+        <item quantity="other">participă la 1:1 · %s Monede</item>
+        <item quantity="one">participă la 1:1 · %s Monedă</item>
+        <item quantity="few">participă la 1:1 · %s Monede</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_to_start">
+        <item quantity="other">până începe 1:1 · %s de Monede</item>
+        <item quantity="one">până începe 1:1 · %s Monedă</item>
+        <item quantity="few">până începe 1:1 · %s Monede</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_waiting">
+        <item quantity="other">În așteptare · %s monede</item>
+        <item quantity="one">În așteptare · %s monedă</item>
+        <item quantity="few">În așteptare · %s monede</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_waiting_for_creator">
+        <item quantity="other">se așteaptă Creatorul · %s de Monede</item>
+        <item quantity="one">se așteaptă Creatorul · %s Monedă</item>
+        <item quantity="few">se așteaptă Creatorul · %s Monede</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_waiting_for_gifter">
+        <item quantity="other">se așteaptă Sponsorul · %s de Monede</item>
+        <item quantity="one">se așteaptă Sponsorul · %s Monedă</item>
+        <item quantity="few">se așteaptă Sponsorul · %s Monede</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_your_move">
+        <item quantity="other">E rândul tău! · %s de Monede</item>
+        <item quantity="one">E rândul tău! · %s Monedă</item>
+        <item quantity="few">E rândul tău! · %s Monede</item>
+    </plurals>
+    <plurals name="referrals_invite_creators_subtitle">
+        <item quantity="other">Primiți %1$d%%💎 din retragerile creatorilor recomandați timp de %2$d luni.</item>
+        <item quantity="one">Primiți %1$d%%💎 din retragerile creatorilor recomandați timp de %2$d lună.</item>
+        <item quantity="few">Primiți %1$d%%💎 din retragerile creatorilor recomandați timp de %2$d luni.</item>
+    </plurals>
+    <plurals name="referrals_invite_supporters_subtitle">
+        <item quantity="other">Primiți %1$d%%💎 din achizițiile susținătorilor recomandați timp de %2$d luni.</item>
+        <item quantity="one">Primiți %1$d%%💎 din achizițiile susținătorilor recomandați timp de %2$d lună.</item>
+        <item quantity="few">Primiți %1$d%%💎 din achizițiile susținătorilor recomandați timp de %2$d luni.</item>
+    </plurals>
+    <plurals name="referrals_v5_new_plural">
+        <item quantity="other">%d NOI</item>
+        <item quantity="one">%d NOU</item>
+        <item quantity="few">%d NOI</item>
+    </plurals>
+    <plurals name="select_countries_plural">
+        <item quantity="other">Selectați cel puțin %1$d țări</item>
+        <item quantity="one">Selectați cel puțin %1$d țară</item>
+        <item quantity="few">Selectați cel puțin %1$d țări</item>
+    </plurals>
+    <plurals name="send_n_messages_plural">
+        <item quantity="other">Trimiteți %d mesaje</item>
+        <item quantity="one">Trimiteți %d mesaj</item>
+        <item quantity="few">Trimiteți %d mesaje</item>
+    </plurals>
+    <plurals name="social_games_lucky_tickets_winners">
+        <item quantity="other">%1$d câștigători vor fi anunțați în maxim %2$d zile</item>
+        <item quantity="one">%1$d câștigător va fi anunțat în maxim %2$d zi</item>
+        <item quantity="few">%1$d câștigători vor fi anunțați în maxim %2$d zile</item>
+    </plurals>
+    <plurals name="start_premium_exclusive_fans">
+        <item quantity="other">+%1$d fani exclusivi</item>
+        <item quantity="one">+%1$d fan exclusiv</item>
+        <item quantity="few">+%1$d fani exclusivi</item>
+    </plurals>
+    <plurals name="start_premium_invite_limitation">
+        <item quantity="other">Poți să inviți %1$d persoane la Premium</item>
+        <item quantity="one">Poți să inviți %1$d persoană la Premium</item>
+        <item quantity="few">Poți să inviți %1$d persoane la Premium</item>
+    </plurals>
+    <plurals name="tc_message_select_actionbar_title_selected">
+        <item quantity="other">%d selectat</item>
+        <item quantity="one">%d selectat</item>
+        <item quantity="few">%d selectat</item>
+    </plurals>
+    <plurals name="vip_lounge_x_crowns_required_message">
+        <item quantity="other">de coroane necesare</item>
+        <item quantity="one">coroană necesară</item>
+        <item quantity="few">coroane necesare</item>
+    </plurals>
+    <plurals name="vip_store_item_subtitle_time_left">
+        <item quantity="other">Au mai rămas %d zile</item>
+        <item quantity="one">A rămas mai puțin de %d zi</item>
+        <item quantity="few">A mai rămas %d zi</item>
+    </plurals>
+    <plurals name="vip_store_purchase_plan_duration">
+        <item quantity="other">%d de zile</item>
+        <item quantity="one">%d zi</item>
+        <item quantity="few">%d zile</item>
+    </plurals>
+    <plurals name="wheel_sticker_maximum_actions">
+        <item quantity="other">Maximum %d acțiuni</item>
+        <item quantity="one">Maximum %d acțiune</item>
+        <item quantity="few">Maximum %d acțiuni</item>
+    </plurals>
+    <plurals name="wheel_sticker_minimum_actions">
+        <item quantity="other">Minimum %d acțiuni</item>
+        <item quantity="one">Minimum %d acțiune</item>
+        <item quantity="few">Minimum %d acțiuni</item>
+    </plurals>
+</resources>

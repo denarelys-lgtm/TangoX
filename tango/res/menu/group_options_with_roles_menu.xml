@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:icon="@drawable/image_stroke" android:id="@id/mediaLibrary" android:title="@string/chat_media" app:showAsAction="never" />
+    <item android:icon="@drawable/settings_stroke" android:id="@id/manageGroup" android:title="@string/chat_group_roles_manage_group" app:showAsAction="never" />
+    <item android:icon="@drawable/users_stroke" android:id="@id/members" android:title="@string/chat_group_roles_members" app:showAsAction="never" />
+    <item android:icon="@drawable/sound_stroke" android:id="@id/muteChat" android:title="@string/chat_list_menu_unmute" app:showAsAction="never" />
+    <item android:icon="@drawable/flag_stroke" android:id="@id/report" android:title="@string/history_report_button" app:showAsAction="never" />
+    <item android:icon="@drawable/logout_stroke_mirrorable" android:id="@id/leaveChat" android:title="@string/chat_group_roles_leave" app:showAsAction="never" />
+    <item android:icon="@drawable/delete_stroke" android:id="@id/deleteGroupForAll" android:title="@string/chat_group_roles_delete" app:showAsAction="never" />
+</menu>

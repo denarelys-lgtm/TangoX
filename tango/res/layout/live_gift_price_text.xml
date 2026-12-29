@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView android:textSize="@dimen/gift_drawer_gift_price_text_size" android:ellipsize="end" android:gravity="center|top" android:id="@id/gift_price" android:layout_width="fill_parent" android:layout_height="24.0dip" android:layout_marginTop="@dimen/gift_drawer_item_image_size" android:maxLines="1" android:includeFontPadding="false" app:layout_constraintStart_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/TextAppearance_LiveGift.GiftPrice"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />

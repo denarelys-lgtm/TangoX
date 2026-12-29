@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView android:textAppearance="@style/Paragraph1" android:textColor="@color/color_tango" android:gravity="center_vertical" android:id="@id/button_add_admins_recycler" android:tag="layout/item_add_administrator_0" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="@dimen/item_family_member_height" android:foreground="?selectableItemBackground" android:text="@string/add_admins" android:drawablePadding="16.0dip" android:paddingHorizontal="24.0dip" app:drawableStartCompat="@drawable/ic_add_shield_48" app:drawableTint="@color/color_tango"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />

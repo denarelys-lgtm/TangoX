@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="19.0dip" android:width="14.0dip" android:viewportWidth="14.0" android:viewportHeight="19.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <group>
+        <clip-path android:pathData="M2.2773,2.7695l5.27,-0.9292l1.4188,8.0463l-5.27,0.9292z" />
+        <path android:fillColor="@drawable/$ic_leaderbord_medal__0" android:pathData="M3.4549,9.4477L2.451,3.7543C2.3551,3.2104 2.7183,2.6918 3.2622,2.5959L6.2647,2.0665C6.8086,1.9705 7.3272,2.3337 7.4231,2.8776L8.427,8.5709C8.5229,9.1148 8.1598,9.6335 7.6159,9.7294L6.1104,9.9949L4.6133,10.2588C4.0694,10.3547 3.5508,9.9916 3.4549,9.4477Z" />
+        <path android:fillColor="@drawable/$ic_leaderbord_medal__1" android:pathData="M6.872,9.5364L5.4906,1.7017L3.803,1.9993L5.1845,9.834L6.0301,9.6849L6.872,9.5364Z" />
+        <path android:fillColor="@drawable/$ic_leaderbord_medal__2" android:pathData="M6.872,9.5364L5.4906,1.7017L3.803,1.9993L5.1845,9.834L6.0301,9.6849L6.872,9.5364Z" android:fillAlpha="0.3" />
+        <path android:fillColor="#00000000" android:pathData="M6.872,9.5364L5.4906,1.7017L3.803,1.9993L5.1845,9.834L6.0301,9.6849L6.872,9.5364Z" android:strokeColor="@drawable/$ic_leaderbord_medal__3" android:strokeWidth="0.5" />
+    </group>
+    <group>
+        <clip-path android:pathData="M6.4043,0.9238l5.2141,1.2038l-1.8379,7.961l-5.2141,-1.2038z" />
+        <path android:fillColor="@drawable/$ic_leaderbord_medal__4" android:pathData="M4.8789,7.5312L6.1793,1.8982C6.3036,1.3601 6.8405,1.0245 7.3787,1.1488L10.3494,1.8346C10.8875,1.9589 11.223,2.4958 11.0988,3.0339L9.7983,8.6669C9.6741,9.2051 9.1371,9.5406 8.599,9.4163L7.1095,9.0725L5.6283,8.7305C5.0902,8.6063 4.7546,8.0693 4.8789,7.5312Z" />
+        <path android:fillColor="@drawable/$ic_leaderbord_medal__5" android:pathData="M8.0239,8.9562L9.8134,1.2049L8.0754,0.8037L6.2859,8.555L7.1568,8.756L8.0239,8.9562Z" />
+        <path android:fillColor="@drawable/$ic_leaderbord_medal__6" android:pathData="M8.0239,8.9562L9.8134,1.2049L8.0754,0.8037L6.2859,8.555L7.1568,8.756L8.0239,8.9562Z" android:fillAlpha="0.3" />
+        <path android:fillColor="#00000000" android:pathData="M8.0239,8.9562L9.8134,1.2049L8.0754,0.8037L6.2859,8.555L7.1568,8.756L8.0239,8.9562Z" android:strokeColor="@drawable/$ic_leaderbord_medal__7" android:strokeWidth="0.5" />
+    </group>
+    <path android:fillColor="@drawable/$ic_leaderbord_medal__8" android:pathData="M7,12m-7,0a7,7 0,1 1,14 0a7,7 0,1 1,-14 0" />
+    <path android:fillColor="@drawable/$ic_leaderbord_medal__9" android:pathData="M7,12m-7,0a7,7 0,1 1,14 0a7,7 0,1 1,-14 0" android:fillAlpha="0.3" />
+    <path android:fillColor="@drawable/$ic_leaderbord_medal__10" android:pathData="M7,12m-5.8,0a5.8,5.8 0,1 1,11.6 0a5.8,5.8 0,1 1,-11.6 0" android:strokeColor="@drawable/$ic_leaderbord_medal__11" android:strokeWidth="0.4" />
+</vector>

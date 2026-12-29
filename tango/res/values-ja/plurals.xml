@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="account_temporary_expiration_days">
+        <item quantity="other">"%d日後に
+利用停止が解除されます"</item>
+    </plurals>
+    <plurals name="add_media_packs_plural">
+        <item quantity="other">%1$d のコンテンツパックを追加</item>
+    </plurals>
+    <plurals name="attach_media_button_text">
+        <item quantity="other">%1$d ファイルを添付</item>
+    </plurals>
+    <plurals name="bc_challenges_goal_diamonds_plural">
+        <item quantity="other">%d個のDiamond</item>
+    </plurals>
+    <plurals name="bc_challenges_goal_followers_plural">
+        <item quantity="other">%d人のフォロワー</item>
+    </plurals>
+    <plurals name="bc_challenges_goal_viewers_plural">
+        <item quantity="other">閲覧数：%d</item>
+    </plurals>
+    <plurals name="bell_notifications_new_followers">
+        <item quantity="other">%s人のフォロワー</item>
+    </plurals>
+    <plurals name="bell_notifications_new_gifts_in_posts">
+        <item quantity="other">投稿における%s件のギフト</item>
+    </plurals>
+    <plurals name="bell_notifications_new_subscribers">
+        <item quantity="other">%s件のサブスクリプション</item>
+    </plurals>
+    <plurals name="blocked_countries_hint_toast">
+        <item quantity="other">%1$dか国まで選択できます</item>
+    </plurals>
+    <plurals name="blocked_countries_success_days_toast">
+        <item quantity="other">非表示の国が更新されました。この設定は%1$d日後に再び変更できるようになります。</item>
+    </plurals>
+    <plurals name="blocked_countries_success_hours_toast">
+        <item quantity="other">非表示の国が更新されました。この設定は%1$d時間後に再び変更できるようになります。</item>
+    </plurals>
+    <plurals name="chat_cues_photo_count_label">
+        <item quantity="other">%s枚の写真</item>
+    </plurals>
+    <plurals name="chat_cues_video_count_label">
+        <item quantity="other">%s本のビデオ</item>
+    </plurals>
+    <plurals name="comment_count">
+        <item quantity="other">%s件のコメント</item>
+    </plurals>
+    <plurals name="content_pack_image">
+        <item quantity="other">%d 枚の写真</item>
+    </plurals>
+    <plurals name="content_pack_select_all_max_reached_toast_plural">
+        <item quantity="other">最大 %1$d のコンテンツパックを選択できます</item>
+    </plurals>
+    <plurals name="content_pack_video">
+        <item quantity="other">%d 本の動画</item>
+    </plurals>
+    <plurals name="creator_statistics_thumbnail_pic_count">
+        <item quantity="other">%1$d 枚の画像</item>
+    </plurals>
+    <plurals name="creator_statistics_thumbnail_videos_count">
+        <item quantity="other">%1$d 動画</item>
+    </plurals>
+    <plurals name="custom_gift_create_magic_subtitle">
+        <item quantity="other">試行回数残り%1$d回</item>
+    </plurals>
+    <plurals name="custom_gifts_confirm_video_subtitle">
+        <item quantity="other">"動画の長さが上限を超えています。
+最初の%s秒のみが使用されます。"</item>
+    </plurals>
+    <plurals name="custom_gifts_guidelines_info_duration_limit">
+        <item quantity="other">ギフトは最大&lt;b>%s秒&lt;/b>までです</item>
+    </plurals>
+    <plurals name="custom_gifts_guidelines_info_monthly_limit">
+        <item quantity="other">今月のギフトは残り&lt;b>%1$s/%2$s&lt;/b>です</item>
+    </plurals>
+    <plurals name="dating_invite_dater_coupons_title">
+        <item quantity="other">最初の %1$d 分間でコインを確実に獲得！</item>
+    </plurals>
+    <plurals name="duration_days_plural">
+        <item quantity="other">%d日</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="other">%d時間</item>
+    </plurals>
+    <plurals name="duration_hours_plural">
+        <item quantity="other">%d時間</item>
+    </plurals>
+    <plurals name="duration_minutes">
+        <item quantity="other">%d分</item>
+    </plurals>
+    <plurals name="duration_minutes_plural">
+        <item quantity="other">%d分</item>
+    </plurals>
+    <plurals name="duration_seconds_plural">
+        <item quantity="other">%d秒</item>
+    </plurals>
+    <plurals name="err_gallery_limit_selected">
+        <item quantity="other">[%1$1]個のファイルしか選択できません</item>
+    </plurals>
+    <plurals name="exo_controls_fastforward_by_amount_description">
+        <item quantity="other">%d 秒早送り</item>
+        <item quantity="one">%d 秒早送り</item>
+    </plurals>
+    <plurals name="exo_controls_rewind_by_amount_description">
+        <item quantity="other">%d 秒巻き戻し</item>
+        <item quantity="one">%d 秒巻き戻し</item>
+    </plurals>
+    <plurals name="followed_by_your_friends">
+        <item quantity="other">あなたの%d人の友達がフォローしています</item>
+    </plurals>
+    <plurals name="follower_title">
+        <item quantity="other">フォロワー</item>
+    </plurals>
+    <plurals name="following_title">
+        <item quantity="other">フォロー中</item>
+    </plurals>
+    <plurals name="gallery_choose_at_least">
+        <item quantity="other">ファイルを%1$d個以上選択してください</item>
+    </plurals>
+    <plurals name="hm_archived_moments_count">
+        <item quantity="other">アーカイブにその他%1$s件のMomentがあります。</item>
+    </plurals>
+    <plurals name="invite_and_earn_gifters_share_subtitle">
+        <item quantity="other">%2$dか月間、Tangoに招待した新しいギフターによる消費額の%1$d%% をダイヤモンドで獲得できます</item>
+    </plurals>
+    <plurals name="invite_and_earn_pitch">
+        <item quantity="other">ギフターを招待して、%2$dか月間の消費額の%1$d%%をダイヤモンドで獲得しましょう</item>
+    </plurals>
+    <plurals name="language_preferences_minimum_limit">
+        <item quantity="other">%dか国語以上</item>
+    </plurals>
+    <plurals name="like_count">
+        <item quantity="other">%s件のいいね！</item>
+    </plurals>
+    <plurals name="max_media_size_label_plural">
+        <item quantity="other">最大%d件のファイルを選択</item>
+    </plurals>
+    <plurals name="max_pinned_chat_count_message_plural">
+        <item quantity="other">最大%d件のチャットをピン留めできます</item>
+    </plurals>
+    <plurals name="members_label_plural">
+        <item quantity="other">%s人のメンバー</item>
+    </plurals>
+    <plurals name="months_ago">
+        <item quantity="other">%1$dか月</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d 件の新しい通知</item>
+        <item quantity="one">%d 件の新しい通知</item>
+    </plurals>
+    <plurals name="nickname_limitation_cooldown_days">
+        <item quantity="other">%1$d日後にまたニックネームを変更できるようになります</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_to_join">
+        <item quantity="other">1対1に参加 · %s コイン</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_to_start">
+        <item quantity="other">1対1を始める · %s コイン</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_waiting">
+        <item quantity="other">待機中 · %s コイン</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_waiting_for_creator">
+        <item quantity="other">クリエイターを待機中 · %s コイン</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_waiting_for_gifter">
+        <item quantity="other">ギフターを待っています · %s コイン</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_your_move">
+        <item quantity="other">あなたの番！ · %s コイン</item>
+    </plurals>
+    <plurals name="referrals_invite_creators_subtitle">
+        <item quantity="other">紹介したクリエイターの出金額の%1$d%%💎を%2$dか月間獲得できます</item>
+    </plurals>
+    <plurals name="referrals_invite_supporters_subtitle">
+        <item quantity="other">紹介したサポーターの購入金額の%1$d%%💎を%2$dか月間獲得できます</item>
+    </plurals>
+    <plurals name="referrals_v5_new_plural">
+        <item quantity="other">件新着 %d</item>
+    </plurals>
+    <plurals name="select_countries_plural">
+        <item quantity="other">少なくとも %1$d 国を選択してください</item>
+    </plurals>
+    <plurals name="send_n_messages_plural">
+        <item quantity="other">%d件のメッセージを送信</item>
+    </plurals>
+    <plurals name="social_games_lucky_tickets_winners">
+        <item quantity="other">%1$d 名の受賞者は %2$d 日以内に発表されます</item>
+    </plurals>
+    <plurals name="start_premium_exclusive_fans">
+        <item quantity="other">+%1$d人の限定ファン</item>
+    </plurals>
+    <plurals name="start_premium_invite_limitation">
+        <item quantity="other">最大%1$d名をPremiumへ招待できます</item>
+    </plurals>
+    <plurals name="tc_message_select_actionbar_title_selected">
+        <item quantity="other">%dが選択されました</item>
+    </plurals>
+    <plurals name="vip_lounge_x_crowns_required_message">
+        <item quantity="other">%1$d 個の王冠が必要</item>
+    </plurals>
+    <plurals name="vip_store_item_subtitle_time_left">
+        <item quantity="other">残り%1$d日</item>
+    </plurals>
+    <plurals name="vip_store_purchase_plan_duration">
+        <item quantity="other">%d 日</item>
+    </plurals>
+    <plurals name="wheel_sticker_maximum_actions">
+        <item quantity="other">最大%d件のアクション</item>
+    </plurals>
+    <plurals name="wheel_sticker_minimum_actions">
+        <item quantity="other">最小%d件のアクション</item>
+    </plurals>
+</resources>

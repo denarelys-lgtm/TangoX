@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <me.tango.widget.ProgressButton android:id="@id/btnProgress" android:layout_width="fill_parent" android:layout_height="@dimen/margin_56dp" style="@style/LargeButton.Primary" />
+    <FrameLayout android:id="@id/shimmerFrameContainer" android:background="?pricePointListBackground" android:layout_width="fill_parent" android:layout_height="@dimen/message_offers_proposition_height">
+        <me.tango.widget.shimmer.AppShimmerFrameLayout android:id="@id/shimmerFrameLayout" android:layout_width="fill_parent" android:layout_height="fill_parent" app:shimmer_auto_start="false">
+            <include android:layout_width="fill_parent" android:layout_height="fill_parent" layout="@layout/message_offer_proposition_item_shimmer" />
+        </me.tango.widget.shimmer.AppShimmerFrameLayout>
+    </FrameLayout>
+    <androidx.recyclerview.widget.RecyclerView android:orientation="vertical" android:id="@id/rvPropositions" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" />
+</merge>

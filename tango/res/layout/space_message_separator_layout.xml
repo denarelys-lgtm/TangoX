@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.widget.Space android:tag="layout/space_message_separator_layout_0" android:layout_width="fill_parent" android:layout_height="@dimen/margin_6dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

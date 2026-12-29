@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ScrollView android:id="@id/scroll_content" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+        <LinearLayout android:orientation="vertical" android:paddingBottom="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingHorizontal="16.0dip">
+            <FrameLayout android:layout_width="fill_parent" android:layout_height="230.0dip">
+                <androidx.media3.ui.PlayerView android:id="@id/player_view" android:background="@color/transparent" android:layout_width="fill_parent" android:layout_height="fill_parent" android:alpha="0.99" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/toolbar" app:player_layout_id="@layout/player_view" app:surface_type="texture_view" />
+                <com.facebook.drawee.view.SimpleDraweeView android:id="@id/thumb" android:layout_width="fill_parent" android:layout_height="fill_parent" app:actualImageScaleType="fitCenter" app:layout_constraintBottom_toBottomOf="@id/player_view" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="@id/player_view" />
+                <ImageView android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_play_button" />
+            </FrameLayout>
+            <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margin_16dp">
+                <TextView android:textColor="@color/color_primary" android:id="@id/title" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/custom_gifts_guidelines_title" android:layout_weight="1.0" style="@style/Hero4" />
+                <TextView android:textColor="@color/color_primary" android:gravity="center" android:layout_gravity="center" android:id="@id/vipStatus" android:background="@drawable/bg_round_corners_16_color_secondary_background" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:drawablePadding="4.0dip" android:paddingHorizontal="6.0dip" android:paddingVertical="2.0dip" style="@style/Paragraph3" />
+            </LinearLayout>
+            <include android:id="@id/gifts_limit" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margin_8dp" layout="@layout/item_guideline_layout" />
+            <include android:id="@id/gifts_duration" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margin_8dp" layout="@layout/item_guideline_layout" />
+            <include android:id="@id/gifts_limitations" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margin_8dp" layout="@layout/item_guideline_layout" />
+        </LinearLayout>
+    </ScrollView>
+    <FrameLayout android:id="@id/button_container" android:background="@color/color_background" android:padding="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent">
+        <com.google.android.material.button.MaterialButton android:id="@id/got_it_button" android:layout_width="fill_parent" android:layout_height="56.0dip" android:text="@string/redeem_got_it" app:iconGravity="textStart" app:iconSize="32.0dip" app:iconTint="@color/color_label_cta" style="@style/SmallButton.Primary" />
+    </FrameLayout>
+</LinearLayout>

@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.drawee.view.SimpleDraweeView android:id="@id/fallbackGiftAnimationView" android:visibility="gone" android:layout_width="@dimen/fallback_gift_animation_view_size" android:layout_height="@dimen/fallback_gift_animation_view_size" android:scaleType="fitCenter"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />

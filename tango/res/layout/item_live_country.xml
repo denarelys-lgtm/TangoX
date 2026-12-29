@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:tag="layout/item_live_country_0" android:layout_width="fill_parent" android:layout_height="44.0dip" android:paddingHorizontal="16.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <CheckBox android:tag="binding_1" android:layout_width="@dimen/checkbox_small_size" android:layout_height="@dimen/checkbox_small_size" style="@style/TangoCheckBox" />
+    <com.facebook.drawee.view.SimpleDraweeView android:tag="binding_2" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginStart="6.0dip" app:roundAsCircle="true" />
+    <TextView android:textColor="?colorPrimary" android:tag="binding_3" android:layout_width="0.0dip" android:layout_height="wrap_content" android:maxLines="1" android:singleLine="true" android:layout_weight="1.0" android:layout_marginStart="8.0dip" style="@style/Paragraph2" />
+    <TextView android:textColor="?colorPrimary" android:tag="binding_4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="68.0dip" android:singleLine="true" android:includeFontPadding="false" android:drawablePadding="6.0dip" android:layout_marginStart="8.0dip" app:drawableStartCompat="@drawable/ic_live_country_streams" app:drawableTint="?colorPrimary" style="@style/Paragraph5" />
+</LinearLayout>

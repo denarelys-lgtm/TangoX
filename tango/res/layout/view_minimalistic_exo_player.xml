@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.facebook.drawee.view.SimpleDraweeView android:id="@id/image_view_preview" android:tag="layout/view_minimalistic_exo_player_0" android:layout_width="fill_parent" android:layout_height="fill_parent" app:actualImageScaleType="centerCrop" />
+    <me.tango.feed.presentation.view.TextViewDuration android:layout_gravity="end|bottom|center" android:id="@id/text_view_current_time" android:tag="layout/view_minimalistic_exo_player_1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/view_minimalistic_exo_player_text_view_timeline_margin" style="@style/MiscMini" />
+    <ImageButton android:layout_gravity="start|bottom|center" android:id="@id/image_button_sound" android:tag="layout/view_minimalistic_exo_player_2" android:background="?selectableItemBackgroundBorderless" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_margin="8.0dip" android:src="@drawable/background_video_sound" />
+</merge>

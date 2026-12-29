@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<me.tango.widget.statusstate.StatusStateView android:tag="layout/item_arhived_moments_0" android:layout_width="fill_parent" android:layout_height="wrap_content" app:status_action_button_text="@string/hm_go_to_archive" app:status_icon="@drawable/inbox_stroke"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />

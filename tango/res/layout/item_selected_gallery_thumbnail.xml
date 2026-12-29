@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginHorizontal="4.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.banuba.sdk.core.ui.widget.RoundedImageView android:id="@id/selectedThumbnailImageView" android:layout_width="64.0dip" android:layout_height="85.0dip" android:scaleType="centerCrop" android:contentDescription="@null" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:radius="12.0dip" />
+    <TextView android:textSize="10.0sp" android:id="@id/selectedDurationLabelView" android:background="@drawable/ve_bg_gallery_item_duration" android:paddingHorizontal="6.0dip" app:layout_constraintBottom_toBottomOf="@id/selectedThumbnailImageView" app:layout_constraintEnd_toEndOf="@id/selectedThumbnailImageView" style="?selectedGalleryItemTextStyle" />
+    <ImageView android:id="@id/selectedDeleteButton" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginTop="4.0dip" android:src="@drawable/ve_close_selection_background" android:contentDescription="@null" android:layout_marginEnd="4.0dip" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:tag="layout/fragment_social_games_live_chat_0" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/tapCatcher" android:background="#01ffffff" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <View android:background="@drawable/bg_chat_transparent_gradient" android:layout_width="fill_parent" android:layout_height="0.0dip" app:layout_constraintBottom_toTopOf="@id/chatInput" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="@id/messagesList" />
+    <androidx.recyclerview.widget.RecyclerView android:layout_gravity="start|bottom|center" android:id="@id/messagesList" android:layout_width="300.0dip" android:layout_height="40.0dip" android:layout_marginBottom="8.0dip" app:layout_constraintBottom_toTopOf="@id/chatInput" app:layout_constraintStart_toStartOf="parent" />
+    <FrameLayout android:layout_gravity="start|bottom|center" android:id="@id/view_scroll_for_more" android:background="@drawable/bg_scroll_for_more_gradient" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="44.0dip" app:layout_constraintBottom_toBottomOf="@id/messagesList" app:layout_constraintEnd_toEndOf="@id/messagesList" app:layout_constraintStart_toStartOf="@id/messagesList">
+        <ImageView android:layout_gravity="center" android:layout_width="32.0dip" android:layout_height="32.0dip" android:src="@drawable/ic_chev_big_24_down" app:tint="@color/color_global_white" />
+    </FrameLayout>
+    <androidx.compose.ui.platform.ComposeView android:id="@id/chatInput" android:background="@color/black_shader_tint_90" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

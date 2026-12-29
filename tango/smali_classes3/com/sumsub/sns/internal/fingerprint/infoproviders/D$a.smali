@@ -1,0 +1,155 @@
+.class public final Lcom/sumsub/sns/internal/fingerprint/infoproviders/D$a;
+.super Lkotlin/jvm/internal/Lambda;
+.source "SourceFile"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function0;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/sumsub/sns/internal/fingerprint/infoproviders/D;->a()Ljava/util/List;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lkotlin/jvm/internal/Lambda;",
+        "Lkotlin/jvm/functions/Function0<",
+        "Ljava/util/List<",
+        "+",
+        "Lcom/sumsub/sns/internal/fingerprint/infoproviders/B;",
+        ">;>;"
+    }
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000\u000c\n\u0002\u0010 \n\u0002\u0018\u0002\n\u0002\u0008\u0002\u0010\u0002\u001a\u0008\u0012\u0004\u0012\u00020\u00010\u0000H\n\u00a2\u0006\u0004\u0008\u0002\u0010\u0003"
+    }
+    d2 = {
+        "",
+        "Lcom/sumsub/sns/internal/fingerprint/infoproviders/B;",
+        "a",
+        "()Ljava/util/List;"
+    }
+    k = 0x3
+    mv = {
+        0x1,
+        0x9,
+        0x0
+    }
+.end annotation
+
+
+# instance fields
+.field public final synthetic a:Lcom/sumsub/sns/internal/fingerprint/infoproviders/D;
+
+
+# direct methods
+.method public constructor <init>(Lcom/sumsub/sns/internal/fingerprint/infoproviders/D;)V
+    .locals 0
+
+    iput-object p1, p0, Lcom/sumsub/sns/internal/fingerprint/infoproviders/D$a;->a:Lcom/sumsub/sns/internal/fingerprint/infoproviders/D;
+
+    const/4 p1, 0x0
+
+    invoke-direct {p0, p1}, Lkotlin/jvm/internal/Lambda;-><init>(I)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a()Ljava/util/List;
+    .locals 4
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/util/List<",
+            "Lcom/sumsub/sns/internal/fingerprint/infoproviders/B;",
+            ">;"
+        }
+    .end annotation
+
+    iget-object p0, p0, Lcom/sumsub/sns/internal/fingerprint/infoproviders/D$a;->a:Lcom/sumsub/sns/internal/fingerprint/infoproviders/D;
+
+    invoke-static {p0}, Lcom/sumsub/sns/internal/fingerprint/infoproviders/D;->a(Lcom/sumsub/sns/internal/fingerprint/infoproviders/D;)Landroid/hardware/SensorManager;
+
+    move-result-object p0
+
+    if-eqz p0, :cond_1
+
+    const/4 v0, -0x1
+
+    invoke-virtual {p0, v0}, Landroid/hardware/SensorManager;->getSensorList(I)Ljava/util/List;
+
+    move-result-object p0
+
+    if-eqz p0, :cond_1
+
+    new-instance v0, Ljava/util/ArrayList;
+
+    const/16 v1, 0xa
+
+    invoke-static {p0, v1}, Lha8;->r(Ljava/lang/Iterable;I)I
+
+    move-result v1
+
+    invoke-direct {v0, v1}, Ljava/util/ArrayList;-><init>(I)V
+
+    invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
+
+    move-result-object p0
+
+    :goto_0
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_0
+
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Landroid/hardware/Sensor;
+
+    new-instance v2, Lcom/sumsub/sns/internal/fingerprint/infoproviders/B;
+
+    invoke-virtual {v1}, Landroid/hardware/Sensor;->getName()Ljava/lang/String;
+
+    move-result-object v3
+
+    invoke-virtual {v1}, Landroid/hardware/Sensor;->getVendor()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-direct {v2, v3, v1}, Lcom/sumsub/sns/internal/fingerprint/infoproviders/B;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+
+    invoke-virtual {v0, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    goto :goto_0
+
+    :cond_0
+    return-object v0
+
+    :cond_1
+    sget-object p0, Llqh;->a:Llqh;
+
+    return-object p0
+.end method
+
+.method public bridge synthetic invoke()Ljava/lang/Object;
+    .locals 0
+
+    invoke-virtual {p0}, Lcom/sumsub/sns/internal/fingerprint/infoproviders/D$a;->a()Ljava/util/List;
+
+    move-result-object p0
+
+    return-object p0
+.end method

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="64.0dip" android:layout_height="64.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.banuba.sdk.core.ui.widget.BorderedDraweeView android:id="@id/effectImageView" android:layout_width="@dimen/icon_size_56" android:layout_height="@dimen/icon_size_56" android:layout_marginTop="20.0dip" app:bordered_drawee_corner_radius="10.0dip" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" />
+    <ImageView android:id="@id/deleteBtn" android:padding="2.0dip" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/ve_ic_close_with_bg_small" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <TextView android:textSize="11.0sp" android:textColor="@color/white" android:id="@id/durationTV" android:background="@drawable/ve_bg_camera_record_range" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="4.0dip" android:fontFamily="@font/lato_bold" android:paddingHorizontal="6.0dip" app:layout_constraintBottom_toBottomOf="@id/effectImageView" app:layout_constraintEnd_toEndOf="@id/effectImageView" />
+</androidx.constraintlayout.widget.ConstraintLayout>

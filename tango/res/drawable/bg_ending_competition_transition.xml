@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animation-list android:id="@id/colors_transition" android:oneshot="false"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:duration="500" android:drawable="@drawable/bg_competition_timer" />
+    <item android:duration="500" android:drawable="@drawable/bg_ending_competition_timer_new_design" />
+</animation-list>

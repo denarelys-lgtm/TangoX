@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:tag="layout/view_dating_profile_skeleton_0" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <me.tango.widget.shimmer.AppShimmerFrameLayout android:id="@id/loading" android:tag="binding_1" android:layout_width="fill_parent" android:layout_height="wrap_content" app:shimmer_auto_start="true">
+        <View android:id="@id/view_1" android:background="@drawable/bg_shimmer_item_rounded_16" android:layout_width="234.0dip" android:layout_height="28.0dip" android:layout_marginStart="16.0dip" />
+        <View android:id="@id/view_2" android:background="@drawable/bg_shimmer_item_rounded_16" android:layout_width="234.0dip" android:layout_height="28.0dip" android:layout_marginTop="56.0dip" android:layout_marginStart="16.0dip" />
+        <View android:id="@id/view_3" android:background="@drawable/bg_shimmer_item_rounded_16" android:layout_width="78.0dip" android:layout_height="32.0dip" android:layout_marginTop="96.0dip" android:layout_marginStart="16.0dip" />
+        <View android:id="@id/view_4" android:background="@drawable/bg_shimmer_item_rounded_16" android:layout_width="64.0dip" android:layout_height="32.0dip" android:layout_marginTop="96.0dip" android:layout_marginStart="106.0dip" />
+        <View android:id="@id/view_5" android:background="@drawable/bg_shimmer_item_rounded_16" android:layout_width="136.0dip" android:layout_height="28.0dip" android:layout_marginTop="152.0dip" android:layout_marginStart="16.0dip" />
+        <View android:id="@id/view_6" android:background="@drawable/bg_shimmer_item_rounded_16" android:layout_width="64.0dip" android:layout_height="32.0dip" android:layout_marginTop="192.0dip" android:layout_marginStart="16.0dip" />
+        <View android:id="@id/view_7" android:background="@drawable/bg_shimmer_item_rounded_16" android:layout_width="168.0dip" android:layout_height="28.0dip" android:layout_marginTop="248.0dip" android:layout_marginStart="16.0dip" />
+        <View android:id="@id/view_8" android:background="@drawable/bg_shimmer_item_rounded_16" android:layout_width="132.0dip" android:layout_height="32.0dip" android:layout_marginTop="288.0dip" android:layout_marginStart="16.0dip" />
+    </me.tango.widget.shimmer.AppShimmerFrameLayout>
+    <com.google.android.material.button.MaterialButton android:enabled="false" android:layout_gravity="bottom" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dip" android:text="@string/save" android:textDirection="locale" android:layout_marginStart="16.0dip" android:layout_marginEnd="16.0dip" style="@style/LargeButton.Primary" />
+</FrameLayout>

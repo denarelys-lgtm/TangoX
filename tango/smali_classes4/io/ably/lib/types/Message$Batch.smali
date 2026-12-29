@@ -1,0 +1,201 @@
+.class public Lio/ably/lib/types/Message$Batch;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lio/ably/lib/types/Message;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x9
+    name = "Batch"
+.end annotation
+
+
+# instance fields
+.field public channels:[Ljava/lang/String;
+
+.field public messages:[Lio/ably/lib/types/Message;
+
+
+# direct methods
+.method public constructor <init>(Ljava/lang/String;[Lio/ably/lib/types/Message;)V
+    .locals 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    const/4 v0, 0x0
+
+    if-eqz p1, :cond_1
+
+    invoke-virtual {p1}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v1
+
+    if-nez v1, :cond_1
+
+    if-eqz p2, :cond_0
+
+    array-length v1, p2
+
+    if-eqz v1, :cond_0
+
+    filled-new-array {p1}, [Ljava/lang/String;
+
+    move-result-object p1
+
+    iput-object p1, p0, Lio/ably/lib/types/Message$Batch;->channels:[Ljava/lang/String;
+
+    iput-object p2, p0, Lio/ably/lib/types/Message$Batch;->messages:[Lio/ably/lib/types/Message;
+
+    return-void
+
+    :cond_0
+    const-string p0, "A Batch spec cannot have an empty set of messages"
+
+    invoke-static {p0}, Lj42;->q(Ljava/lang/String;)V
+
+    throw v0
+
+    :cond_1
+    const-string p0, "A Batch spec cannot have an empty set of channels"
+
+    invoke-static {p0}, Lj42;->q(Ljava/lang/String;)V
+
+    throw v0
+.end method
+
+.method public constructor <init>(Ljava/util/Collection;Ljava/util/Collection;)V
+    .locals 2
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/Collection<",
+            "Ljava/lang/String;",
+            ">;",
+            "Ljava/util/Collection<",
+            "Lio/ably/lib/types/Message;",
+            ">;)V"
+        }
+    .end annotation
+
+    const/4 v0, 0x0
+
+    .line 45
+    new-array v1, v0, [Ljava/lang/String;
+
+    invoke-interface {p1, v1}, Ljava/util/Collection;->toArray([Ljava/lang/Object;)[Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, [Ljava/lang/String;
+
+    new-array v0, v0, [Lio/ably/lib/types/Message;
+
+    invoke-interface {p2, v0}, Ljava/util/Collection;->toArray([Ljava/lang/Object;)[Ljava/lang/Object;
+
+    move-result-object p2
+
+    check-cast p2, [Lio/ably/lib/types/Message;
+
+    invoke-direct {p0, p1, p2}, Lio/ably/lib/types/Message$Batch;-><init>([Ljava/lang/String;[Lio/ably/lib/types/Message;)V
+
+    return-void
+.end method
+
+.method public constructor <init>([Ljava/lang/String;[Lio/ably/lib/types/Message;)V
+    .locals 2
+
+    .line 38
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    const/4 v0, 0x0
+
+    if-eqz p1, :cond_1
+
+    .line 39
+    array-length v1, p1
+
+    if-eqz v1, :cond_1
+
+    if-eqz p2, :cond_0
+
+    .line 40
+    array-length v1, p2
+
+    if-eqz v1, :cond_0
+
+    .line 41
+    iput-object p1, p0, Lio/ably/lib/types/Message$Batch;->channels:[Ljava/lang/String;
+
+    .line 42
+    iput-object p2, p0, Lio/ably/lib/types/Message$Batch;->messages:[Lio/ably/lib/types/Message;
+
+    return-void
+
+    .line 43
+    :cond_0
+    const-string p0, "A Batch spec cannot have an empty set of messages"
+
+    invoke-static {p0}, Lj42;->q(Ljava/lang/String;)V
+
+    throw v0
+
+    .line 44
+    :cond_1
+    const-string p0, "A Batch spec cannot have an empty set of channels"
+
+    invoke-static {p0}, Lj42;->q(Ljava/lang/String;)V
+
+    throw v0
+.end method
+
+
+# virtual methods
+.method public writeMsgpack(Lorg/msgpack/core/MessagePacker;)V
+    .locals 4
+
+    const/4 v0, 0x2
+
+    invoke-virtual {p1, v0}, Lorg/msgpack/core/MessagePacker;->packMapHeader(I)Lorg/msgpack/core/MessagePacker;
+
+    const-string v0, "channels"
+
+    invoke-virtual {p1, v0}, Lorg/msgpack/core/MessagePacker;->packString(Ljava/lang/String;)Lorg/msgpack/core/MessagePacker;
+
+    iget-object v0, p0, Lio/ably/lib/types/Message$Batch;->channels:[Ljava/lang/String;
+
+    array-length v0, v0
+
+    invoke-virtual {p1, v0}, Lorg/msgpack/core/MessagePacker;->packArrayHeader(I)Lorg/msgpack/core/MessagePacker;
+
+    iget-object v0, p0, Lio/ably/lib/types/Message$Batch;->channels:[Ljava/lang/String;
+
+    array-length v1, v0
+
+    const/4 v2, 0x0
+
+    :goto_0
+    if-ge v2, v1, :cond_0
+
+    aget-object v3, v0, v2
+
+    invoke-virtual {p1, v3}, Lorg/msgpack/core/MessagePacker;->packString(Ljava/lang/String;)Lorg/msgpack/core/MessagePacker;
+
+    add-int/lit8 v2, v2, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    const-string v0, "messages"
+
+    invoke-virtual {p1, v0}, Lorg/msgpack/core/MessagePacker;->packString(Ljava/lang/String;)Lorg/msgpack/core/MessagePacker;
+
+    iget-object p0, p0, Lio/ably/lib/types/Message$Batch;->messages:[Lio/ably/lib/types/Message;
+
+    invoke-static {p0, p1}, Lio/ably/lib/types/MessageSerializer;->writeMsgpackArray([Lio/ably/lib/types/Message;Lorg/msgpack/core/MessagePacker;)V
+
+    return-void
+.end method

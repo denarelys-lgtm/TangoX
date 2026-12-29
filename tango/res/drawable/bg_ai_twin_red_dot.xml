@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="oval">
+            <size android:height="14.0dip" android:width="14.0dip" />
+            <gradient android:startColor="@color/color_tango" android:endColor="@color/color_tango_gradient_start" android:angle="315.0" />
+        </shape>
+    </item>
+    <item android:gravity="center">
+        <shape android:shape="oval">
+            <size android:height="2.0dip" android:width="2.0dip" />
+            <solid android:color="?colorBackground" />
+        </shape>
+    </item>
+</layer-list>

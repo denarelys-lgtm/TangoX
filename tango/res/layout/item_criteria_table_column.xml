@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/column" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:ellipsize="end" android:id="@id/title" android:background="@drawable/bg_table_item_with_bottom_stroke" android:paddingTop="@dimen/margin_4dp" android:paddingBottom="@dimen/margin_8dp" android:layout_width="120.0dip" android:layout_height="48.0dip" android:maxLines="2" android:textAlignment="textEnd" android:paddingStart="@dimen/margin_8dp" android:paddingEnd="@dimen/margin_8dp" style="@style/Paragraph5" />
+    <TextView android:id="@id/rookie_value" style="@style/Tiers.CriteriaTable.RegularItem" />
+    <TextView android:id="@id/bronze_value" android:background="@color/color_secondary_background" style="@style/Tiers.CriteriaTable.RegularItem" />
+    <TextView android:id="@id/silver_value" style="@style/Tiers.CriteriaTable.RegularItem" />
+    <TextView android:id="@id/gold_value" android:background="@color/color_secondary_background" style="@style/Tiers.CriteriaTable.RegularItem" />
+    <TextView android:id="@id/elite_value" style="@style/Tiers.CriteriaTable.RegularItem" />
+    <TextView android:id="@id/royal_value" android:background="@color/color_secondary_background" style="@style/Tiers.CriteriaTable.RegularItem" />
+</LinearLayout>

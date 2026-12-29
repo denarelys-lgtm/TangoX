@@ -1,0 +1,351 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="account_temporary_expiration_days">
+        <item quantity="other">"You will be unsuspended 
+in %d days"</item>
+        <item quantity="one">"You will be unsuspended 
+in 1 day"</item>
+    </plurals>
+    <plurals name="add_media_packs_plural">
+        <item quantity="other">Add %1$d Content Packs</item>
+        <item quantity="one">Add %1$d Content Pack</item>
+    </plurals>
+    <plurals name="attach_media_button_text">
+        <item quantity="other">Attach %1$d files</item>
+        <item quantity="one">Attach %1$d file</item>
+    </plurals>
+    <plurals name="bc_challenges_goal_diamonds_plural">
+        <item quantity="other">%d diamonds</item>
+        <item quantity="one">%d diamond</item>
+    </plurals>
+    <plurals name="bc_challenges_goal_followers_plural">
+        <item quantity="other">%d followers</item>
+        <item quantity="one">%d follower</item>
+    </plurals>
+    <plurals name="bc_challenges_goal_viewers_plural">
+        <item quantity="other">%d viewers</item>
+        <item quantity="one">%d viewer</item>
+    </plurals>
+    <plurals name="bell_notifications_new_followers">
+        <item quantity="other">%s Followers</item>
+        <item quantity="one">%s Follower</item>
+    </plurals>
+    <plurals name="bell_notifications_new_gifts_in_posts">
+        <item quantity="other">%s Gifts in Posts</item>
+        <item quantity="one">%s Gift in Posts</item>
+    </plurals>
+    <plurals name="bell_notifications_new_subscribers">
+        <item quantity="other">%s Subscribers</item>
+        <item quantity="one">%s Subscriber</item>
+    </plurals>
+    <plurals name="blocked_countries_cooldown_hours">
+        <item quantity="other">%d hours</item>
+        <item quantity="one">%d hour</item>
+    </plurals>
+    <plurals name="blocked_countries_cooldown_minutes">
+        <item quantity="other">%d minutes</item>
+        <item quantity="one">%d minute</item>
+    </plurals>
+    <plurals name="blocked_countries_hint_toast">
+        <item quantity="other">You can select up to %1$d countries</item>
+        <item quantity="one">You can select up to %1$d country</item>
+    </plurals>
+    <plurals name="blocked_countries_success_days_toast">
+        <item quantity="other">Hidden countries updated. You can change this again in %1$d days.</item>
+        <item quantity="one">Hidden countries updated. You can change this again in %1$d day.</item>
+    </plurals>
+    <plurals name="blocked_countries_success_hours_toast">
+        <item quantity="other">Hidden countries updated. You can change this again in %1$d hours.</item>
+        <item quantity="one">Hidden countries updated. You can change this again in %1$d hour.</item>
+    </plurals>
+    <plurals name="bulk_sending_chats_count">
+        <item quantity="other">%d Chats</item>
+        <item quantity="one">%d Chat</item>
+    </plurals>
+    <plurals name="chat_cues_photo_count_label">
+        <item quantity="other">%s PICS</item>
+        <item quantity="one">%s PIC</item>
+    </plurals>
+    <plurals name="chat_cues_video_count_label">
+        <item quantity="other">%s VIDEOS</item>
+        <item quantity="one">%s VIDEO</item>
+    </plurals>
+    <plurals name="comment_count">
+        <item quantity="other">%s Comments</item>
+        <item quantity="one">%s Comment</item>
+    </plurals>
+    <plurals name="content_pack_image">
+        <item quantity="other">%d PICS</item>
+        <item quantity="one">%d PIC</item>
+    </plurals>
+    <plurals name="content_pack_select_all_max_reached_toast_plural">
+        <item quantity="other">You can select up to %1$d Content Packs</item>
+        <item quantity="one">You can select up to %1$d Content Pack</item>
+    </plurals>
+    <plurals name="content_pack_sticker_images_count">
+        <item quantity="other">%d pics</item>
+        <item quantity="one">%d pic</item>
+    </plurals>
+    <plurals name="content_pack_sticker_videos_count">
+        <item quantity="other">%d videos</item>
+        <item quantity="one">%d video</item>
+    </plurals>
+    <plurals name="content_pack_video">
+        <item quantity="other">%d VIDEOS</item>
+        <item quantity="one">%d VIDEO</item>
+    </plurals>
+    <plurals name="count_audios_plural">
+        <item quantity="other">%1$d Audios</item>
+        <item quantity="one">%1$d Audio</item>
+    </plurals>
+    <plurals name="count_images_plural">
+        <item quantity="other">%1$d Images</item>
+        <item quantity="one">%1$d Image</item>
+    </plurals>
+    <plurals name="count_items_plural">
+        <item quantity="other">%1$d Items</item>
+        <item quantity="one">%1$d Item</item>
+    </plurals>
+    <plurals name="count_videos_plural">
+        <item quantity="other">%1$d Videos</item>
+        <item quantity="one">%1$d Video</item>
+    </plurals>
+    <plurals name="creator_statistics_thumbnail_pic_count">
+        <item quantity="other">%1$d PICS</item>
+        <item quantity="one">%1$d PIC</item>
+    </plurals>
+    <plurals name="creator_statistics_thumbnail_videos_count">
+        <item quantity="other">%d VIDEOS</item>
+        <item quantity="one">%d VIDEO</item>
+    </plurals>
+    <plurals name="custom_gift_create_magic_subtitle">
+        <item quantity="other">%1$s attempts left</item>
+        <item quantity="one">%1$s attempt left</item>
+    </plurals>
+    <plurals name="custom_gifts_confirm_video_subtitle">
+        <item quantity="other">"Your video exceeds the length limit.
+Only the first %s seconds will be used."</item>
+        <item quantity="one">"Your video exceeds the length limit.
+Only the first %s second will be used."</item>
+    </plurals>
+    <plurals name="custom_gifts_guidelines_info_duration_limit">
+        <item quantity="other">Gift can be up to &lt;b>%s seconds&lt;/b></item>
+        <item quantity="one">Gift can be up to &lt;b>%s second&lt;/b></item>
+    </plurals>
+    <plurals name="custom_gifts_guidelines_info_monthly_limit">
+        <item quantity="other">[%1$s]/[%2$s] monthly gifts left]]&gt;</item>
+        <item quantity="one">[%1$s]/[%2$s] monthly gift left]]&gt;</item>
+    </plurals>
+    <plurals name="dating_invite_dater_coupons_title">
+        <item quantity="other">Guaranteed coins in first %1$d minutes!</item>
+        <item quantity="one">Guaranteed coins in first %1$d minute!</item>
+    </plurals>
+    <plurals name="duration_days_plural">
+        <item quantity="other">%d days</item>
+        <item quantity="one">%d day</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="other">%d hours</item>
+        <item quantity="one">%d hour</item>
+    </plurals>
+    <plurals name="duration_hours_plural">
+        <item quantity="other">%d hours</item>
+        <item quantity="one">%d hour</item>
+    </plurals>
+    <plurals name="duration_minutes">
+        <item quantity="other">%d minutes</item>
+        <item quantity="one">%d minute</item>
+    </plurals>
+    <plurals name="duration_minutes_plural">
+        <item quantity="other">%d minutes</item>
+        <item quantity="one">%d minute</item>
+    </plurals>
+    <plurals name="duration_seconds_plural">
+        <item quantity="other">%d seconds</item>
+        <item quantity="one">%d second</item>
+    </plurals>
+    <plurals name="err_gallery_limit_selected">
+        <item quantity="other">You can select only %1$d files</item>
+        <item quantity="one">You can select only %1$d file</item>
+    </plurals>
+    <plurals name="exo_controls_fastforward_by_amount_description">
+        <item quantity="other">Fast forward %d seconds</item>
+        <item quantity="one">Fast forward %d second</item>
+    </plurals>
+    <plurals name="exo_controls_rewind_by_amount_description">
+        <item quantity="other">Rewind %d seconds</item>
+        <item quantity="one">Rewind %d second</item>
+    </plurals>
+    <plurals name="followed_by_your_friends">
+        <item quantity="other">Followed by your %1$d friends</item>
+        <item quantity="one">Followed by your %1$d friend</item>
+    </plurals>
+    <plurals name="follower_title">
+        <item quantity="other">Followers</item>
+        <item quantity="one">Follower</item>
+    </plurals>
+    <plurals name="following_title">
+        <item quantity="other">Following</item>
+        <item quantity="one">Following</item>
+    </plurals>
+    <plurals name="gallery_choose_at_least">
+        <item quantity="other">Select at least %1$d files</item>
+        <item quantity="one">Select at least %1$d file</item>
+    </plurals>
+    <plurals name="hm_archived_moments_count">
+        <item quantity="other">You have %1$s more Moments in Archive</item>
+        <item quantity="one">You have %1$s more Moment in Archive</item>
+    </plurals>
+    <plurals name="invite_and_earn_gifters_share_subtitle">
+        <item quantity="other">Get %1$d%% in Diamonds on what a new Gifter you invite to Tango spends for %2$d months</item>
+        <item quantity="one">Get %1$d%% in Diamonds on what a new Gifter you invite to Tango spends for %2$d month</item>
+    </plurals>
+    <plurals name="invite_and_earn_pitch">
+        <item quantity="other">Invite Gifters and earn %1$d%% in Diamonds from their spending for %2$d months</item>
+        <item quantity="one">Invite Gifters and earn %1$d%% in Diamonds from their spending for %2$d month</item>
+    </plurals>
+    <plurals name="language_preferences_minimum_limit">
+        <item quantity="other">Min. %d Languages</item>
+        <item quantity="one">Min. %d Language</item>
+    </plurals>
+    <plurals name="like_count">
+        <item quantity="other">%s Likes</item>
+        <item quantity="one">%s Like</item>
+    </plurals>
+    <plurals name="max_media_size_label_plural">
+        <item quantity="other">Select %d Files Maximum</item>
+        <item quantity="one">Select %d File Maximum</item>
+    </plurals>
+    <plurals name="max_pinned_chat_count_message_plural">
+        <item quantity="other">You can pin up to %d chats</item>
+        <item quantity="one">You can pin only %d chat</item>
+    </plurals>
+    <plurals name="members_label_plural">
+        <item quantity="other">%s Members</item>
+        <item quantity="one">%s Member</item>
+    </plurals>
+    <plurals name="months_ago">
+        <item quantity="other">%1$d Months</item>
+        <item quantity="one">%1$d Month</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d new notifications</item>
+        <item quantity="one">%d new notification</item>
+    </plurals>
+    <plurals name="nickname_limitation_cooldown_days">
+        <item quantity="other">You can change your nickname again in %1$d days</item>
+        <item quantity="one">You can change your nickname again in %1$d day</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_to_join">
+        <item quantity="other">to join 1:1 · %s Coins</item>
+        <item quantity="one">to join 1:1 · %s Coin</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_to_start">
+        <item quantity="other">to start 1:1 · %s Coins</item>
+        <item quantity="one">to start 1:1 · %s Coin</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_waiting">
+        <item quantity="other">Waiting · %s Coins</item>
+        <item quantity="one">Waiting · %s Coin</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_waiting_for_creator">
+        <item quantity="other">waiting for Creator · %s Coins</item>
+        <item quantity="one">waiting for Creator · %s Coin</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_waiting_for_gifter">
+        <item quantity="other">waiting for Gifter · %s Coins</item>
+        <item quantity="one">waiting for Gifter · %s Coin</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_your_move">
+        <item quantity="other">Your move! · %s Coins</item>
+        <item quantity="one">Your move! · %s Coin</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_ratings_plural">
+        <item quantity="other">%d ratings</item>
+        <item quantity="one">%d rating</item>
+    </plurals>
+    <plurals name="referrals_invite_creators_subtitle">
+        <item quantity="other">"Get %1$d%%💎 of Referred Creators' withdrawals for %2$d months"</item>
+        <item quantity="one">"Get %1$d%%💎 of Referred Creators' withdrawals for %2$d month"</item>
+    </plurals>
+    <plurals name="referrals_invite_supporters_subtitle">
+        <item quantity="other">"Get %1$d%%💎 of Referred Supporters' purchases for %2$d months"</item>
+        <item quantity="one">"Get %1$d%%💎 of Referred Supporters' purchases for %2$d month"</item>
+    </plurals>
+    <plurals name="referrals_v5_new_plural">
+        <item quantity="other">%d NEW</item>
+        <item quantity="one">%d NEW</item>
+    </plurals>
+    <plurals name="select_countries_plural">
+        <item quantity="other">Select at least %1$d countries</item>
+        <item quantity="one">Select at least %1$d country</item>
+    </plurals>
+    <plurals name="send_n_messages_plural">
+        <item quantity="other">Send %1$d Messages</item>
+        <item quantity="one">Send %1$d Message</item>
+    </plurals>
+    <plurals name="social_games_lucky_tickets_winners">
+        <item quantity="other">%1$d winners will be announced in up to %2$d days</item>
+        <item quantity="one">%1$d winners will be announced in up to %2$d day</item>
+    </plurals>
+    <plurals name="start_premium_exclusive_fans">
+        <item quantity="other">+%1$d Exclusive Fans</item>
+        <item quantity="one">+%1$d Exclusive Fan</item>
+    </plurals>
+    <plurals name="start_premium_invite_limitation">
+        <item quantity="other">You can invite up to %1$d people to Premium</item>
+        <item quantity="one">You can invite %1$d person to Premium</item>
+    </plurals>
+    <plurals name="tango_gallery_toast_selected_deleted">
+        <item quantity="other">%1$d Items deleted from Tango Gallery</item>
+        <item quantity="one">%1$d Item deleted from Tango Gallery</item>
+    </plurals>
+    <plurals name="tc_message_select_actionbar_title_selected">
+        <item quantity="other">%d selected</item>
+        <item quantity="one">%d selected</item>
+    </plurals>
+    <plurals name="upload_media_button_text_plurals">
+        <item quantity="other">Upload %1$d Media</item>
+        <item quantity="one">Upload %1$d Media</item>
+    </plurals>
+    <plurals name="vault_notification_upload_failed">
+        <item quantity="other">%1$d Items failed to upload</item>
+        <item quantity="one">%1$d Item failed to upload</item>
+    </plurals>
+    <plurals name="vault_toast_items_shared_with_ai_chatbot">
+        <item quantity="other">%1$d Items shared with AI Chatbot</item>
+        <item quantity="one">%1$d Item shared with AI Chatbot</item>
+    </plurals>
+    <plurals name="vault_toast_selected_added_to_album">
+        <item quantity="other">%1$d Items added to %2$s</item>
+        <item quantity="one">%1$d Item added to %2$s</item>
+    </plurals>
+    <plurals name="vault_toast_selected_deleted_from_album">
+        <item quantity="other">%1$d Items deleted from Album</item>
+        <item quantity="one">%1$d Item deleted from Album</item>
+    </plurals>
+    <plurals name="vault_toast_upload_failed">
+        <item quantity="other">Upload complete. %1$d items failed to upload.</item>
+        <item quantity="one">Upload complete. %1$d item failed to upload.</item>
+    </plurals>
+    <plurals name="vip_lounge_x_crowns_required_message">
+        <item quantity="other">%1$d Crowns required</item>
+        <item quantity="one">%1$d Crown required</item>
+    </plurals>
+    <plurals name="vip_store_item_subtitle_time_left">
+        <item quantity="other">%1$dd left</item>
+        <item quantity="one">less %1$dd left</item>
+    </plurals>
+    <plurals name="vip_store_purchase_plan_duration">
+        <item quantity="other">%d days</item>
+        <item quantity="one">%d day</item>
+    </plurals>
+    <plurals name="wheel_sticker_maximum_actions">
+        <item quantity="other">Maximum %d actions</item>
+        <item quantity="one">Maximum %d action</item>
+    </plurals>
+    <plurals name="wheel_sticker_minimum_actions">
+        <item quantity="other">Minimum %d actions</item>
+        <item quantity="one">Minimum %d action</item>
+    </plurals>
+</resources>

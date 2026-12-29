@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="32.0dip" android:width="32.0dip" android:viewportWidth="32.0" android:viewportHeight="32.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="@drawable/$ai_circle_colored__0" android:pathData="M16,16m-12,0a12,12 0,1 1,24 0a12,12 0,1 1,-24 0" />
+    <path android:fillColor="#ffffffff" android:pathData="M12.642,10.991C13.045,10.133 14.281,10.133 14.684,10.991L14.721,11.08L18.271,20.506C18.436,20.944 18.215,21.433 17.777,21.598C17.339,21.763 16.85,21.542 16.685,21.104L15.832,18.839H11.494L10.641,21.104C10.476,21.542 9.987,21.763 9.549,21.598C9.111,21.433 8.89,20.944 9.055,20.506L12.605,11.08L12.642,10.991ZM12.132,17.144H15.194L13.663,13.081L12.132,17.144Z" />
+    <path android:fillColor="#ffffffff" android:pathData="M20.227,20.796V11.195C20.227,10.727 20.624,10.347 21.114,10.347C21.603,10.347 22,10.727 22,11.195V20.796C22,21.264 21.603,21.643 21.114,21.643C20.624,21.643 20.227,21.264 20.227,20.796Z" />
+</vector>

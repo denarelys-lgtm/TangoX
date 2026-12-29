@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:tag="layout/fragment_live_country_picker_0" android:layout_width="fill_parent" android:layout_height="fill_parent" android:paddingStart="16.0dip" android:paddingEnd="16.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.facebook.drawee.view.SimpleDraweeView android:id="@id/flag_1" android:tag="binding_1" android:layout_width="24.0dip" android:layout_height="24.0dip" app:roundAsCircle="true" app:roundingBorderColor="?colorBackground" app:roundingBorderWidth="2.0dip" />
+    <com.facebook.drawee.view.SimpleDraweeView android:id="@id/flag_2" android:tag="binding_2" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginStart="-12.0dip" app:roundAsCircle="true" app:roundingBorderColor="?colorBackground" app:roundingBorderWidth="2.0dip" />
+    <com.facebook.drawee.view.SimpleDraweeView android:id="@id/flag_3" android:tag="binding_3" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginStart="-12.0dip" app:roundAsCircle="true" app:roundingBorderColor="?colorBackground" app:roundingBorderWidth="2.0dip" />
+    <TextView android:textColor="?colorPrimary" android:tag="binding_4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="4.0dip" style="@style/Paragraph5" />
+    <TextView android:textColor="?colorSecondary" android:tag="binding_5" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="8.0dip" android:layout_marginEnd="8.0dip" style="@style/Paragraph5" />
+    <TextView android:textColor="?colorPrimary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/change" android:drawablePadding="6.0dip" app:drawableEndCompat="@drawable/ic_country_picker_arrow" app:drawableTint="?colorPrimary" style="@style/Headline6" />
+</LinearLayout>

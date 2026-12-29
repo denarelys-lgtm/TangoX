@@ -1,0 +1,22 @@
+.class public interface abstract Lio/ably/lib/util/Crypto$EncryptingChannelCipher;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lio/ably/lib/util/Crypto;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x609
+    name = "EncryptingChannelCipher"
+.end annotation
+
+
+# virtual methods
+.method public abstract encrypt([B)[B
+.end method
+
+.method public abstract getAlgorithm()Ljava/lang/String;
+.end method

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:tag="layout/item_search_category_user_0" android:background="@drawable/new_search_category_bg" android:paddingTop="8.0dip" android:layout_width="fill_parent" android:layout_height="60.0dip" android:paddingStart="10.0dip" android:paddingEnd="10.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textColor="?colorPrimary" android:gravity="start|center" android:id="@id/text_view_category_users" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/people" android:layout_weight="1.0" style="@style/Headline3" />
+    <TextView android:textColor="?colorAccent" android:gravity="center_vertical" android:id="@id/viewAll" android:tag="binding_1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/view_all" app:drawableEndCompat="@drawable/ic_thin_chev_right" app:drawableTint="?colorAccent" style="@style/Paragraph3" />
+</LinearLayout>

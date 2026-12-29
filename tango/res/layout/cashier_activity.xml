@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/activity_cashier_root" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <me.tango.widget.lottie.TraceableLottieAnimationView android:id="@id/activity_refill_animation_view" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <androidx.fragment.app.FragmentContainerView android:id="@id/container" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</FrameLayout>

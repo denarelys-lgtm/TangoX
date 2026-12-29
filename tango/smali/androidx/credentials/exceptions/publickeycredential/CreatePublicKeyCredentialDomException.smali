@@ -1,0 +1,56 @@
+.class public final Landroidx/credentials/exceptions/publickeycredential/CreatePublicKeyCredentialDomException;
+.super Landroidx/credentials/exceptions/publickeycredential/CreatePublicKeyCredentialException;
+.source "SourceFile"
+
+
+# annotations
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000\n\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\u0018\u00002\u00020\u0001\u00a8\u0006\u0002"
+    }
+    d2 = {
+        "Landroidx/credentials/exceptions/publickeycredential/CreatePublicKeyCredentialDomException;",
+        "Landroidx/credentials/exceptions/publickeycredential/CreatePublicKeyCredentialException;",
+        "credentials_release"
+    }
+    k = 0x1
+    mv = {
+        0x1,
+        0x8,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
+
+# direct methods
+.method public constructor <init>(Lx2;Ljava/lang/String;)V
+    .locals 1
+
+    iget-object p1, p1, Lx2;->a:Ljava/lang/String;
+
+    const-string v0, "androidx.credentials.TYPE_CREATE_PUBLIC_KEY_CREDENTIAL_DOM_EXCEPTION/"
+
+    invoke-virtual {v0, p1}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-direct {p0, p2}, Landroidx/credentials/exceptions/CreateCredentialException;-><init>(Ljava/lang/CharSequence;)V
+
+    invoke-virtual {p1}, Ljava/lang/String;->length()I
+
+    move-result p0
+
+    if-lez p0, :cond_0
+
+    return-void
+
+    :cond_0
+    const-string p0, "type must not be empty"
+
+    invoke-static {p0}, Lj42;->q(Ljava/lang/String;)V
+
+    const/4 p0, 0x0
+
+    throw p0
+.end method

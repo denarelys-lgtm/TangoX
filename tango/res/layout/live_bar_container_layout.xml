@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<me.tango.widget.util.NestedScrollableHost android:id="@id/bannerViewPagerHost" android:tag="layout/live_bar_container_layout_0" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="@dimen/live_bar_height" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.recyclerview.widget.RecyclerView android:orientation="horizontal" android:id="@id/liveBarRecycler" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" />
+</me.tango.widget.util.NestedScrollableHost>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="48.0dip" android:width="48.0dip" android:viewportWidth="48.0" android:viewportHeight="48.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="#ffffffff" android:pathData="M16.2,14.5H31.9C32.5,14.5 33,14.6 33.6,14.9C34.3,15.2 34.7,15.7 34.9,16.1C34.9,16.1 34.9,16.2 35,16.2C35.3,16.7 35.5,17.3 35.5,18C35.5,18.6 35.4,19.2 35,19.8L25.1,36.8C24.9,37.2 24.5,37.4 24,37.4C23.6,37.4 23.2,37.2 22.9,36.8L13.2,19.8C13,19.4 12.6,18.9 12.6,18.1C12.5,17.4 12.7,16.8 13,16.2C13.3,15.6 13.8,15.1 14.5,14.9C15.1,14.5 15.8,14.5 16.2,14.5ZM22.8,16.9H16.2C15.8,16.9 15.6,16.9 15.5,17C15.3,17.1 15.2,17.2 15.1,17.4C15,17.5 15,17.7 15,17.9C15,18 15.1,18.1 15.3,18.5L22.8,31.5V16.9ZM25.2,16.9V31.6L32.8,18.5C32.9,18.3 32.9,18.1 32.9,17.9C32.9,17.7 32.9,17.5 32.8,17.4C32.7,17.3 32.7,17.2 32.6,17.2L32.5,17.1C32.3,17 32.1,17 31.8,17H25.2V16.9Z" android:fillType="evenOdd" />
+    <path android:fillColor="#ff0500ff" android:pathData="M9.444,12.623L23.666,8V40C13.508,35.733 9.444,27.555 9.444,22.934V12.623Z" />
+    <path android:fillColor="@drawable/$ic_crypto_trustwallet__0" android:pathData="M37.889,12.623L23.667,8V40C33.826,35.733 37.889,27.555 37.889,22.934V12.623Z" />
+</vector>

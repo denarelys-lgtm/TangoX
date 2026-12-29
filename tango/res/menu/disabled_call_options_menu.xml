@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:icon="@drawable/ic_premium_match_call" android:id="@id/premiumMatchCall" android:orderInCategory="0" android:title="@string/premium_match_stream_option" android:actionLayout="@layout/premium_match_call_action_view" app:actionLayout="@layout/premium_match_call_action_view" app:showAsAction="ifRoom" />
+    <item android:icon="@drawable/ic_one_to_one_size_32_fill_no" android:id="@id/startStream" android:visible="false" android:orderInCategory="3" android:title="@string/start_stream_option" app:showAsAction="ifRoom" />
+</menu>

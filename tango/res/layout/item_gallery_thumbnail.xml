@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:theme="@style/Tango.Fixed" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="?gallery_item_margin"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.banuba.sdk.core.ui.widget.RoundedImageView android:id="@id/thumbnailImageView" android:layout_width="0.0dip" android:layout_height="0.0dip" android:scaleType="centerCrop" android:contentDescription="@null" app:layout_constraintDimensionRatio="H,1:1" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:radius="?gallery_item_corner_radius" />
+    <TextView android:textColor="?label_primary_active" android:id="@id/durationLabelView" android:background="@drawable/ve_bg_gallery_item_duration" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="8.0dip" android:layout_marginEnd="8.0dip" android:paddingHorizontal="8.0dip" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" style="@style/label_label_xxs" />
+    <FrameLayout android:id="@id/selectRadioBtnContainer" android:layout_width="24.0dip" android:layout_height="32.0dip" android:layout_marginEnd="6.0dip" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <me.tango.widget.checkbox.TangoCheckbox android:id="@id/selectRadioBtn" android:focusable="false" android:clickable="false" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginTop="-26.0dip" />
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

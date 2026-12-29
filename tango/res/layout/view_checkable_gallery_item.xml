@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.banuba.sdk.core.ui.widget.BorderedImageView android:id="@id/thumbImageView" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="?backgroundEffectGalleryBorderedImageViewStyle" />
+    <TextView android:id="@id/durationView" android:visibility="gone" app:layout_constraintBottom_toBottomOf="@id/thumbImageView" app:layout_constraintEnd_toEndOf="@id/thumbImageView" style="?backgroundEffectGalleryThumbTextStyle" />
+</merge>

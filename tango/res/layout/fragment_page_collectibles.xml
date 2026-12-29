@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:tag="layout/fragment_page_collectibles_0" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <me.tango.feature.profile.presentation.ui.view.feed.collectibles.view.LockableScrollView android:id="@id/scrollContent" android:tag="binding_1" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <include android:id="@id/cards" layout="@layout/view_profile_collectibles_tango_cards" />
+    </me.tango.feature.profile.presentation.ui.view.feed.collectibles.view.LockableScrollView>
+    <TextView android:textColor="?colorPrimary" android:gravity="center_horizontal" android:id="@id/tangoCardEmptyState" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="56.0dip" android:text="@string/no_tango_cards_collected" app:drawableTint="?colorPrimary" app:drawableTopCompat="@drawable/ic_tcard_v2_64_fill_no" style="@style/Paragraph3" />
+</FrameLayout>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/shimmer_family_members_0" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textAppearance="@style/Headline6" android:textColor="?colorPrimary" android:gravity="start|center" android:id="@id/text_view_section_title" android:layout_width="fill_parent" android:layout_height="@dimen/item_family_members_section_title_height" android:text="@string/head" android:paddingHorizontal="@dimen/item_family_members_section_title_padding_horizontal" />
+    <me.tango.widget.shimmer.AppShimmerFrameLayout android:tag="binding_1" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="@id/image_avatar" app:shimmer_auto_start="true">
+        <include layout="@layout/item_feed_member_shimmer" />
+    </me.tango.widget.shimmer.AppShimmerFrameLayout>
+    <TextView android:textAppearance="@style/Headline6" android:textColor="?colorPrimary" android:gravity="start|center" android:id="@id/text_view_section_members" android:layout_width="fill_parent" android:layout_height="@dimen/item_family_members_section_title_height" android:layout_marginTop="16.0dip" android:text="@string/top_earners" android:paddingHorizontal="@dimen/item_family_members_section_title_padding_horizontal" />
+    <me.tango.widget.shimmer.AppShimmerFrameLayout android:tag="binding_2" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="@id/image_avatar" app:shimmer_auto_start="true">
+        <LinearLayout android:orientation="vertical" android:tag="binding_3" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <include layout="@layout/item_feed_member_shimmer" />
+            <include layout="@layout/item_feed_member_shimmer" />
+            <include layout="@layout/item_feed_member_shimmer" />
+            <include layout="@layout/item_feed_member_shimmer" />
+            <include layout="@layout/item_feed_member_shimmer" />
+            <include layout="@layout/item_feed_member_shimmer" />
+            <include layout="@layout/item_feed_member_shimmer" />
+        </LinearLayout>
+    </me.tango.widget.shimmer.AppShimmerFrameLayout>
+</LinearLayout>

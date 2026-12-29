@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="oval">
+            <solid android:color="#b2000000" />
+            <corners android:radius="3.0dip" />
+        </shape>
+    </item>
+    <item android:gravity="center" android:drawable="@drawable/ve_ic_effect_reload" android:left="8.0dip" android:top="8.0dip" android:right="8.0dip" android:bottom="8.0dip" />
+</layer-list>

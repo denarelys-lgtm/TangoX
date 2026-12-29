@@ -1,0 +1,419 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="account_temporary_expiration_days">
+        <item quantity="other">"Вас разблокируют 
+ через %d дня"</item>
+        <item quantity="one">"Вас разблокируют 
+ через %d день"</item>
+        <item quantity="few">"Вас разблокируют 
+ через %d дня"</item>
+        <item quantity="many">"Вас разблокируют 
+ через %d дней"</item>
+    </plurals>
+    <plurals name="add_media_packs_plural">
+        <item quantity="other">Добавить %1$d пакетов контента</item>
+        <item quantity="one">Добавить %1$d пакет контента</item>
+        <item quantity="few">Добавить %1$d пакета контента</item>
+        <item quantity="many">Добавить %1$d пакетов контента</item>
+    </plurals>
+    <plurals name="attach_media_button_text">
+        <item quantity="other">Прикрепить %1$d файла</item>
+        <item quantity="one">Прикрепить %1$d файл</item>
+        <item quantity="few">Прикрепить %1$d файла</item>
+        <item quantity="many">Прикрепить %1$d файлов</item>
+    </plurals>
+    <plurals name="bc_challenges_goal_diamonds_plural">
+        <item quantity="other">%d алмазов</item>
+        <item quantity="one">%d алмаз</item>
+        <item quantity="few">%d алмаза</item>
+        <item quantity="many">%d алмазов</item>
+    </plurals>
+    <plurals name="bc_challenges_goal_followers_plural">
+        <item quantity="other">%d фолловеров</item>
+        <item quantity="one">%d фолловер</item>
+        <item quantity="few">%d фолловера</item>
+        <item quantity="many">%d фолловеров</item>
+    </plurals>
+    <plurals name="bc_challenges_goal_viewers_plural">
+        <item quantity="other">%d зрителя</item>
+        <item quantity="one">%d зритель</item>
+        <item quantity="few">%d зрителя</item>
+        <item quantity="many">%d зрителей</item>
+    </plurals>
+    <plurals name="bell_notifications_new_followers">
+        <item quantity="other">%sФолловеры</item>
+        <item quantity="one">%s фолловер</item>
+        <item quantity="few">%s фолловера</item>
+        <item quantity="many">%s фолловеров</item>
+    </plurals>
+    <plurals name="bell_notifications_new_gifts_in_posts">
+        <item quantity="other">%sПодарки к записи</item>
+        <item quantity="one">%s подарок к записи</item>
+        <item quantity="few">%s подарка к записи</item>
+        <item quantity="many">%s подарков к записи</item>
+    </plurals>
+    <plurals name="bell_notifications_new_subscribers">
+        <item quantity="other">%sПодписчики</item>
+        <item quantity="one">%s Подписчик</item>
+        <item quantity="few">%s Подписчика</item>
+        <item quantity="many">%s Подписчиков</item>
+    </plurals>
+    <plurals name="blocked_countries_hint_toast">
+        <item quantity="other">Вы можете выбрать до %1$d стран</item>
+        <item quantity="one">Вы можете выбрать до %1$d страны</item>
+        <item quantity="few">Вы можете выбрать до %1$d стран</item>
+        <item quantity="many">Вы можете выбрать до %1$d стран</item>
+    </plurals>
+    <plurals name="blocked_countries_success_days_toast">
+        <item quantity="other">Скрытые страны обновлены. Вы сможете изменить это снова через %1$d дней.</item>
+        <item quantity="one">Скрытые страны обновлены. Вы сможете изменить это снова через %1$d день.</item>
+        <item quantity="few">Скрытые страны обновлены. Вы сможете изменить это снова через %1$d дня.</item>
+        <item quantity="many">Скрытые страны обновлены. Вы сможете изменить это снова через %1$d дней.</item>
+    </plurals>
+    <plurals name="blocked_countries_success_hours_toast">
+        <item quantity="other">Скрытые страны обновлены. Вы сможете изменить это снова через %1$d часов.</item>
+        <item quantity="one">Скрытые страны обновлены. Вы сможете изменить это снова через %1$d час.</item>
+        <item quantity="few">Скрытые страны обновлены. Вы сможете изменить это снова через %1$d часа.</item>
+        <item quantity="many">Скрытые страны обновлены. Вы сможете изменить этого снова через %1$d часов.</item>
+    </plurals>
+    <plurals name="chat_cues_photo_count_label">
+        <item quantity="other">%s ИЗОБРАЖЕНИЙ</item>
+        <item quantity="one">%s ИЗОБРАЖЕНИЕ</item>
+        <item quantity="few">%s ИЗОБРАЖЕНИЯ</item>
+        <item quantity="many">%s ИЗОБРАЖЕНИЙ</item>
+    </plurals>
+    <plurals name="chat_cues_video_count_label">
+        <item quantity="other">%s ВИДЕО</item>
+        <item quantity="one">%s ВИДЕО</item>
+        <item quantity="few">%s ВИДЕО</item>
+        <item quantity="many">%s ВИДЕО</item>
+    </plurals>
+    <plurals name="comment_count">
+        <item quantity="other">%s комментариев</item>
+        <item quantity="one">%s комментарий</item>
+        <item quantity="few">%s комментария</item>
+        <item quantity="many">%s комментариев</item>
+    </plurals>
+    <plurals name="content_pack_image">
+        <item quantity="other">%d ФОТО</item>
+        <item quantity="one">%d ФОТО</item>
+        <item quantity="few">%d ФОТО</item>
+        <item quantity="many">%d ФОТО</item>
+    </plurals>
+    <plurals name="content_pack_select_all_max_reached_toast_plural">
+        <item quantity="other">Вы можете выбрать до %1$d пакетов контента</item>
+        <item quantity="one">Вы можете выбрать до %1$d пакета контента</item>
+        <item quantity="few">Вы можете выбрать до %1$d пакетов контента</item>
+        <item quantity="many">Вы можете выбрать до %1$d пакетов контента</item>
+    </plurals>
+    <plurals name="content_pack_video">
+        <item quantity="other">%d ВИДЕО</item>
+        <item quantity="one">%d ВИДЕО</item>
+        <item quantity="few">%d ВИДЕО</item>
+        <item quantity="many">%d ВИДЕО</item>
+    </plurals>
+    <plurals name="creator_statistics_thumbnail_pic_count">
+        <item quantity="other">%1$d изображений</item>
+        <item quantity="one">%1$d изображение</item>
+        <item quantity="few">%1$d изображения</item>
+        <item quantity="many">%1$d изображений</item>
+    </plurals>
+    <plurals name="creator_statistics_thumbnail_videos_count">
+        <item quantity="other">%1$d видео</item>
+        <item quantity="one">%1$d видео</item>
+        <item quantity="few">%1$d видео</item>
+        <item quantity="many">%1$d видео</item>
+    </plurals>
+    <plurals name="custom_gifts_confirm_video_subtitle">
+        <item quantity="other">"Длина вашего видео превышает ограничение.
+Будут использована только первая %s секунда."</item>
+        <item quantity="one">"Длина вашего видео превышает ограничение.
+Будут использована только первая %s секунда."</item>
+        <item quantity="few">"Длина вашего видео превышает ограничение.
+Будут использованы только первые %s секунды."</item>
+        <item quantity="many">"Длина вашего видео превышает ограничение.
+Будут использованы только первые %s секунд."</item>
+    </plurals>
+    <plurals name="custom_gifts_guidelines_info_duration_limit">
+        <item quantity="other">Подарок может быть до &lt;b>%s секунды&lt;/b></item>
+        <item quantity="one">Подарок может быть до &lt;b>%s секунды&lt;/b></item>
+        <item quantity="few">Подарок может быть до &lt;b>%s секунд&lt;/b></item>
+        <item quantity="many">Подарок может быть до &lt;b>%s секунд&lt;/b></item>
+    </plurals>
+    <plurals name="custom_gifts_guidelines_info_monthly_limit">
+        <item quantity="other">осталось &lt;b>%1$s/%2$s&lt;/b> ежемесячного подарка</item>
+        <item quantity="one">остался &lt;b>%1$s/%2$s&lt;/b> ежемесячного подарка</item>
+        <item quantity="few">осталось &lt;b>%1$s/%2$s&lt;/b> ежемесячных подарков</item>
+        <item quantity="many">остались &lt;b>%1$s/%2$s&lt;/b> ежемесячных подарков</item>
+    </plurals>
+    <plurals name="dating_invite_dater_coupons_title">
+        <item quantity="other">Гарантированные Монеты в первые %1$d минут!</item>
+        <item quantity="one">Гарантированные Монеты в первую %1$d минуту!</item>
+        <item quantity="few">Гарантированные Монеты в первые %1$d минуты!</item>
+        <item quantity="many">Гарантированные Монеты в первые %1$d минут!</item>
+    </plurals>
+    <plurals name="duration_days_plural">
+        <item quantity="other">%d дней</item>
+        <item quantity="one">%d день</item>
+        <item quantity="few">%d дней</item>
+        <item quantity="many">%d дней</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="other">%d часов</item>
+        <item quantity="one">%d час</item>
+        <item quantity="few">%d часа</item>
+        <item quantity="many">%d часов</item>
+    </plurals>
+    <plurals name="duration_hours_plural">
+        <item quantity="other">%d часов</item>
+        <item quantity="one">%d час</item>
+        <item quantity="few">%d часа</item>
+        <item quantity="many">%d часов</item>
+    </plurals>
+    <plurals name="duration_minutes">
+        <item quantity="other">%d минут</item>
+        <item quantity="one">%d минута</item>
+        <item quantity="few">%d минуты</item>
+        <item quantity="many">%d минут</item>
+    </plurals>
+    <plurals name="duration_minutes_plural">
+        <item quantity="other">%d минут</item>
+        <item quantity="one">%d минуту</item>
+        <item quantity="few">%d минуты</item>
+        <item quantity="many">%d минут</item>
+    </plurals>
+    <plurals name="duration_seconds_plural">
+        <item quantity="other">%d секунд</item>
+        <item quantity="one">%d секунду</item>
+        <item quantity="few">%d секунд</item>
+        <item quantity="many">%d секунд</item>
+    </plurals>
+    <plurals name="err_gallery_limit_selected">
+        <item quantity="other">Вы можете выбрать только %1$d файлов</item>
+        <item quantity="one">Вы можете выбрать только %1$d файл</item>
+        <item quantity="few">Вы можете выбрать только %1$d файла</item>
+        <item quantity="many">Вы можете выбрать только %1$d файлов</item>
+    </plurals>
+    <plurals name="exo_controls_fastforward_by_amount_description">
+        <item quantity="other">Перемотать на %d секунды вперед</item>
+        <item quantity="one">Перемотать на %d секунду вперед</item>
+        <item quantity="few">Перемотать на %d секунды вперед</item>
+        <item quantity="many">Перемотать на %d секунд вперед</item>
+    </plurals>
+    <plurals name="exo_controls_rewind_by_amount_description">
+        <item quantity="other">Перемотать на %d секунды назад</item>
+        <item quantity="one">Перемотать на %d секунду назад</item>
+        <item quantity="few">Перемотать на %d секунды назад</item>
+        <item quantity="many">Перемотать на %d секунд назад</item>
+    </plurals>
+    <plurals name="followed_by_your_friends">
+        <item quantity="other">Подписаны %1$d друзей</item>
+        <item quantity="one">Подписан %1$d друг</item>
+        <item quantity="few">Подписаны %1$d друга</item>
+        <item quantity="many">Подписаны %1$d друзей</item>
+    </plurals>
+    <plurals name="follower_title">
+        <item quantity="other">Фолловеры</item>
+        <item quantity="one">Фолловер</item>
+        <item quantity="few">Фолловера</item>
+        <item quantity="many">Фолловеров</item>
+    </plurals>
+    <plurals name="following_title">
+        <item quantity="other">Подписки</item>
+        <item quantity="one">Подписка</item>
+        <item quantity="few">Подписки</item>
+        <item quantity="many">Подписок</item>
+    </plurals>
+    <plurals name="gallery_choose_at_least">
+        <item quantity="other">Выберите минимум %1$d файлов</item>
+        <item quantity="one">Выберите минимум %1$d файл</item>
+        <item quantity="few">Выберите минимум %1$d файла</item>
+        <item quantity="many">Выберите минимум %1$d файлов</item>
+    </plurals>
+    <plurals name="hm_archived_moments_count">
+        <item quantity="other">У вас есть %1$s Моментов в Архиве</item>
+        <item quantity="one">У вас есть %1$s Момент в Архиве</item>
+        <item quantity="few">У вас есть %1$s Момента в Архиве</item>
+        <item quantity="many">У вас есть %1$s Моментов в Архиве</item>
+    </plurals>
+    <plurals name="invite_and_earn_gifters_share_subtitle">
+        <item quantity="other">Получай %1$d%% алмазами со всех трат каждого приглашенного на Tango дарителя в течение %2$d месяца.</item>
+        <item quantity="one">Получай %1$d%% алмазами со всех трат каждого нового приглашенного тобой на Tango дарителя в течение %2$d месяца.</item>
+        <item quantity="few">Получай %1$d%% алмазами со всех трат каждого нового приглашенного тобой на Tango дарителя в течение %2$d месяцев.</item>
+        <item quantity="many">Получай %1$d%% алмазами со всех трат каждого нового приглашенного тобой на Tango дарителя в течение %2$d месяцев.</item>
+    </plurals>
+    <plurals name="invite_and_earn_pitch">
+        <item quantity="other">Пригласи дарителей и получи %1$d%% от их трат алмазами в течение %2$d месяца</item>
+        <item quantity="one">Пригласи дарителей и получи %1$d%% от их трат алмазами в течение %2$d месяца</item>
+        <item quantity="few">Пригласи дарителей и получи %1$d%% от их трат алмазами в течение %2$d месяцев</item>
+        <item quantity="many">Пригласи дарителей и получи %1$d%% от их трат алмазами в течение %2$d месяцев</item>
+    </plurals>
+    <plurals name="language_preferences_minimum_limit">
+        <item quantity="other">Мин. %d языков</item>
+        <item quantity="one">Мин. %d язык</item>
+        <item quantity="few">Мин. %d языка</item>
+        <item quantity="many">Мин. %d языков</item>
+    </plurals>
+    <plurals name="like_count">
+        <item quantity="other">%s лайка</item>
+        <item quantity="one">%s лайк</item>
+        <item quantity="few">%s лайка</item>
+        <item quantity="many">%s лайков</item>
+    </plurals>
+    <plurals name="max_media_size_label_plural">
+        <item quantity="other">Выберите %d файлов максимум</item>
+        <item quantity="one">Выберите %d файл максимум</item>
+        <item quantity="few">Выберите %d файлов максимум</item>
+        <item quantity="many">Выберите %d файлов максимум</item>
+    </plurals>
+    <plurals name="max_pinned_chat_count_message_plural">
+        <item quantity="other">Вы можете закрепить только %d чата</item>
+        <item quantity="one">Вы можете закрепить только %d чат</item>
+        <item quantity="few">Вы можете закрепить только %d чата</item>
+        <item quantity="many">Вы можете закрепить только %d чатов</item>
+    </plurals>
+    <plurals name="members_label_plural">
+        <item quantity="other">%s участников</item>
+        <item quantity="one">%s участник</item>
+        <item quantity="few">%s участника</item>
+        <item quantity="many">%s участников</item>
+    </plurals>
+    <plurals name="months_ago">
+        <item quantity="other">%1$d Месяца</item>
+        <item quantity="one">%1$d Месяц</item>
+        <item quantity="few">%1$d Месяца</item>
+        <item quantity="many">%1$d Месяцев</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d нового уведомления</item>
+        <item quantity="one">%d новое уведомление</item>
+        <item quantity="few">%d новых уведомления</item>
+        <item quantity="many">%d новых уведомлений</item>
+    </plurals>
+    <plurals name="nickname_limitation_cooldown_days">
+        <item quantity="other">Изменить никнейм снова можно через %s дня</item>
+        <item quantity="one">Изменить никнейм снова можно через %s день</item>
+        <item quantity="few">Изменить никнейм снова можно через %s дня</item>
+        <item quantity="many">Изменить никнейм снова можно через %s дней</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_to_join">
+        <item quantity="other">до подключения 1:1 · %s монеты</item>
+        <item quantity="one">до подключения 1:1 · %s монета</item>
+        <item quantity="few">до подключения 1:1 · %s монеты</item>
+        <item quantity="many">до подключения 1:1 · %s монет</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_to_start">
+        <item quantity="other">до начала 1:1 · %s монеты</item>
+        <item quantity="one">до начала 1:1 · %s монета</item>
+        <item quantity="few">до начала 1:1 · %s монеты</item>
+        <item quantity="many">до начала 1:1 · %s монет</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_waiting">
+        <item quantity="other">Ожидание · %s монеты</item>
+        <item quantity="one">Ожидание · %s монета</item>
+        <item quantity="few">Ожидание · %s монеты</item>
+        <item quantity="many">Ожидание · %s монет</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_waiting_for_creator">
+        <item quantity="other">ожидает креатора · %s монеты</item>
+        <item quantity="one">ожидает креатора · %s монета</item>
+        <item quantity="few">ожидает креатора · %s монеты</item>
+        <item quantity="many">ожидает креатора · %s монет</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_waiting_for_gifter">
+        <item quantity="other">ожидает дарителя · %s монеты</item>
+        <item quantity="one">ожидает дарителя · %s монета</item>
+        <item quantity="few">ожидает дарителя · %s монеты</item>
+        <item quantity="many">ожидает дарителя · %s монет</item>
+    </plurals>
+    <plurals name="one_on_one_negotiation_chat_list_your_move">
+        <item quantity="other">Твой ход! · %s монеты</item>
+        <item quantity="one">Твой ход! · %s монета</item>
+        <item quantity="few">Твой ход! · %s монеты</item>
+        <item quantity="many">Твой ход! · %s монет</item>
+    </plurals>
+    <plurals name="referrals_invite_creators_subtitle">
+        <item quantity="other">Получайте %1$d%%💎 с каждого вывода приглашенного ведущего в течение %2$d месяцев.</item>
+        <item quantity="one">Получайте %1$d%%💎 с каждого вывода приглашенного ведущего в течение %2$d месяца.</item>
+        <item quantity="few">Получайте %1$d%%💎 с каждого вывода приглашенного ведущего в течение %2$d месяца.</item>
+        <item quantity="many">Получайте %1$d%%💎 с каждого вывода приглашенного ведущего в течение %2$d месяцев.</item>
+    </plurals>
+    <plurals name="referrals_invite_supporters_subtitle">
+        <item quantity="other">Получайте %1$d%%💎 с каждой покупки приглашенного дарителя в течение %2$d месяцев.</item>
+        <item quantity="one">Получайте %1$d%%💎 с каждой покупки приглашенного дарителя в течение %2$d месяца.</item>
+        <item quantity="few">Получайте %1$d%%💎 с каждой покупки приглашенного дарителя в течение %2$d месяца.</item>
+        <item quantity="many">Получайте %1$d%%💎 с каждой покупки приглашенного дарителя в течение %2$d месяцев.</item>
+    </plurals>
+    <plurals name="referrals_v5_new_plural">
+        <item quantity="other">%d НОВЫХ</item>
+        <item quantity="one">%d НОВЫЙ</item>
+        <item quantity="few">%d НОВЫХ</item>
+        <item quantity="many">%d НОВЫХ</item>
+    </plurals>
+    <plurals name="select_countries_plural">
+        <item quantity="other">Выберите хотя бы %1$d стран</item>
+        <item quantity="one">Выберите хотя бы %1$d страну</item>
+        <item quantity="few">Выберите хотя бы %1$d страны</item>
+        <item quantity="many">Выберите хотя бы %1$d стран</item>
+    </plurals>
+    <plurals name="send_n_messages_plural">
+        <item quantity="other">Отправить %d сообщений</item>
+        <item quantity="one">Отправить %d сообщение</item>
+        <item quantity="few">Отправить %d сообщения</item>
+        <item quantity="many">Отправить %d сообщений</item>
+    </plurals>
+    <plurals name="social_games_lucky_tickets_winners">
+        <item quantity="other">%1$d победителей будут объявлены в течение %2$d дней</item>
+        <item quantity="one">%1$d победитель будет объявлен в течение %2$d дня</item>
+        <item quantity="few">%1$d победителя будут объявлены в течение %2$d дней</item>
+        <item quantity="many">%1$d победителей будут объявлены в течение %2$d дней</item>
+    </plurals>
+    <plurals name="start_premium_exclusive_fans">
+        <item quantity="other">+%1$d Эксклюзивных Фанатов</item>
+        <item quantity="one">+%1$d Эксклюзивный Фанат</item>
+        <item quantity="few">+%1$d Эксклюзивных Фаната</item>
+        <item quantity="many">+%1$d Эксклюзивных Фанатов</item>
+    </plurals>
+    <plurals name="start_premium_invite_limitation">
+        <item quantity="other">Вы можете пригласить %1$d человек в Премиум</item>
+        <item quantity="one">Вы можете пригласить %1$d человека в Премиум</item>
+        <item quantity="few">Вы можете пригласить %1$d человек в Премиум</item>
+        <item quantity="many">Вы можете пригласить %1$d человек в Премиум</item>
+    </plurals>
+    <plurals name="tc_message_select_actionbar_title_selected">
+        <item quantity="other">Выбрано: %d</item>
+        <item quantity="one">Выбрано: %d</item>
+        <item quantity="few">Выбрано: %d</item>
+        <item quantity="many">Выбрано: %d</item>
+    </plurals>
+    <plurals name="vip_lounge_x_crowns_required_message">
+        <item quantity="other">Требуются %1$d корон</item>
+        <item quantity="one">Требуется %1$d корона</item>
+        <item quantity="few">Требуются %1$d короны</item>
+        <item quantity="many">Требуются %1$d корон</item>
+    </plurals>
+    <plurals name="vip_store_item_subtitle_time_left">
+        <item quantity="other">Осталось менее %1$d дней</item>
+        <item quantity="one">Осталось менее %1$d дня</item>
+        <item quantity="few">Осталось менее %1$d дней</item>
+        <item quantity="many">Осталось менее %1$d дней</item>
+    </plurals>
+    <plurals name="vip_store_purchase_plan_duration">
+        <item quantity="other">%d дней</item>
+        <item quantity="one">%d день</item>
+        <item quantity="few">%d дня</item>
+        <item quantity="many">%d дней</item>
+    </plurals>
+    <plurals name="wheel_sticker_maximum_actions">
+        <item quantity="other">Максимум %d действий</item>
+        <item quantity="one">Максимум %d действие</item>
+        <item quantity="few">Максимум %d действий</item>
+        <item quantity="many">Максимум %d действий</item>
+    </plurals>
+    <plurals name="wheel_sticker_minimum_actions">
+        <item quantity="other">Минимум %d действий</item>
+        <item quantity="one">Минимум %d действие</item>
+        <item quantity="few">Минимум %d действий</item>
+        <item quantity="many">Минимум %d действий</item>
+    </plurals>
+</resources>

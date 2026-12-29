@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="8.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.banuba.sdk.core.ui.widget.BorderedImageView android:id="@id/autocutThemeImage" android:layout_width="56.0dip" android:layout_height="56.0dip" android:scaleType="centerCrop" android:contentDescription="@null" app:bordered_image_border_drawable="@drawable/ve_bg_border_default" app:bordered_image_corner_radius="8.0dip" app:layout_constraintDimensionRatio="H,1:1" app:radius="8.0dip" />
+    <TextView android:textSize="10.0sp" android:textColor="@color/white_a70" android:ellipsize="end" android:gravity="center" android:id="@id/themeTitle" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:maxLines="1" android:fontFamily="@font/roboto_medium" />
+</LinearLayout>

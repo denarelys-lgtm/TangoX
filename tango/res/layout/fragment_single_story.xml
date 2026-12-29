@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:tag="layout/fragment_single_story_0" android:background="@color/color_global_white" android:layout_width="fill_parent" android:layout_height="fill_parent" android:keepScreenOn="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.facebook.drawee.view.SimpleDraweeView android:tag="binding_1" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <ProgressBar android:layout_gravity="center" android:tag="binding_2" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:tag="binding_3" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <TextView android:textSize="14.0sp" android:textColor="@color/color_global_black" android:gravity="center_horizontal" android:tag="binding_4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="16.0dip" android:paddingEnd="16.0dip" />
+        <me.tango.android.widget.cta.CtaTextButton android:textColor="@color/color_global_white" android:layout_gravity="center" android:tag="binding_5" android:layout_width="180.0dip" android:layout_height="32.0dip" android:layout_marginTop="22.0dip" android:text="@string/reload" style="@style/Tango.Widget.Cta" />
+    </LinearLayout>
+    <FrameLayout android:id="@id/playerContainer" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</FrameLayout>

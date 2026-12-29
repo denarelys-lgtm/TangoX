@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:id="@id/motionLayout" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <me.tango.widget.TranslucentMotionHelper android:id="@id/backgroundTranslucentHelper" android:tag="layout/layout_card_preview_animation_view_0" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <me.tango.glvideofilter.view.VideoFilterPlayerView android:layout_gravity="center" android:id="@id/videoFilterPlayer" android:tag="layout/layout_card_preview_animation_view_1" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+</merge>

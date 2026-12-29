@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:layout_gravity="end|center" android:id="@id/background_view" android:background="@drawable/transparent_dark_bg" android:layout_width="0.0dip" android:layout_height="0.0dip" />
+    <LinearLayout android:gravity="center_vertical" android:layout_gravity="end|center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <TextView android:textColor="@color/color_global_white" android:gravity="center_vertical" android:id="@id/promotion_text" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="48.0dip" android:alpha="0.0" android:paddingStart="8.0dip" style="@style/Tcnn_MessageButton_Text" />
+        <ImageButton android:id="@id/promotion_button" android:layout_width="48.0dip" android:layout_height="48.0dip" android:contentDescription="@null" app:elevation="0.0dip" />
+    </LinearLayout>
+</merge>

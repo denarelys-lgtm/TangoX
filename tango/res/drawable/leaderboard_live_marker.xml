@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="14.0dip" android:width="30.0dip" android:viewportWidth="30.0" android:viewportHeight="14.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="@drawable/$leaderboard_live_marker__0" android:pathData="M0.9775,6.6579C0.9775,3.3442 3.6638,0.6579 6.9775,0.6579H23.0225C26.3362,0.6579 29.0225,3.3442 29.0225,6.6579V7.3421C29.0225,10.6558 26.3362,13.3421 23.0225,13.3421H6.9775C3.6638,13.3421 0.9775,10.6558 0.9775,7.3421V6.6579Z" />
+    <path android:fillColor="@color/color_label_cta" android:pathData="M5.9775,9.8018H10.0331V8.673H7.2192V4.1579H5.9775V9.8018Z" />
+    <path android:fillColor="@color/color_label_cta" android:pathData="M11.0259,9.8018H12.2676V4.1579H11.0259V9.8018Z" />
+    <path android:fillColor="@color/color_label_cta" android:pathData="M15.476,9.8421H16.5726L18.8543,4.1579H17.5159L16.0404,8.1328L14.565,4.1579H13.1943L15.476,9.8421Z" />
+    <path android:fillColor="@color/color_label_cta" android:pathData="M19.7251,9.8018H24.0225V8.6972H20.9587V7.512H23.6194V6.4074H20.9587V5.2625H23.9822V4.1579H19.7251V9.8018Z" />
+</vector>
