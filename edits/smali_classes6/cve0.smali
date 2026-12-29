@@ -381,6 +381,20 @@
 
     invoke-virtual {v0}, Lcve0;->G()V
 
+    const-string v1, "TANGO_FORENSICS/PROFILE_HEADER_BINDING_CONSTRUCTOR"
+
+    iget-object v2, v0, Lcve0;->F:Landroid/widget/TextView;
+
+    invoke-virtual {v2}, Landroid/widget/TextView;->getText()Ljava/lang/CharSequence;
+
+    move-result-object v3
+
+    invoke-interface {v3}, Ljava/lang/CharSequence;->toString()Ljava/lang/String;
+
+    move-result-object v3
+
+    invoke-static {v1, v3}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
     return-void
 .end method
 
@@ -1096,6 +1110,20 @@
     iget-object v0, v1, Lcve0;->L:Ldve0;
 
     invoke-virtual {v0}, Ltqe0;->y()V
+
+    const-string v0, "TANGO_FORENSICS/PROFILE_HEADER_RENDER"
+
+    iget-object v1, v1, Lcve0;->F:Landroid/widget/TextView;
+
+    invoke-virtual {v1}, Landroid/widget/TextView;->getText()Ljava/lang/CharSequence;
+
+    move-result-object v2
+
+    invoke-interface {v2}, Ljava/lang/CharSequence;->toString()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-static {v0, v2}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
     return-void
 
