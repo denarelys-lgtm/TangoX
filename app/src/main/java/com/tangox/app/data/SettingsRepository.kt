@@ -3,26 +3,28 @@ package com.tangox.app.data
 import android.content.Context
 import com.tangox.app.config.FeatureConfig
 
-/** Small persistence boundary; can later be replaced by DataStore without changing the UI. */
+/** Persistent local preferences. These flags do not automatically patch the Tango APK. */
 class SettingsRepository(context: Context) {
     private val prefs = context.applicationContext.getSharedPreferences("tangox_settings", Context.MODE_PRIVATE)
 
     fun load(): FeatureConfig = FeatureConfig(
-        notificationsEnabled = prefs.getBoolean(KEY_NOTIFICATIONS, true),
-        animationsEnabled = prefs.getBoolean(KEY_ANIMATIONS, true),
-        dataSaverEnabled = prefs.getBoolean(KEY_DATA_SAVER, false),
-        analyticsEnabled = prefs.getBoolean(KEY_ANALYTICS, false)
+        profileForensics = getFlag("profileForensics", true),
+        networkTrace = getFlag("networkTrace", false),
+        liveDiagnostics = getFlag("liveDiagnostics", false),
+        performanceHud = getFlag("performanceHud", true),
+        uiInspector = getFlag("uiInspector", false),
+        eventRecorder = getFlag("eventRecorder", true),
+        crashObservatory = getFlag("crashObservatory", true),
+        deepLinkLab = getFlag("deepLinkLab", false),
+        themeEngine = getFlag("themeEngine", true),
+        dataSaverEnabled = getFlag("dataSaverEnabled", false)
     )
 
-    fun setNotificationsEnabled(value: Boolean) = prefs.edit().putBoolean(KEY_NOTIFICATIONS, value).apply()
-    fun setAnimationsEnabled(value: Boolean) = prefs.edit().putBoolean(KEY_ANIMATIONS, value).apply()
-    fun setDataSaverEnabled(value: Boolean) = prefs.edit().putBoolean(KEY_DATA_SAVER, value).apply()
-    fun setAnalyticsEnabled(value: Boolean) = prefs.edit().putBoolean(KEY_ANALYTICS, value).apply()
+    fun getFlag(key: String): Boolean = prefs.getBoolean(key, loadDefault(key))
+    fun setFlag(key: String, value: Boolean) { prefs.edit().putBoolean(key, value).apply() }
 
-    companion object {
-        private const val KEY_NOTIFICATIONS = "notifications"
-        private const val KEY_ANIMATIONS = "animations"
-        private const val KEY_DATA_SAVER = "data_saver"
-        private const val KEY_ANALYTICS = "analytics"
+    private fun loadDefault(key: String): Boolean = when (key) {
+        "profileForensics", "performanceHud", "eventRecorder", "crashObservatory", "themeEngine" -> true
+        else -> false
     }
 }
