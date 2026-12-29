@@ -77,18 +77,25 @@ jobs:
           fi
           printf '%s\n' "${patches[@]}" > output/applied-patches.txt
 
-      - name: Register embedded control center in Tango manifest
+      - name: Register embedded control center and launcher shortcut
         shell: bash
         run: |
           set -euo pipefail
           python3 - <<'PY'
           from pathlib import Path
           import xml.etree.ElementTree as ET
+
           manifest = Path("decoded/AndroidManifest.xml")
           source = manifest.read_text(encoding="utf-8")
-          shortcut = '        <meta-data android:name="android.app.shortcuts" android:resource="@xml/tangox_shortcuts"/>'
+
+          # Static shortcut metadata belongs on the MAIN/LAUNCHER activity,
+          # not directly under <application>.
+          metadata = '        <meta-data android:name="android.app.shortcuts" android:resource="@xml/tangox_shortcuts"/>'
+          source = source.replace(metadata + "\\n", "")
+          source = source.replace(metadata, "")
+
           placed = '        <meta-data android:name="placed_app_key" android:value="17a97ddc2391"/>'
-          launcher = '        <activity android:enableOnBackInvokedCallback="@bool/enableOnBackInvokedCallback" android:exported="true" android:launchMode="singleTop" android:name="me.tango.main_screen.presentation.MainScreenActivity" android:screenOrientation="sensorPortrait" android:theme="@style/Theme.Tango.SplashScreen" android:windowSoftInputMode="stateAlwaysHidden|adjustResize">'
+          launcher = '<activity android:enableOnBackInvokedCallback="@bool/enableOnBackInvokedCallback" android:exported="true" android:launchMode="singleTop" android:name="me.tango.main_screen.presentation.MainScreenActivity" android:screenOrientation="sensorPortrait" android:theme="@style/Theme.Tango.SplashScreen" android:windowSoftInputMode="stateAlwaysHidden|adjustResize">'
           control = '''        <activity android:name="com.tangox.control.ControlCenterActivity" android:exported="true" android:label="TangoX Control Center" android:theme="@android:style/Theme.Material.NoActionBar">
                       <intent-filter>
                           <action android:name="android.intent.action.VIEW"/>
@@ -97,17 +104,37 @@ jobs:
                           <data android:scheme="tangox" android:host="control-center"/>
                       </intent-filter>
                   </activity>'''
-          if shortcut not in source:
+
+          if metadata not in source:
+              if launcher not in source:
+                  raise SystemExit("Could not find Tango MAIN/LAUNCHER Activity anchor.")
+              # Attach metadata to the launcher activity itself.
+              pos = source.find(launcher)
+              close = source.find("        </activity>", pos)
+              if close < 0:
+                  raise SystemExit("Could not find the end of Tango launcher Activity.")
+              source = source[:close] + metadata + "\\n" + source[close:]
+
+          if 'android:name="com.tangox.control.ControlCenterActivity"' not in source:
               if placed not in source:
                   raise SystemExit("Could not find stable application metadata anchor.")
-              source = source.replace(placed, placed + "\n" + shortcut, 1)
-          if 'android:name="com.tangox.control.ControlCenterActivity"' not in source:
-              if launcher not in source:
-                  raise SystemExit("Could not find Tango launcher Activity anchor.")
-              source = source.replace(launcher, control + "\n" + launcher, 1)
-          ET.fromstring(source)
+              source = source.replace(placed, placed + "\\n" + control, 1)
+
+          root = ET.fromstring(source)
+          ns = "{http://schemas.android.com/apk/res/android}"
+          app = root.find("application")
+          activities = app.findall("activity")
+          launcher_activity = next((a for a in activities if a.get(ns + "name") == "me.tango.main_screen.presentation.MainScreenActivity"), None)
+          control_activity = next((a for a in activities if a.get(ns + "name") == "com.tangox.control.ControlCenterActivity"), None)
+          if launcher_activity is None or control_activity is None:
+              raise SystemExit("Required TangoX activities are missing from the manifest.")
+          shortcut_meta = [x for x in launcher_activity.findall("meta-data") if x.get(ns + "name") == "android.app.shortcuts"]
+          if len(shortcut_meta) != 1 or shortcut_meta[0].get(ns + "resource") != "@xml/tangox_shortcuts":
+              raise SystemExit("Shortcut metadata is not attached correctly to the launcher activity.")
+          if any(x.get(ns + "name") == "android.app.shortcuts" for x in app.findall("meta-data")):
+              raise SystemExit("Invalid application-level shortcut metadata remains.")
           manifest.write_text(source, encoding="utf-8")
-          print("Registered ControlCenterActivity and launcher shortcut metadata.")
+          print("Verified: shortcut metadata is attached to MainScreenActivity and ControlCenterActivity is registered.")
           PY
 
       - name: Overlay directly edited files
