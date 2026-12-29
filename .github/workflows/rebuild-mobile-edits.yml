@@ -158,7 +158,7 @@ jobs:
           mkdir -p controlcenter-classes output
           mapfile -t SOURCES < <(find controlcenter/src -name '*.java' -type f | sort)
           test "${#SOURCES[@]}" -gt 0
-          if ! javac -source 8 -target 8 -bootclasspath "$ANDROID_JAR" -d controlcenter-classes "${SOURCES[@]}" > output/javac.log 2>&1; then
+          if ! javac -source 8 -target 8 -classpath "$ANDROID_JAR" -d controlcenter-classes "${SOURCES[@]}" > output/javac.log 2>&1; then
             cat output/javac.log
             exit 1
           fi
