@@ -205,7 +205,11 @@
 
     move-result-object p0
 
-    const/4 v2, 0x0
+    new-instance v2, Ljava/lang/Throwable;
+
+    const-string p0, "Live.totalPoints getter call site"
+
+    invoke-direct {v2, p0}, Ljava/lang/Throwable;-><init>(Ljava/lang/String;)V
 
     invoke-static {v1, p0, v2}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
 
