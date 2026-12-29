@@ -69,6 +69,42 @@ jobs:
       - name: Decode original APK (resources, manifest and smali)
         run: apktool d --force --output decoded original-input/tango.apk
 
+      - name: Restore missing Banuba video-editing XML attribute
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          from pathlib import Path
+          import re
+          import xml.etree.ElementTree as ET
+
+          layout = Path("decoded/res/layout/fragment_video_editing.xml")
+          attrs = Path("decoded/res/values/attrs.xml")
+          if not layout.is_file() or not attrs.is_file():
+              raise SystemExit("Expected decoded Banuba layout/attrs resources were not found.")
+
+          if "is_done_button_visible" not in layout.read_text(encoding="utf-8"):
+              print("Banuba attribute is not used by this decoded layout; nothing to restore.")
+              raise SystemExit(0)
+
+          source = attrs.read_text(encoding="utf-8")
+          ET.fromstring(source)
+          if re.search(r'<attr\\s+[^>]*name=["\\']is_done_button_visible["\\']', source):
+              print("Banuba attribute declaration already exists.")
+              raise SystemExit(0)
+
+          if not re.search(r"</resources>\\s*$", source):
+              raise SystemExit("Could not safely locate the closing resources tag in attrs.xml.")
+
+          source = re.sub(
+              r"</resources>\\s*$",
+              '    <attr name="is_done_button_visible" format="boolean" />\\n</resources>\\n',
+              source,
+          )
+          ET.fromstring(source)
+          attrs.write_text(source, encoding="utf-8")
+          print("Restored boolean declaration for app:is_done_button_visible.")
+          PY
+
       - name: Rebuild APK from decoded project
         run: apktool b decoded --output output/tango-unsigned.apk
 
