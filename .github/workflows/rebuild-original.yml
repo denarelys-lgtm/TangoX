@@ -8,8 +8,8 @@ on:
         required: true
         type: string
       apk_sha256:
-        description: "Expected SHA-256 of tango.apk (recommended; leave blank only if unavailable)"
-        required: false
+        description: "Required SHA-256 of the exact original tango.apk"
+        required: true
         type: string
 
 permissions:
@@ -47,12 +47,14 @@ jobs:
             https://*) ;;
             *) echo "Only HTTPS APK URLs are accepted." >&2; exit 1 ;;
           esac
-          mkdir -p original-input decoded output
-          curl --fail --location --retry 3 --retry-delay 2 "$APK_URL" -o original-input/tango.apk
-          test -s original-input/tango.apk
-          if [ -n "$EXPECTED_SHA256" ]; then
-            echo "$EXPECTED_SHA256  original-input/tango.apk" | sha256sum --check -
+          if ! [[ "$EXPECTED_SHA256" =~ ^[A-Fa-f0-9]{64}$ ]]; then
+            echo "A valid 64-character SHA-256 checksum is required." >&2
+            exit 1
           fi
+          mkdir -p original-input decoded output
+          curl --fail --show-error --location --max-redirs 5 --proto '=https' --proto-redir '=https' --retry 3 --retry-delay 2 "$APK_URL" -o original-input/tango.apk
+          test -s original-input/tango.apk
+          echo "$EXPECTED_SHA256  original-input/tango.apk" | sha256sum --check -
           sha256sum original-input/tango.apk | tee output/input-sha256.txt
           unzip -t original-input/tango.apk >/dev/null
 
