@@ -4,8 +4,8 @@
         android:shortcutId="tangox_control_center"
         android:enabled="true"
         android:icon="@mipmap/ic_launcher"
-        android:shortcutShortLabel="TangoX Lab"
-        android:shortcutLongLabel="Abrir centro de control TangoX">
+        android:shortcutShortLabel="@string/tangox_shortcut_short"
+        android:shortcutLongLabel="@string/tangox_shortcut_long">
         <intent
             android:action="android.intent.action.VIEW"
             android:targetPackage="com.sgiggle.production"
