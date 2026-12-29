@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:tag="layout/view_profile_header_statistics_0" android:paddingBottom="@dimen/margin_8dp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/margin_4dp" android:paddingEnd="@dimen/margin_4dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <me.tango.widget.shimmer.AppShimmerFrameLayout android:tag="binding_1" android:layout_width="fill_parent" android:layout_height="wrap_content" app:shimmer_auto_start="false">
+        <include layout="@layout/view_profile_header_statistics_shimmer" />
+    </me.tango.widget.shimmer.AppShimmerFrameLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/layout_gems" android:tag="binding_2" android:layout_width="0.0dip" android:layout_height="wrap_content" android:paddingStart="@dimen/margin_4dp" android:paddingEnd="@dimen/margin_4dp" app:layout_constraintEnd_toStartOf="@id/layout_likes" app:layout_constraintHorizontal_chainStyle="spread" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:layout_constraintWidth_default="wrap">
+            <TextView android:id="@id/text_gems_count" android:tag="binding_3" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/StatisticsTitleTextView" />
+            <TextView android:id="@id/text_gems_title" android:tag="binding_4" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/profile_diamonds_earned" style="@style/StatisticsSubTitleTextView" />
+            <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <TextView android:id="@+id/text_credits_count" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="—" style="@style/StatisticsTitleTextView" />
+                <TextView android:id="@+id/text_credits_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Credits" style="@style/StatisticsSubTitleTextView" />
+                <TextView android:id="@+id/text_points_count" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="—" style="@style/StatisticsTitleTextView" />
+                <TextView android:id="@+id/text_points_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Points" style="@style/StatisticsSubTitleTextView" />
+                <TextView android:id="@+id/text_total_points_count" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="—" style="@style/StatisticsTitleTextView" />
+                <TextView android:id="@+id/text_total_points_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Total points" style="@style/StatisticsSubTitleTextView" />
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/layout_likes" android:tag="binding_5" android:clickable="false" android:layout_width="0.0dip" android:layout_height="wrap_content" android:paddingStart="@dimen/margin_4dp" android:paddingEnd="@dimen/margin_4dp" app:layout_constraintEnd_toStartOf="@id/layout_followers" app:layout_constraintStart_toEndOf="@id/layout_gems" app:layout_constraintTop_toTopOf="parent" app:layout_constraintWidth_default="wrap">
+            <TextView android:id="@id/text_likes_count" android:tag="binding_6" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/StatisticsTitleTextView" />
+            <TextView android:tag="binding_7" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/likes" style="@style/StatisticsSubTitleTextView" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/layout_followers" android:tag="binding_8" android:layout_width="0.0dip" android:layout_height="wrap_content" android:paddingStart="@dimen/margin_4dp" android:paddingEnd="@dimen/margin_4dp" app:layout_constraintEnd_toStartOf="@id/layout_following" app:layout_constraintStart_toEndOf="@id/layout_likes" app:layout_constraintTop_toTopOf="parent" app:layout_constraintWidth_default="wrap">
+            <TextView android:id="@id/text_followers_count" android:tag="binding_9" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/StatisticsTitleTextView" />
+            <TextView android:id="@id/text_followers_title" android:tag="binding_10" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/StatisticsSubTitleTextView" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/layout_following" android:tag="binding_11" android:layout_width="0.0dip" android:layout_height="wrap_content" android:paddingStart="@dimen/margin_4dp" android:paddingEnd="@dimen/margin_4dp" app:layout_constraintEnd_toStartOf="@id/layout_fans" app:layout_constraintStart_toEndOf="@id/layout_followers" app:layout_constraintTop_toTopOf="parent" app:layout_constraintWidth_default="wrap">
+            <TextView android:id="@id/text_following_count" android:tag="binding_12" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/StatisticsTitleTextView" />
+            <TextView android:id="@id/text_following_title" android:tag="binding_13" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/StatisticsSubTitleTextView" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/layout_fans" android:tag="binding_14" android:layout_width="0.0dip" android:layout_height="wrap_content" android:paddingStart="@dimen/margin_4dp" android:paddingEnd="@dimen/margin_4dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toEndOf="@id/layout_following" app:layout_constraintTop_toTopOf="parent" app:layout_constraintWidth_default="wrap">
+            <TextView android:id="@id/text_fans_count" android:tag="binding_15" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/StatisticsTitleTextView" />
+            <TextView android:id="@id/text_fans_title" android:tag="binding_16" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/bc_statistics_fans_title" style="@style/StatisticsSubTitleTextView" />
+        </LinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</FrameLayout>
