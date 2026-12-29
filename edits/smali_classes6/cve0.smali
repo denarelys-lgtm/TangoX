@@ -603,6 +603,13 @@
 
     iput-object p1, p0, Lcve0;->I:Lnk10;
 
+    # Force the profile-specific gems string into text_gems_count.
+    iget-object v0, p0, Lcve0;->F:Landroid/widget/TextView;
+
+    iget-object v1, p1, Lnk10;->c:Ljava/lang/String;
+
+    invoke-static {v0, v1}, Ldqa0;->E(Landroid/widget/TextView;Ljava/lang/CharSequence;)V
+
     monitor-enter p0
 
     :try_start_0
