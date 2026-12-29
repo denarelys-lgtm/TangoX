@@ -1,0 +1,66 @@
+name: Import decoded Tango source into repository
+
+on:
+  workflow_dispatch:
+    inputs:
+      source_run_id:
+        description: "Successful Actions run containing Tango-mobile-edit-build"
+        required: true
+        default: "52526951421"
+        type: string
+
+permissions:
+  actions: read
+  contents: write
+
+jobs:
+  import-source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Download the already-decoded project artifact
+        uses: actions/download-artifact@v4
+        with:
+          name: Tango-mobile-edit-build
+          path: artifact
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          repository: ${{ github.repository }}
+          run-id: ${{ inputs.source_run_id }}
+
+      - name: Extract clean editable source tree
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -s artifact/tango-decoded-editable.zip
+          test ! -e tango
+          mkdir tango
+          unzip -q artifact/tango-decoded-editable.zip -d tango
+          test -s tango/AndroidManifest.xml
+          test -s tango/apktool.yml
+          grep -q 'package="com.sgiggle.production"' tango/AndroidManifest.xml
+          grep -q 'versionCode: 1752058655' tango/apktool.yml
+          grep -q 'versionName: 9.85.11' tango/apktool.yml
+          # Apktool regenerates this directory during every build; it is not source.
+          rm -rf tango/build
+          echo "Files to commit: $(find tango -type f | wc -l)"
+          echo "Source tree size: $(du -sh tango | cut -f1)"
+          largest="$(find tango -type f -printf '%s\n' | sort -nr | head -n 1)"
+          test "${largest:-0}" -lt 100000000
+
+      - name: Commit the complete editable Tango project
+        shell: bash
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f tango/
+          git diff --cached --quiet && { echo "No new source files to commit."; exit 1; }
+          git commit -m "Import complete decoded Tango source project"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
