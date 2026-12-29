@@ -1,37 +1,36 @@
-# Mapa del proyecto Tango decodificado
+# Mapa del proyecto Tango
 
-## Dos proyectos distintos
+## Directorios principales
 
-- `app/`: módulo Android starter de ejemplo. No es Tango y no debe confundirse con la APK decodificada.
-- `decoded/`: carpeta temporal creada por Apktool dentro de GitHub Actions. Su contenido completo se entrega como ZIP de artefacto y no se guarda en Git porque incluye decenas de miles de archivos y bibliotecas nativas.
+- `tango/`: proyecto Tango decodificado y versionado en Git después de la importación inicial. Contiene Smali, recursos, manifiesto, assets, bibliotecas nativas y metadatos Apktool.
+- `app/`: módulo Android starter independiente. No es la aplicación Tango original.
+- `edits/`: overlays; cada archivo sustituye el archivo de la misma ruta relativa dentro de `tango/`.
+- `patches/`: parches unified diff que se aplican antes de los overlays.
 
-## Qué contiene el ZIP decodificado
+## Contenido de tango/
 
-| Ruta | Contenido | Uso habitual |
+| Ruta | Contenido | Uso |
 |---|---|---|
-| `AndroidManifest.xml` | Componentes, permisos, actividades y configuración | Revisar componentes y permisos con cuidado |
+| `AndroidManifest.xml` | Componentes, permisos, actividades y configuración | Revisar componentes y permisos |
 | `res/` | XML, layouts, strings, drawables y otros recursos | Textos, diseños y recursos visuales |
-| `smali/` y `smali_classes2/`… | Código Dalvik desensamblado | Lógica de la aplicación; requiere cambios precisos |
-| `lib/` | Bibliotecas nativas por arquitectura | No editar sin entender ABI y dependencias |
-| `assets/` | Recursos empaquetados de la aplicación | Archivos de datos y recursos |
+| `smali/` y `smali_classes2/`… | Código Dalvik desensamblado | Lógica de la aplicación |
+| `lib/` | Bibliotecas nativas por arquitectura | No editar sin conocer ABI y dependencias |
+| `assets/` | Recursos empaquetados | Datos y recursos de la app |
+| `apktool.yml` | Metadatos de Apktool | Configuración de reconstrucción |
 
-El número de carpetas Smali depende de los DEX presentes en la APK base.
+La carpeta `build/` no se versiona: Apktool la genera durante la compilación.
 
-## Cómo editar desde GitHub móvil
+## Compilación
 
-1. Descarga el ZIP del artefacto de una compilación exitosa.
-2. Encuentra la ruta exacta del archivo que quieres modificar.
-3. Crea en `edits/` un archivo con esa misma ruta relativa. Ejemplo: `edits/res/values/strings.xml`.
-4. Copia el archivo original completo y cambia solo el contenido necesario.
-5. Ejecuta el workflow de reconstrucción desde tu rama.
+- Una sola vez: **Actions → Import decoded Tango source into repository**.
+- Después de la importación: **Actions → Build Tango APK from committed source**.
 
-El workflow aplica `patches/*.patch` y luego superpone los archivos completos de `edits/` sobre la carpeta decodificada. Así puedes editar XML o Smali desde el editor web de GitHub sin preparar manualmente un diff.
+La compilación normal no descarga ni descompila la APK original. Copia `tango/` a un directorio de trabajo, aplica parches y overlays, reconstruye con Apktool y verifica que el APK conserve package `com.sgiggle.production`, versionCode `1752058655` y versionName `9.85.11`.
 
-## Reglas de seguridad y calidad
+## Reglas de calidad
 
-- No edites el APK binario directamente en el repositorio.
-- No subas el ZIP decodificado completo a Git.
-- No cambies package name, firma, permisos, identidad visual o comportamiento no solicitado.
-- Haz un cambio por vez y conserva una compilación conocida como referencia.
-- Una compilación correcta verifica reconstrucción y firma debug; no demuestra que la app funcione correctamente en todos los dispositivos ni que los servicios backend estén disponibles.
-- La APK reconstruida usa una firma debug nueva y no se instala como actualización sobre la aplicación oficial firmada por Tango.
+- Mantén la identidad original de Tango.
+- Haz un cambio por vez y verifica el resultado de cada compilación.
+- No cambies permisos, package o comportamiento no solicitado.
+- Una compilación correcta demuestra que se pudo reconstruir y firmar; no garantiza que todos los servicios remotos funcionen.
+- La firma generada es debug y no sustituye la firma oficial de Tango.
