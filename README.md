@@ -20,7 +20,7 @@ En GitHub: abre **Actions → Android CI → Run workflow**. Cada push o pull re
 
 No necesitas Android Studio ni Termux. Usa el flujo **Actions → Rebuild Tango APK with mobile edits** y añade parches de texto en `patches/*.patch`. GitHub Actions descarga y verifica la APK original, la decodifica, aplica tus parches Smali/XML y reconstruye una APK de depuración.
 
-Guía paso a paso: [docs/MOBILE_EDITING.md](docs/MOBILE_EDITING.md).
+Guía paso a paso: [docs/MOBILE_EDITING.md](docs/MOBILE_EDITING.md). Mapa de carpetas y archivos: [docs/PROJECT_MAP.md](docs/PROJECT_MAP.md). Para cambios directos, coloca archivos completos bajo `edits/` conservando sus rutas relativas; para cambios pequeños también puedes usar `patches/*.patch`.
 
 La APK original no se guarda en Git; debe estar disponible como asset HTTPS de un GitHub Release. El workflow solicita su URL y SHA-256 para comprobar que se usa exactamente la base esperada.
 
@@ -29,7 +29,9 @@ La APK original no se guarda en Git; debe estar disponible como asset HTTPS de u
 ```
 app/                         # Kotlin starter independiente; NO es la app Tango original
 patches/                     # Parches Smali/XML editables desde GitHub móvil
+edits/                       # Archivos completos que sustituyen rutas del proyecto decodificado
 docs/MOBILE_EDITING.md       # Guía de edición desde teléfono
+docs/PROJECT_MAP.md          # Mapa de recursos, Smali y estructura decodificada
 .github/workflows/
   android.yml
   rebuild-original.yml
