@@ -49,7 +49,7 @@ jobs:
           rm -rf tango/build
           echo "Files to commit: $(find tango -type f | wc -l)"
           echo "Source tree size: $(du -sh tango | cut -f1)"
-          largest="$(find tango -type f -printf '%s\n' | sort -nr | head -n 1)"
+          largest="$(find tango -type f -printf '%s\n' | awk 'BEGIN { max=0 } $1 > max { max=$1 } END { print max }')"
           test "${largest:-0}" -lt 100000000
 
       - name: Commit the complete editable Tango project
