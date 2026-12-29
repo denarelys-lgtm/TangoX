@@ -1,57 +1,45 @@
 # TangoX
 
-Proyecto Android modular preparado para compilarse en GitHub Actions. Esta primera base crea una aplicación Android propia llamada **TangoX**, con una pantalla de ajustes extensible y persistencia local de preferencias.
+Repositorio de reconstrucción editable de la aplicación Tango a partir de su APK, conservando su identidad original.
 
-> **Importante sobre el APK de referencia:** un APK es un paquete compilado, no el proyecto fuente original. No es posible recuperar de forma fiable el código Kotlin/Java, los servicios backend, claves, configuración privada ni el historial de compilación a partir del APK. El APK recibido mide aproximadamente 182 MB y no se incorpora al repositorio. Esta base no afirma ser una reconstrucción funcional de la aplicación Tango original ni reutiliza su código propietario.
+> **Alcance técnico:** el proyecto `tango/` contiene Smali, recursos, manifiesto y bibliotecas nativas extraídos de la APK. No recupera el código Kotlin/Java original, backend, claves privadas ni el historial de compilación. `app/` sigue siendo un módulo Android starter separado; no es la aplicación Tango.
 
-## Compilar la aplicación starter
+## Migración inicial (una sola vez)
 
-- Android Gradle Plugin: 8.7.3
-- Gradle: 8.9
-- JDK: 17
-- SDK compile/target: 35
-- SDK mínimo: 23
+La última compilación exitosa generó el artefacto `Tango-mobile-edit-build` en la ejecución `52526951421`. Para incorporar permanentemente el código decodificado al repositorio:
 
-En Android Studio: abre la raíz del repositorio y ejecuta `app > Tasks > build > assembleDebug`.
+1. Abre **Actions → Import decoded Tango source into repository**.
+2. Selecciona la rama `main` y pulsa **Run workflow**.
+3. Deja el identificador predeterminado `52526951421` y ejecuta.
+4. El workflow descarga el proyecto decodificado ya existente, excluye `build/` (salida temporal de Apktool) y hace un commit de los archivos reales en `tango/`.
 
-En GitHub: abre **Actions → Android CI → Run workflow**. Cada push o pull request también ejecuta la compilación. El APK de depuración se publica como artefacto `TangoX-debug`.
+La importación no vuelve a descargar ni descompilar la APK original. El artefacto de origen tiene retención limitada, así que ejecuta esta migración antes de que expire.
 
-## Editar y reconstruir la APK Tango desde el teléfono
+## Compilar después de la migración
 
-No necesitas Android Studio ni Termux. Usa el flujo **Actions → Rebuild Tango APK with mobile edits** y añade parches de texto en `patches/*.patch`. GitHub Actions descarga y verifica la APK original, la decodifica, aplica tus parches Smali/XML y reconstruye una APK de depuración.
+Una vez que exista `tango/`, abre **Actions → Build Tango APK from committed source → Run workflow**. Esta compilación parte directamente de los archivos guardados en el repositorio: no pide URL ni SHA-256 de la APK y no ejecuta `apktool d`.
 
-Guía paso a paso: [docs/MOBILE_EDITING.md](docs/MOBILE_EDITING.md). Mapa de carpetas y archivos: [docs/PROJECT_MAP.md](docs/PROJECT_MAP.md). Para cambios directos, coloca archivos completos bajo `edits/` conservando sus rutas relativas; para cambios pequeños también puedes usar `patches/*.patch`.
+El flujo aplica primero `patches/*.patch` y después los archivos completos de `edits/`, reconstruye con Apktool, comprueba el package/version, alinea y firma con una clave debug nueva. El APK resultante no puede instalarse como actualización encima de la aplicación oficial firmada por Tango.
 
-La APK original no se guarda en Git; debe estar disponible como asset HTTPS de un GitHub Release. El workflow solicita su URL y SHA-256 para comprobar que se usa exactamente la base esperada.
+## Editar desde el teléfono
 
-## Estructura
+No necesitas Android Studio ni Termux:
 
-```
-app/                         # Kotlin starter independiente; NO es la app Tango original
-patches/                     # Parches Smali/XML editables desde GitHub móvil
-edits/                       # Archivos completos que sustituyen rutas del proyecto decodificado
-docs/MOBILE_EDITING.md       # Guía de edición desde teléfono
-docs/PROJECT_MAP.md          # Mapa de recursos, Smali y estructura decodificada
-.github/workflows/
-  android.yml
-  rebuild-original.yml
-  rebuild-mobile-edits.yml
-```
+- **`tango/`**: fuente decodificada permanente; contiene el proyecto base.
+- **`edits/`**: coloca aquí archivos completos que sustituyen rutas relativas dentro de `tango/` (por ejemplo, `edits/res/values/strings.xml`).
+- **`patches/`**: parches unified diff para cambios pequeños de Smali/XML.
+- **`docs/MOBILE_EDITING.md`**: instrucciones paso a paso.
+- **`docs/PROJECT_MAP.md`**: mapa de carpetas del proyecto.
 
-## Añadir configuraciones a la app starter
+Haz cambios pequeños, conserva la identidad original y reconstruye desde Actions después de cada cambio.
 
-1. Añade una propiedad con valor predeterminado en `FeatureConfig.kt`.
-2. Añade su lectura/escritura en `SettingsRepository.kt`.
-3. Registra el control en `MainActivity.kt` o crea una pantalla/fragmento dedicado.
-4. Añade pruebas para valores por defecto, persistencia y migraciones.
+## Componentes del repositorio
 
-Las preferencias se guardan localmente. No se incluyen aún login, streaming, pagos, chat, API ni servicios de Tango: requieren especificaciones, credenciales y/o backend autorizado.
+- `tango/`: proyecto Tango decodificado, incorporado después de la migración inicial.
+- `app/`: starter Android independiente; no reemplaza a `tango/`.
+- `edits/`: overlays editables.
+- `patches/`: parches de texto.
+- `.github/workflows/import-decoded-tango.yml`: importación inicial de una sola vez.
+- `.github/workflows/rebuild-mobile-edits.yml`: compilación normal desde el código guardado.
 
-## Seguridad, limitaciones y distribución
-
-No guardes tokens, contraseñas, claves de firma ni secretos en el código. El workflow de reconstrucción genera un APK debug firmado con una clave nueva, no una actualización con la firma oficial. Decodificar DEX produce Smali, recursos y manifiesto; no recupera el código Kotlin/Java original, backend ni credenciales. Modifica o redistribuye APK/código de terceros únicamente si tienes autorización.
-
-## Auditorías
-
-- [Auditoría técnica e inventario](docs/RECONSTRUCTION_AUDIT.md)
-- [Mapa de funciones y revisión de seguridad](docs/FEATURE_AND_SECURITY_REVIEW.md)
+Modifica o redistribuye código de terceros únicamente si tienes autorización.
