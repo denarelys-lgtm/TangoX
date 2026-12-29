@@ -42,3 +42,10 @@ Las preferencias se guardan localmente. No se incluyen aún login, streaming, pa
 ## Seguridad y distribución
 
 No guardes tokens, contraseñas, claves de firma ni secretos en el código. Usa GitHub Actions Secrets para credenciales de publicación. El workflow actual genera un APK debug, no un APK firmado para producción.
+
+## Auditorías de la APK reconstruida
+
+- [Auditoría técnica e inventario](docs/RECONSTRUCTION_AUDIT.md)
+- [Mapa de funciones y revisión de seguridad](docs/FEATURE_AND_SECURITY_REVIEW.md)
+
+Estas auditorías son análisis estáticos del APK decodificado. No sustituyen pruebas en dispositivo y no modifican la APK funcional.
