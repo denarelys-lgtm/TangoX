@@ -394,7 +394,9 @@
 
     iput-object p12, p0, Lcom/tango/profilerator/proto/v3/UserProfileResponseEntry;->chat:Lcom/tango/profilerator/proto/v3/Chat;
 
-    iput-object p13, p0, Lcom/tango/profilerator/proto/v3/UserProfileResponseEntry;->commonFollowers:Lcom/tango/profilerator/proto/v3/CommonFollowers;
+    move-object/from16 v1, p13
+
+    iput-object v1, p0, Lcom/tango/profilerator/proto/v3/UserProfileResponseEntry;->commonFollowers:Lcom/tango/profilerator/proto/v3/CommonFollowers;
 
     move-object/from16 p1, p14
 
