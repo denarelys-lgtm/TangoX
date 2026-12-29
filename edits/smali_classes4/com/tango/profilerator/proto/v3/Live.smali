@@ -181,7 +181,7 @@
 .end method
 
 .method public final d()Ljava/lang/Integer;
-    .locals 3
+    .locals 4
 
     iget-object v0, p0, Lcom/tango/profilerator/proto/v3/Live;->totalPoints:Ljava/lang/Integer;
 
@@ -205,13 +205,15 @@
 
     move-result-object p0
 
-    new-instance v2, Ljava/lang/Throwable;
+    move-object v2, p0
+
+    new-instance v3, Ljava/lang/Throwable;
 
     const-string p0, "Live.totalPoints getter call site"
 
-    invoke-direct {v2, p0}, Ljava/lang/Throwable;-><init>(Ljava/lang/String;)V
+    invoke-direct {v3, p0}, Ljava/lang/Throwable;-><init>(Ljava/lang/String;)V
 
-    invoke-static {v1, p0, v2}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
+    invoke-static {v1, v2, v3}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
 
     return-object v0
 .end method
