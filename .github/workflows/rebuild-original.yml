@@ -71,10 +71,9 @@ jobs:
         run: apktool b decoded --output output/tango-unsigned.apk
 
       - name: Align and sign rebuilt APK
-        env:
-          BUILD_TOOLS: ${{ env.ANDROID_HOME }}/build-tools/35.0.0
         run: |
           set -euo pipefail
+          BUILD_TOOLS="$ANDROID_HOME/build-tools/35.0.0"
           keytool -genkeypair -v \
             -keystore output/debug.keystore \
             -storepass android -keypass android \
