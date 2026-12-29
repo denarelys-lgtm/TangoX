@@ -77,6 +77,39 @@ jobs:
           fi
           printf '%s\n' "${patches[@]}" > output/applied-patches.txt
 
+      - name: Register embedded control center in Tango manifest
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          from pathlib import Path
+          import xml.etree.ElementTree as ET
+          manifest = Path("decoded/AndroidManifest.xml")
+          source = manifest.read_text(encoding="utf-8")
+          shortcut = '        <meta-data android:name="android.app.shortcuts" android:resource="@xml/tangox_shortcuts"/>'
+          placed = '        <meta-data android:name="placed_app_key" android:value="17a97ddc2391"/>'
+          launcher = '        <activity android:enableOnBackInvokedCallback="@bool/enableOnBackInvokedCallback" android:exported="true" android:launchMode="singleTop" android:name="me.tango.main_screen.presentation.MainScreenActivity" android:screenOrientation="sensorPortrait" android:theme="@style/Theme.Tango.SplashScreen" android:windowSoftInputMode="stateAlwaysHidden|adjustResize">'
+          control = '''        <activity android:name="com.tangox.control.ControlCenterActivity" android:exported="true" android:label="TangoX Control Center" android:theme="@android:style/Theme.Material.NoActionBar">
+                      <intent-filter>
+                          <action android:name="android.intent.action.VIEW"/>
+                          <category android:name="android.intent.category.DEFAULT"/>
+                          <category android:name="android.intent.category.BROWSABLE"/>
+                          <data android:scheme="tangox" android:host="control-center"/>
+                      </intent-filter>
+                  </activity>'''
+          if shortcut not in source:
+              if placed not in source:
+                  raise SystemExit("Could not find stable application metadata anchor.")
+              source = source.replace(placed, placed + "\\n" + shortcut, 1)
+          if 'android:name="com.tangox.control.ControlCenterActivity"' not in source:
+              if launcher not in source:
+                  raise SystemExit("Could not find Tango launcher Activity anchor.")
+              source = source.replace(launcher, control + "\\n" + launcher, 1)
+          ET.fromstring(source)
+          manifest.write_text(source, encoding="utf-8")
+          print("Registered ControlCenterActivity and launcher shortcut metadata.")
+          PY
+
       - name: Overlay directly edited files
         shell: bash
         run: |
