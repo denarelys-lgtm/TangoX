@@ -1,16 +1,7 @@
-name: Rebuild Tango APK with mobile edits
+name: Build Tango APK from committed source
 
 on:
   workflow_dispatch:
-    inputs:
-      apk_url:
-        description: "HTTPS direct-download URL of the original tango.apk GitHub Release asset"
-        required: true
-        type: string
-      apk_sha256:
-        description: "SHA-256 of the exact original APK (64 hexadecimal characters)"
-        required: true
-        type: string
 
 permissions:
   contents: read
@@ -24,7 +15,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 120
     steps:
-      - name: Checkout repository and editable patches
+      - name: Checkout committed Tango source
         uses: actions/checkout@v4
 
       - name: Set up Java
@@ -41,26 +32,18 @@ jobs:
       - name: Install Android build tools
         run: sdkmanager "build-tools;35.0.0"
 
-      - name: Download and verify original APK
-        env:
-          APK_URL: ${{ inputs.apk_url }}
-          EXPECTED_SHA256: ${{ inputs.apk_sha256 }}
+      - name: Validate and stage committed Tango project
+        shell: bash
         run: |
           set -euo pipefail
-          case "$APK_URL" in https://*) ;; *) echo "Only HTTPS URLs are accepted." >&2; exit 1 ;; esac
-          [[ "$EXPECTED_SHA256" =~ ^[A-Fa-f0-9]{64}$ ]] || { echo "Invalid SHA-256." >&2; exit 1; }
-          mkdir -p original-input decoded output
-          curl --fail --show-error --location --max-redirs 5 --proto '=https' --proto-redir '=https' --retry 3 "$APK_URL" -o original-input/tango.apk
-          test -s original-input/tango.apk
-          echo "$EXPECTED_SHA256  original-input/tango.apk" | sha256sum --check -
-          sha256sum original-input/tango.apk | tee output/input-sha256.txt
-          unzip -t original-input/tango.apk >/dev/null
-
-      - name: Verify APK identity
-        run: |
-          set -euo pipefail
-          BADGING="$("$ANDROID_HOME/build-tools/35.0.0/aapt" dump badging original-input/tango.apk)"
-          printf '%s\n' "$BADGING" | grep -F "package: name='com.sgiggle.production' versionCode='1752058655' versionName='9.85.11'"
+          test -f tango/AndroidManifest.xml
+          test -f tango/apktool.yml
+          grep -q 'package="com.sgiggle.production"' tango/AndroidManifest.xml
+          grep -q 'versionCode: 1752058655' tango/apktool.yml
+          grep -q 'versionName: 9.85.11' tango/apktool.yml
+          mkdir -p decoded output
+          cp -a tango/. decoded/
+          echo "Using the committed Tango project; no APK download or decoding is performed."
 
       - name: Install Apktool
         run: |
@@ -70,9 +53,6 @@ jobs:
           chmod +x apktool
           ./apktool --version
 
-      - name: Decode APK into editable Smali and resources
-        run: ./apktool d --force --output decoded original-input/tango.apk
-
       - name: Apply repository patches
         shell: bash
         run: |
@@ -80,7 +60,7 @@ jobs:
           shopt -s nullglob
           patches=(patches/*.patch)
           if (("${#patches[@]}" == 0)); then
-            echo "No .patch files found. Building the untouched decoded APK."
+            echo "No .patch files found. Building the committed Tango source."
           else
             for file in "${patches[@]}"; do
               echo "Applying $file"
@@ -88,7 +68,6 @@ jobs:
             done
           fi
           printf '%s\n' "${patches[@]}" > output/applied-patches.txt
-
 
       - name: Overlay directly edited files
         shell: bash
@@ -119,20 +98,22 @@ jobs:
               raise SystemExit(0)
           source = attrs.read_text(encoding="utf-8")
           ET.fromstring(source)
-          if re.search(r'<attr\s+[^>]*name=["\']is_done_button_visible["\']', source):
+          if re.search(r'<attr\s+[^>]*name=["\\']is_done_button_visible["\\']', source):
               raise SystemExit(0)
-          if not re.search(r"</resources>\s*$", source):
+          if not re.search(r"</resources>\\s*$", source):
               raise SystemExit("Could not safely locate attrs.xml closing tag.")
-          source = re.sub(r"</resources>\s*$", '    <attr name="is_done_button_visible" format="boolean" />\n</resources>\n', source)
+          source = re.sub(r"</resources>\\s*$", '    <attr name="is_done_button_visible" format="boolean" />\\n</resources>\\n', source)
           ET.fromstring(source)
           attrs.write_text(source, encoding="utf-8")
           PY
 
-      - name: Rebuild, align and debug-sign APK
+      - name: Rebuild, verify identity, align and debug-sign APK
         run: |
           set -euo pipefail
           BUILD_TOOLS="$ANDROID_HOME/build-tools/35.0.0"
           ./apktool b decoded --output output/tango-unsigned.apk
+          BADGING="$("$BUILD_TOOLS/aapt" dump badging output/tango-unsigned.apk)"
+          printf '%s\\n' "$BADGING" | grep -F "package: name='com.sgiggle.production' versionCode='1752058655' versionName='9.85.11'"
           keytool -genkeypair -v -keystore output/debug.keystore -storepass android -keypass android -alias androiddebugkey -dname "CN=Android Debug,O=Android,C=US" -keyalg RSA -keysize 2048 -validity 10000
           "$BUILD_TOOLS/zipalign" -f -p 4 output/tango-unsigned.apk output/tango-aligned.apk
           "$BUILD_TOOLS/apksigner" sign --ks output/debug.keystore --ks-pass pass:android --key-pass pass:android --out output/tango-edited-debug.apk output/tango-aligned.apk
@@ -140,7 +121,7 @@ jobs:
           "$BUILD_TOOLS/aapt" dump badging output/tango-edited-debug.apk | head -n 3
           (cd decoded && zip -qr ../output/tango-decoded-editable.zip .)
 
-      - name: Upload APK and editable decoded project
+      - name: Upload APK and editable project snapshot
         if: success()
         uses: actions/upload-artifact@v4
         with:
@@ -148,7 +129,6 @@ jobs:
           path: |
             output/tango-edited-debug.apk
             output/tango-decoded-editable.zip
-            output/input-sha256.txt
             output/applied-patches.txt
           if-no-files-found: error
           retention-days: 30
