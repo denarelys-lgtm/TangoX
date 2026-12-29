@@ -1,46 +1,38 @@
 # Editar y reconstruir Tango desde el teléfono
 
-No necesitas Android Studio ni Termux. El repositorio tiene dos etapas: una importación inicial del proyecto decodificado y, después, compilaciones directas desde el código guardado en GitHub.
+No necesitas Android Studio ni Termux. El proyecto fuente vive en GitHub y el workflow produce el APK integrado.
 
-## 1. Importar el proyecto completo una sola vez
+## 1. Obtener el APK
 
-La ejecución exitosa `52526951421` contiene el artefacto `Tango-mobile-edit-build`, que incluye `tango-decoded-editable.zip`.
+1. Abre el repositorio en GitHub y entra en **Actions**.
+2. Abre la ejecución más reciente de **Build Tango APK from committed source**.
+3. En **Artifacts**, descarga `Tango-mobile-edit-build`.
+4. Extrae `tango-edited-debug.apk` e instálalo en Android.
 
-1. Abre el repositorio en GitHub.
-2. Entra en **Actions**.
-3. Selecciona **Import decoded Tango source into repository**.
-4. Selecciona la rama **main**.
-5. Deja el valor predeterminado del campo `source_run_id`: `52526951421`.
-6. Pulsa **Run workflow**.
+El artefacto también incluye `tango-decoded-editable.zip` y `applied-patches.txt`.
 
-El workflow recupera el ZIP ya generado, extrae los archivos fuente en `tango/`, valida el manifiesto, package y versión, excluye `build/` porque Apktool lo vuelve a generar, y hace un commit de los archivos al repositorio. Esta operación no descompila otra vez la APK original.
+**Firma:** el APK se firma con una clave debug nueva. Android no lo acepta como actualización sobre la app oficial firmada por Tango. Si aparece un conflicto de firma, desinstalar la versión anterior puede ser necesario y elimina sus datos locales.
 
-**Importante:** el artefacto de origen tiene retención limitada. Ejecuta la importación antes de su vencimiento.
+## 2. Abrir el centro de control dentro de Tango
 
-## 2. Compilar a partir del proyecto permanente
+- Mantén pulsado el icono de Tango en el launcher y toca el acceso directo **TangoX Lab**.
+- También está registrado el enlace profundo `tangox://control-center`.
 
-Después de que la importación termine correctamente:
-
-1. Abre **Actions**.
-2. Selecciona **Build Tango APK from committed source**.
-3. Selecciona **main** y pulsa **Run workflow**.
-
-Este workflow usa `tango/` directamente. Ya no necesita la URL ni el SHA-256 de la APK original, y no ejecuta el paso de descompilación. Reconstruye, valida la identidad del paquete y genera un APK firmado con clave debug.
+El panel muestra interruptores experimentales, diagnóstico local del dispositivo e historial de eventos. Los interruptores guardan preferencias locales; cada función interna necesita instrumentación específica para que el flag cambie su comportamiento.
 
 ## 3. Editar archivos desde GitHub móvil
 
-- El proyecto base vive en `tango/`.
-- Para sustituir un archivo completo, crea en `edits/` la misma ruta relativa. Ejemplo: para modificar `tango/res/values/strings.xml`, crea `edits/res/values/strings.xml`.
-- Copia el contenido completo del archivo original y cambia únicamente lo necesario.
-- Para cambios pequeños, crea un parche unified diff en `patches/0001-mi-cambio.patch`.
-- Ejecuta **Build Tango APK from committed source** después de guardar los cambios.
+- `tango/`: proyecto base decodificado.
+- `controlcenter/`: código Java del centro de control integrado.
+- `edits/`: para sustituir un archivo completo, crea la misma ruta relativa. Ejemplo: para cambiar `tango/res/values/strings.xml`, crea `edits/res/values/strings.xml`.
+- `patches/`: para cambios pequeños, añade un parche unified diff.
+- El workflow registra el Activity y el acceso directo, compila el panel a DEX y lo incorpora como `classes9.dex`.
 
-Los parches se aplican primero y los archivos completos de `edits/` después; por tanto, el overlay gana si ambos afectan la misma ruta.
+Los cambios en `tango/`, `edits/`, `patches/`, `controlcenter/` o en el workflow activan automáticamente la reconstrucción en `main`. También puedes ejecutar **Build Tango APK from committed source** manualmente desde Actions.
 
 ## Límites técnicos
 
 - Smali es código Dalvik desensamblado, no el código Kotlin/Java original.
 - Los servicios backend, credenciales, claves privadas y sistemas externos no se recuperan al decodificar.
 - La APK reconstruida usa una firma debug nueva y no puede instalarse como actualización sobre la APK oficial.
-- No cambies el package `com.sgiggle.production`, el nombre, icono, marca ni identidad de Tango salvo que se solicite expresamente.
 - Modifica o redistribuye APK/código de terceros únicamente si tienes autorización.
