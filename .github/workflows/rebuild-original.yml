@@ -97,7 +97,7 @@ jobs:
 
           source = re.sub(
               r"</resources>\s*$",
-              '    <attr name="is_done_button_visible" format="boolean" />\\n</resources>\\n',
+              '    <attr name="is_done_button_visible" format="boolean" />\n</resources>\n',
               source,
           )
           ET.fromstring(source)
