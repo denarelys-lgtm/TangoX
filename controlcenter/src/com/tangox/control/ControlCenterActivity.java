@@ -90,10 +90,12 @@ public final class ControlCenterActivity extends Activity {
         toggle.setTextSize(14);
         toggle.setTextColor(0xFFF4EEFF);
         toggle.setChecked(getSharedPreferences(PREFS, MODE_PRIVATE).getBoolean(key, defaultValue));
-        toggle.setOnCheckedChangeListener((button, enabled) -> {
-            getSharedPreferences(PREFS, MODE_PRIVATE).edit().putBoolean(key, enabled).apply();
-            record("FEATURE_FLAG_CHANGED", key + "=" + enabled);
-            refreshEvents();
+        toggle.setOnCheckedChangeListener(new android.widget.CompoundButton.OnCheckedChangeListener() {
+            @Override public void onCheckedChanged(android.widget.CompoundButton button, boolean enabled) {
+                getSharedPreferences(PREFS, MODE_PRIVATE).edit().putBoolean(key, enabled).apply();
+                record("FEATURE_FLAG_CHANGED", key + "=" + enabled);
+                refreshEvents();
+            }
         });
         card.addView(toggle);
         TextView detail = new TextView(this);
