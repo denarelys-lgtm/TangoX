@@ -97,14 +97,6 @@
 
     iput-object p2, p0, Lcom/tango/stream/proto/social/v2/UserBalanceResponse;->userBalance:Lcom/tango/stream/proto/social/v2/UserBalance;
 
-    const-string v0, "TANGO_BALANCE_TRACE"
-
-    invoke-virtual {p0}, Lcom/tango/stream/proto/social/v2/UserBalanceResponse;->toString()Ljava/lang/String;
-
-    move-result-object v1
-
-    invoke-static {v0, v1}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
-
     return-void
 .end method
 
