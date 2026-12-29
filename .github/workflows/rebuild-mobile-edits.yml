@@ -155,7 +155,7 @@ jobs:
           BUILD_TOOLS="$ANDROID_HOME/build-tools/35.0.0"
           ANDROID_JAR="$ANDROID_HOME/platforms/android-35/android.jar"
           test -f "$ANDROID_JAR"
-          mkdir -p controlcenter-classes output
+          mkdir -p controlcenter-classes output output/control-center-dex
           mapfile -t SOURCES < <(find controlcenter/src -name '*.java' -type f | sort)
           test "${#SOURCES[@]}" -gt 0
           if ! javac -source 8 -target 8 -classpath "$ANDROID_JAR" -d controlcenter-classes "${SOURCES[@]}" > output/javac.log 2>&1; then
