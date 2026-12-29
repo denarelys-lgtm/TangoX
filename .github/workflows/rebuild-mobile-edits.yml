@@ -100,11 +100,11 @@ jobs:
           if shortcut not in source:
               if placed not in source:
                   raise SystemExit("Could not find stable application metadata anchor.")
-              source = source.replace(placed, placed + "\\n" + shortcut, 1)
+              source = source.replace(placed, placed + "\n" + shortcut, 1)
           if 'android:name="com.tangox.control.ControlCenterActivity"' not in source:
               if launcher not in source:
                   raise SystemExit("Could not find Tango launcher Activity anchor.")
-              source = source.replace(launcher, control + "\\n" + launcher, 1)
+              source = source.replace(launcher, control + "\n" + launcher, 1)
           ET.fromstring(source)
           manifest.write_text(source, encoding="utf-8")
           print("Registered ControlCenterActivity and launcher shortcut metadata.")
