@@ -158,9 +158,15 @@ jobs:
           mkdir -p controlcenter-classes output
           mapfile -t SOURCES < <(find controlcenter/src -name '*.java' -type f | sort)
           test "${#SOURCES[@]}" -gt 0
-          javac -source 8 -target 8 -bootclasspath "$ANDROID_JAR" -d controlcenter-classes "${SOURCES[@]}"
+          if ! javac -source 8 -target 8 -bootclasspath "$ANDROID_JAR" -d controlcenter-classes "${SOURCES[@]}" > output/javac.log 2>&1; then
+            cat output/javac.log
+            exit 1
+          fi
           jar cf output/control-center-classes.jar -C controlcenter-classes .
-          "$BUILD_TOOLS/d8" --min-api 26 --lib "$ANDROID_JAR" --output output/control-center-dex output/control-center-classes.jar
+          if ! "$BUILD_TOOLS/d8" --min-api 26 --lib "$ANDROID_JAR" --output output/control-center-dex output/control-center-classes.jar > output/d8.log 2>&1; then
+            cat output/d8.log
+            exit 1
+          fi
           test -s output/control-center-dex/classes.dex
 
       - name: Rebuild, verify identity, align and debug-sign APK
