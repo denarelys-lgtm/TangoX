@@ -1,0 +1,111 @@
+name: Rebuild original APK
+
+on:
+  workflow_dispatch:
+    inputs:
+      apk_url:
+        description: "HTTPS direct-download URL of the original tango.apk (upload it as a GitHub Release asset first)"
+        required: true
+        type: string
+      apk_sha256:
+        description: "Expected SHA-256 of tango.apk (recommended; leave blank only if unavailable)"
+        required: false
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - name: Checkout project
+        uses: actions/checkout@v4
+
+      - name: Set up Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: Set up Android SDK tools
+        uses: android-actions/setup-android@v3
+
+      - name: Install Android build tools
+        run: sdkmanager "build-tools;35.0.0"
+
+      - name: Download original APK
+        env:
+          APK_URL: ${{ inputs.apk_url }}
+          EXPECTED_SHA256: ${{ inputs.apk_sha256 }}
+        run: |
+          set -euo pipefail
+          case "$APK_URL" in
+            https://*) ;;
+            *) echo "Only HTTPS APK URLs are accepted." >&2; exit 1 ;;
+          esac
+          mkdir -p original-input decoded output
+          curl --fail --location --retry 3 --retry-delay 2 "$APK_URL" -o original-input/tango.apk
+          test -s original-input/tango.apk
+          if [ -n "$EXPECTED_SHA256" ]; then
+            echo "$EXPECTED_SHA256  original-input/tango.apk" | sha256sum --check -
+          fi
+          sha256sum original-input/tango.apk | tee output/input-sha256.txt
+          unzip -t original-input/tango.apk >/dev/null
+
+      - name: Install Apktool
+        run: |
+          set -euo pipefail
+          curl --fail --location --retry 3 \
+            https://github.com/iBotPeaches/Apktool/releases/download/v2.11.1/apktool_2.11.1.jar \
+            -o /usr/local/bin/apktool.jar
+          printf '#!/usr/bin/env bash\nexec java -jar /usr/local/bin/apktool.jar "$@"\n' > /usr/local/bin/apktool
+          chmod +x /usr/local/bin/apktool
+          apktool --version
+
+      - name: Decode original APK (resources, manifest and smali)
+        run: apktool d --force --output decoded original-input/tango.apk
+
+      - name: Rebuild APK from decoded project
+        run: apktool b decoded --output output/tango-unsigned.apk
+
+      - name: Align and sign rebuilt APK
+        env:
+          BUILD_TOOLS: ${{ env.ANDROID_HOME }}/build-tools/35.0.0
+        run: |
+          set -euo pipefail
+          keytool -genkeypair -v \
+            -keystore output/debug.keystore \
+            -storepass android -keypass android \
+            -alias androiddebugkey \
+            -dname "CN=Android Debug,O=Android,C=US" \
+            -keyalg RSA -keysize 2048 -validity 10000
+          "$BUILD_TOOLS/zipalign" -f -p 4 output/tango-unsigned.apk output/tango-aligned.apk
+          "$BUILD_TOOLS/apksigner" sign \
+            --ks output/debug.keystore \
+            --ks-pass pass:android \
+            --key-pass pass:android \
+            --out output/tango-rebuilt-debug.apk \
+            output/tango-aligned.apk
+          "$BUILD_TOOLS/apksigner" verify --verbose output/tango-rebuilt-debug.apk
+          "$BUILD_TOOLS/aapt" dump badging output/tango-rebuilt-debug.apk | head -n 3
+
+      - name: Upload rebuilt APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: Tango-original-rebuilt-debug
+          path: output/tango-rebuilt-debug.apk
+          if-no-files-found: error
+          retention-days: 14
+
+      - name: Upload decoded editable project and build logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: Tango-original-decoded-project
+          path: |
+            decoded/
+            output/input-sha256.txt
+          if-no-files-found: warn
+          retention-days: 14
