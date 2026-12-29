@@ -100,9 +100,9 @@ jobs:
           ET.fromstring(source)
           if re.search(r'<attr\s+[^>]*name=["\\']is_done_button_visible["\\']', source):
               raise SystemExit(0)
-          if not re.search(r"</resources>\\s*$", source):
+          if not re.search(r"</resources>\s*$", source):
               raise SystemExit("Could not safely locate attrs.xml closing tag.")
-          source = re.sub(r"</resources>\\s*$", '    <attr name="is_done_button_visible" format="boolean" />\\n</resources>\\n', source)
+          source = re.sub(r"</resources>\s*$", '    <attr name="is_done_button_visible" format="boolean" />\n</resources>\n', source)
           ET.fromstring(source)
           attrs.write_text(source, encoding="utf-8")
           PY
@@ -113,7 +113,7 @@ jobs:
           BUILD_TOOLS="$ANDROID_HOME/build-tools/35.0.0"
           ./apktool b decoded --output output/tango-unsigned.apk
           BADGING="$("$BUILD_TOOLS/aapt" dump badging output/tango-unsigned.apk)"
-          printf '%s\\n' "$BADGING" | grep -F "package: name='com.sgiggle.production' versionCode='1752058655' versionName='9.85.11'"
+          printf '%s\n' "$BADGING" | grep -F "package: name='com.sgiggle.production' versionCode='1752058655' versionName='9.85.11'"
           keytool -genkeypair -v -keystore output/debug.keystore -storepass android -keypass android -alias androiddebugkey -dname "CN=Android Debug,O=Android,C=US" -keyalg RSA -keysize 2048 -validity 10000
           "$BUILD_TOOLS/zipalign" -f -p 4 output/tango-unsigned.apk output/tango-aligned.apk
           "$BUILD_TOOLS/apksigner" sign --ks output/debug.keystore --ks-pass pass:android --key-pass pass:android --out output/tango-edited-debug.apk output/tango-aligned.apk
