@@ -68,14 +68,14 @@ jobs:
           chmod +x /usr/local/bin/apktool
           apktool --version
 
-      - name: Decode original APK (resources, manifest and smali)
-        run: apktool d --force --output decoded original-input/tango.apk
-
       - name: Verify original APK identity
         run: |
           set -euo pipefail
           BADGING="$("$ANDROID_HOME/build-tools/35.0.0/aapt" dump badging original-input/tango.apk)"
           printf '%s\n' "$BADGING" | grep -F "package: name='com.sgiggle.production' versionCode='1752058655' versionName='9.85.11'"
+
+      - name: Decode original APK (resources, manifest and smali)
+        run: apktool d --force --output decoded original-input/tango.apk
 
       - name: Restore missing Banuba video-editing XML attribute
         run: |
