@@ -464,7 +464,7 @@
 
     const-string v0, "TANGO_FORENSICS/PROFILE_ENTRY"
 
-    invoke-virtual {p0}, Ljava/lang/Object;->toString()Ljava/lang/String;
+    invoke-virtual/range {p0 .. p0}, Ljava/lang/Object;->toString()Ljava/lang/String;
 
     move-result-object v1
 
