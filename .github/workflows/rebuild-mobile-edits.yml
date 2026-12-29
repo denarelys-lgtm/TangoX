@@ -118,7 +118,8 @@ jobs:
           "$BUILD_TOOLS/zipalign" -f -p 4 output/tango-unsigned.apk output/tango-aligned.apk
           "$BUILD_TOOLS/apksigner" sign --ks output/debug.keystore --ks-pass pass:android --key-pass pass:android --out output/tango-edited-debug.apk output/tango-aligned.apk
           "$BUILD_TOOLS/apksigner" verify --verbose output/tango-edited-debug.apk
-          "$BUILD_TOOLS/aapt" dump badging output/tango-edited-debug.apk | head -n 3
+          FINAL_BADGING="$("$BUILD_TOOLS/aapt" dump badging output/tango-edited-debug.apk)"
+          printf '%s\n' "$FINAL_BADGING" | sed -n '1,3p'
           (cd decoded && zip -qr ../output/tango-decoded-editable.zip .)
 
       - name: Upload APK and editable project snapshot
