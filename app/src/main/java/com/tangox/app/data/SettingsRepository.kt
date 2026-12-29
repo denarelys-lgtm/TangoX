@@ -20,7 +20,7 @@ class SettingsRepository(context: Context) {
         dataSaverEnabled = getFlag("dataSaverEnabled", false)
     )
 
-    fun getFlag(key: String): Boolean = prefs.getBoolean(key, loadDefault(key))
+    fun getFlag(key: String, defaultValue: Boolean = loadDefault(key)): Boolean = prefs.getBoolean(key, defaultValue)
     fun setFlag(key: String, value: Boolean) { prefs.edit().putBoolean(key, value).apply() }
 
     private fun loadDefault(key: String): Boolean = when (key) {
