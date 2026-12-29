@@ -1,0 +1,151 @@
+name: Rebuild Tango APK with mobile edits
+
+on:
+  workflow_dispatch:
+    inputs:
+      apk_url:
+        description: "HTTPS direct-download URL of the original tango.apk GitHub Release asset"
+        required: true
+        type: string
+      apk_sha256:
+        description: "SHA-256 of the exact original APK (64 hexadecimal characters)"
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: tango-mobile-rebuild-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - name: Checkout repository and editable patches
+        uses: actions/checkout@v4
+
+      - name: Set up Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: Set up Android SDK
+        uses: android-actions/setup-android@v3
+        with:
+          packages: 'platform-tools'
+
+      - name: Install Android build tools
+        run: sdkmanager "build-tools;35.0.0"
+
+      - name: Download and verify original APK
+        env:
+          APK_URL: ${{ inputs.apk_url }}
+          EXPECTED_SHA256: ${{ inputs.apk_sha256 }}
+        run: |
+          set -euo pipefail
+          case "$APK_URL" in https://*) ;; *) echo "Only HTTPS URLs are accepted." >&2; exit 1 ;; esac
+          [[ "$EXPECTED_SHA256" =~ ^[A-Fa-f0-9]{64}$ ]] || { echo "Invalid SHA-256." >&2; exit 1; }
+          mkdir -p original-input decoded output
+          curl --fail --show-error --location --max-redirs 5 --proto '=https' --proto-redir '=https' --retry 3 "$APK_URL" -o original-input/tango.apk
+          test -s original-input/tango.apk
+          echo "$EXPECTED_SHA256  original-input/tango.apk" | sha256sum --check -
+          sha256sum original-input/tango.apk | tee output/input-sha256.txt
+          unzip -t original-input/tango.apk >/dev/null
+
+      - name: Verify APK identity
+        run: |
+          set -euo pipefail
+          BADGING="$("$ANDROID_HOME/build-tools/35.0.0/aapt" dump badging original-input/tango.apk)"
+          printf '%s\n' "$BADGING" | grep -F "package: name='com.sgiggle.production' versionCode='1752058655' versionName='9.85.11'"
+
+      - name: Install Apktool
+        run: |
+          set -euo pipefail
+          curl --fail --location --retry 3 https://github.com/iBotPeaches/Apktool/releases/download/v2.11.1/apktool_2.11.1.jar -o apktool.jar
+          printf '#!/usr/bin/env bash\nexec java -jar "$GITHUB_WORKSPACE/apktool.jar" "$@"\n' > apktool
+          chmod +x apktool
+          ./apktool --version
+
+      - name: Decode APK into editable Smali and resources
+        run: ./apktool d --force --output decoded original-input/tango.apk
+
+      - name: Apply repository patches
+        shell: bash
+        run: |
+          set -euo pipefail
+          shopt -s nullglob
+          patches=(patches/*.patch)
+          if (("${#patches[@]}" == 0)); then
+            echo "No .patch files found. Building the untouched decoded APK."
+          else
+            for file in "${patches[@]}"; do
+              echo "Applying $file"
+              patch --batch --forward --fuzz=0 -p1 -d decoded < "$file"
+            done
+          fi
+          printf '%s\n' "${patches[@]}" > output/applied-patches.txt
+
+      - name: Restore known Banuba XML attribute when needed
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          from pathlib import Path
+          import re
+          import xml.etree.ElementTree as ET
+          layout = Path("decoded/res/layout/fragment_video_editing.xml")
+          attrs = Path("decoded/res/values/attrs.xml")
+          if not layout.is_file() or not attrs.is_file():
+              print("Banuba resource pair not present; skipping compatibility repair.")
+              raise SystemExit(0)
+          if "is_done_button_visible" not in layout.read_text(encoding="utf-8"):
+              raise SystemExit(0)
+          source = attrs.read_text(encoding="utf-8")
+          ET.fromstring(source)
+          if re.search(r'<attr\s+[^>]*name=["\']is_done_button_visible["\']', source):
+              raise SystemExit(0)
+          if not re.search(r"</resources>\s*$", source):
+              raise SystemExit("Could not safely locate attrs.xml closing tag.")
+          source = re.sub(r"</resources>\s*$", '    <attr name="is_done_button_visible" format="boolean" />\n</resources>\n', source)
+          ET.fromstring(source)
+          attrs.write_text(source, encoding="utf-8")
+          PY
+
+      - name: Rebuild, align and debug-sign APK
+        run: |
+          set -euo pipefail
+          BUILD_TOOLS="$ANDROID_HOME/build-tools/35.0.0"
+          ./apktool b decoded --output output/tango-unsigned.apk
+          keytool -genkeypair -v -keystore output/debug.keystore -storepass android -keypass android -alias androiddebugkey -dname "CN=Android Debug,O=Android,C=US" -keyalg RSA -keysize 2048 -validity 10000
+          "$BUILD_TOOLS/zipalign" -f -p 4 output/tango-unsigned.apk output/tango-aligned.apk
+          "$BUILD_TOOLS/apksigner" sign --ks output/debug.keystore --ks-pass pass:android --key-pass pass:android --out output/tango-edited-debug.apk output/tango-aligned.apk
+          "$BUILD_TOOLS/apksigner" verify --verbose output/tango-edited-debug.apk
+          "$BUILD_TOOLS/aapt" dump badging output/tango-edited-debug.apk | head -n 3
+          (cd decoded && zip -qr ../output/tango-decoded-editable.zip .)
+
+      - name: Upload APK and editable decoded project
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: Tango-mobile-edit-build
+          path: |
+            output/tango-edited-debug.apk
+            output/tango-decoded-editable.zip
+            output/input-sha256.txt
+            output/applied-patches.txt
+          if-no-files-found: error
+          retention-days: 30
+
+      - name: Upload decoded project for diagnosis if build fails
+        if: failure() && hashFiles('decoded/AndroidManifest.xml') != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: Tango-mobile-build-diagnostics
+          path: |
+            decoded/
+            output/
+          if-no-files-found: warn
+          retention-days: 7
