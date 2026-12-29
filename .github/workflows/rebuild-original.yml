@@ -88,15 +88,15 @@ jobs:
 
           source = attrs.read_text(encoding="utf-8")
           ET.fromstring(source)
-          if re.search(r'<attr\\s+[^>]*name=["\\']is_done_button_visible["\\']', source):
+          if re.search(r'<attr\s+[^>]*name=["\']is_done_button_visible["\']', source):
               print("Banuba attribute declaration already exists.")
               raise SystemExit(0)
 
-          if not re.search(r"</resources>\\s*$", source):
+          if not re.search(r"</resources>\s*$", source):
               raise SystemExit("Could not safely locate the closing resources tag in attrs.xml.")
 
           source = re.sub(
-              r"</resources>\\s*$",
+              r"</resources>\s*$",
               '    <attr name="is_done_button_visible" format="boolean" />\\n</resources>\\n',
               source,
           )
