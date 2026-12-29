@@ -91,9 +91,13 @@
 
     iput-object p13, p0, Lnk10;->m:Ljava/lang/String;
 
-    iput-boolean p14, p0, Lnk10;->n:Z
+    move/from16 v0, p14
 
-    iput-boolean p15, p0, Lnk10;->o:Z
+    iput-boolean v0, p0, Lnk10;->n:Z
+
+    move/from16 v0, p15
+
+    iput-boolean v0, p0, Lnk10;->o:Z
 
     move-object/from16 p1, p16
 
