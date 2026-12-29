@@ -89,6 +89,20 @@ jobs:
           fi
           printf '%s\n' "${patches[@]}" > output/applied-patches.txt
 
+
+      - name: Overlay directly edited files
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ -d edits ]]; then
+            while IFS= read -r -d '' file; do
+              relative="${file#edits/}"
+              mkdir -p "decoded/$(dirname "$relative")"
+              cp -- "$file" "decoded/$relative"
+              echo "Overlaid $relative"
+            done < <(find edits -type f ! -name 'README.md' -print0 | sort -z)
+          fi
+
       - name: Restore known Banuba XML attribute when needed
         run: |
           set -euo pipefail

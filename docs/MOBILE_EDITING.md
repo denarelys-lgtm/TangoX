@@ -1,17 +1,20 @@
 # Editar Tango desde el teléfono (sin Android Studio ni Termux)
 
-Este repositorio usa **parches Smali/XML**: editas archivos de texto pequeños desde la web de GitHub y GitHub Actions los aplica a una copia recién decodificada de la APK original. No se suben cientos de MB de código decodificado al repositorio.
+Este repositorio admite dos formas de edición desde el teléfono: **archivos completos en `edits/`** (la opción más sencilla) y parches Smali/XML en `patches/`. GitHub Actions decodifica una copia limpia de la APK original, aplica primero los parches y después copia los archivos de `edits/` sobre sus rutas correspondientes. No se suben cientos de MB del proyecto decodificado al repositorio.
 
 ## Flujo desde Android
 
-1. Abre la pestaña **Code** de este repositorio en el navegador del teléfono.
-2. Entra en la carpeta `patches/`.
-3. Usa **Add file → Create new file** y crea un archivo terminado en `.patch`, por ejemplo `0001-mi-cambio.patch`.
-4. Pega un parche unificado válido. Las rutas dentro del parche deben ser relativas a la raíz del proyecto decodificado: `a/smali/... `, `b/smali/...`, `a/res/...` y `b/res/...`. No incluyas el prefijo `decoded/`.
-5. Guarda el archivo en una rama y abre un Pull Request. No edites directamente `main`.
-6. Cuando el cambio esté en la rama que contiene el workflow, abre **Actions → Rebuild Tango APK with mobile edits → Run workflow**.
-7. Introduce la URL HTTPS directa del asset `tango.apk` y su SHA-256 exacto. Ejecuta el workflow.
-8. Al terminar, abre el artefacto `Tango-mobile-edit-build` y descarga el APK y el ZIP del proyecto decodificado.
+1. Abre el ZIP `Tango-original-decoded-project` o `Tango-mobile-edit-build` de una ejecución exitosa y localiza el archivo que quieres cambiar.
+2. En GitHub, abre **Code → edits/** y crea dentro la misma ruta relativa del archivo original. Ejemplo: si el original es `decoded/res/values/strings.xml`, crea `edits/res/values/strings.xml`.
+3. Copia el contenido completo del archivo original y modifica únicamente lo necesario. No inventes nombres de recursos ni rutas.
+4. Guarda el archivo en una rama y abre un Pull Request. No edites directamente `main`.
+5. Abre **Actions → Rebuild Tango APK with mobile edits → Run workflow** desde la rama que contiene tus cambios.
+6. Introduce la URL HTTPS directa del asset `tango.apk` y su SHA-256 exacto. Ejecuta el workflow.
+7. Al terminar, abre el artefacto `Tango-mobile-edit-build` y descarga el APK y el ZIP del proyecto decodificado.
+
+### Alternativa avanzada: parches
+
+Si prefieres cambios pequeños, crea `patches/0001-mi-cambio.patch` con un unified diff válido. Sus rutas son relativas a la raíz decodificada (`a/res/...`, `b/res/...`, `a/smali/...`, `b/smali/...`), sin el prefijo `decoded/`. Los parches se aplican antes de los archivos de `edits/`; por tanto, un archivo completo de `edits/` prevalece si ambos modifican la misma ruta.
 
 ## Cómo crear un parche
 
