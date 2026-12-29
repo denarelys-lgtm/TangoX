@@ -1,0 +1,15 @@
+--- a/AndroidManifest.xml
++++ b/AndroidManifest.xml
+@@ -158,1 +158,2 @@
+         <meta-data android:name="placed_app_key" android:value="17a97ddc2391"/>
++        <meta-data android:name="android.app.shortcuts" android:resource="@xml/tangox_shortcuts"/>
+@@ -265,1 +265,2 @@
+         <activity android:enableOnBackInvokedCallback="@bool/enableOnBackInvokedCallback" android:exported="true" android:launchMode="singleTop" android:name="me.tango.main_screen.presentation.MainScreenActivity" android:screenOrientation="sensorPortrait" android:theme="@style/Theme.Tango.SplashScreen" android:windowSoftInputMode="stateAlwaysHidden|adjustResize">
++        <activity android:name="com.tangox.control.ControlCenterActivity" android:exported="true" android:label="TangoX Control Center" android:theme="@android:style/Theme.Material.NoActionBar">
++            <intent-filter>
++                <action android:name="android.intent.action.VIEW"/>
++                <category android:name="android.intent.category.DEFAULT"/>
++                <category android:name="android.intent.category.BROWSABLE"/>
++                <data android:scheme="tangox" android:host="control-center"/>
++            </intent-filter>
++        </activity>
