@@ -181,11 +181,35 @@
 .end method
 
 .method public final d()Ljava/lang/Integer;
-    .locals 0
+    .locals 3
 
-    iget-object p0, p0, Lcom/tango/profilerator/proto/v3/Live;->totalPoints:Ljava/lang/Integer;
+    iget-object v0, p0, Lcom/tango/profilerator/proto/v3/Live;->totalPoints:Ljava/lang/Integer;
 
-    return-object p0
+    const-string v1, "TANGO_FORENSICS/LIVE_TOTAL_POINTS_GETTER"
+
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string p0, "value="
+
+    invoke-virtual {v2, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object p0
+
+    invoke-virtual {p0, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    const/4 v2, 0x0
+
+    invoke-static {v1, p0, v2}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
+
+    return-object v0
 .end method
 
 .method public final e()Ljava/lang/Long;
