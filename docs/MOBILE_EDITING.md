@@ -1,42 +1,46 @@
-# Editar Tango desde el teléfono (sin Android Studio ni Termux)
+# Editar y reconstruir Tango desde el teléfono
 
-Este repositorio admite dos formas de edición desde el teléfono: **archivos completos en `edits/`** (la opción más sencilla) y parches Smali/XML en `patches/`. GitHub Actions decodifica una copia limpia de la APK original, aplica primero los parches y después copia los archivos de `edits/` sobre sus rutas correspondientes. No se suben cientos de MB del proyecto decodificado al repositorio.
+No necesitas Android Studio ni Termux. El repositorio tiene dos etapas: una importación inicial del proyecto decodificado y, después, compilaciones directas desde el código guardado en GitHub.
 
-## Flujo desde Android
+## 1. Importar el proyecto completo una sola vez
 
-1. Abre el ZIP `Tango-original-decoded-project` o `Tango-mobile-edit-build` de una ejecución exitosa y localiza el archivo que quieres cambiar.
-2. En GitHub, abre **Code → edits/** y crea dentro la misma ruta relativa del archivo original. Ejemplo: si el original es `decoded/res/values/strings.xml`, crea `edits/res/values/strings.xml`.
-3. Copia el contenido completo del archivo original y modifica únicamente lo necesario. No inventes nombres de recursos ni rutas.
-4. Guarda el archivo en una rama y abre un Pull Request. No edites directamente `main`.
-5. Abre **Actions → Rebuild Tango APK with mobile edits → Run workflow** desde la rama que contiene tus cambios.
-6. Introduce la URL HTTPS directa del asset `tango.apk` y su SHA-256 exacto. Ejecuta el workflow.
-7. Al terminar, abre el artefacto `Tango-mobile-edit-build` y descarga el APK y el ZIP del proyecto decodificado.
+La ejecución exitosa `52526951421` contiene el artefacto `Tango-mobile-edit-build`, que incluye `tango-decoded-editable.zip`.
 
-### Alternativa avanzada: parches
+1. Abre el repositorio en GitHub.
+2. Entra en **Actions**.
+3. Selecciona **Import decoded Tango source into repository**.
+4. Selecciona la rama **main**.
+5. Deja el valor predeterminado del campo `source_run_id`: `52526951421`.
+6. Pulsa **Run workflow**.
 
-Si prefieres cambios pequeños, crea `patches/0001-mi-cambio.patch` con un unified diff válido. Sus rutas son relativas a la raíz decodificada (`a/res/...`, `b/res/...`, `a/smali/...`, `b/smali/...`), sin el prefijo `decoded/`. Los parches se aplican antes de los archivos de `edits/`; por tanto, un archivo completo de `edits/` prevalece si ambos modifican la misma ruta.
+El workflow recupera el ZIP ya generado, extrae los archivos fuente en `tango/`, valida el manifiesto, package y versión, excluye `build/` porque Apktool lo vuelve a generar, y hace un commit de los archivos al repositorio. Esta operación no descompila otra vez la APK original.
 
-## Cómo crear un parche
+**Importante:** el artefacto de origen tiene retención limitada. Ejecuta la importación antes de su vencimiento.
 
-Un parche es un archivo de texto con formato diff. Ejemplo ilustrativo:
+## 2. Compilar a partir del proyecto permanente
 
-```diff
---- a/res/values/strings.xml
-+++ b/res/values/strings.xml
-@@
--    <string name="example">Texto anterior</string>
-+    <string name="example">Texto nuevo</string>
-```
+Después de que la importación termine correctamente:
 
-Ese ejemplo solo funcionará si el archivo y el texto coinciden exactamente con la versión decodificada. No inventes nombres de recursos: primero descarga el artefacto `Tango-original-decoded-project` de una ejecución anterior, abre el ZIP y localiza el archivo real. Para generar un parche fiable, conserva el contexto original y cambia únicamente las líneas necesarias.
+1. Abre **Actions**.
+2. Selecciona **Build Tango APK from committed source**.
+3. Selecciona **main** y pulsa **Run workflow**.
 
-## Límites importantes
+Este workflow usa `tango/` directamente. Ya no necesita la URL ni el SHA-256 de la APK original, y no ejecuta el paso de descompilación. Reconstruye, valida la identidad del paquete y genera un APK firmado con clave debug.
 
-- El proyecto editable que se reconstruye es **Smali + recursos + AndroidManifest.xml**, no el código Kotlin/Java original.
-- Los parches se aplican sobre la APK original exacta de cada ejecución. Si cambia la APK base, un parche puede dejar de coincidir y el workflow fallará en vez de aplicarlo parcialmente.
-- La compilación genera una APK firmada con una clave de depuración nueva. No es una actualización instalable encima de la APK oficial con firma original.
-- Funciones que dependen de servidores, cuentas, claves privadas o servicios externos no se recuperan al decodificar.
-- No subas claves, tokens, contraseñas ni APKs o código de terceros que no tengas derecho a modificar o redistribuir.
-- Los artefactos se conservan 30 días (diagnósticos de fallo: 7 días).
+## 3. Editar archivos desde GitHub móvil
 
-Consulta también [REBUILD_ORIGINAL.md](../REBUILD_ORIGINAL.md) para la procedencia y validación de la APK base.
+- El proyecto base vive en `tango/`.
+- Para sustituir un archivo completo, crea en `edits/` la misma ruta relativa. Ejemplo: para modificar `tango/res/values/strings.xml`, crea `edits/res/values/strings.xml`.
+- Copia el contenido completo del archivo original y cambia únicamente lo necesario.
+- Para cambios pequeños, crea un parche unified diff en `patches/0001-mi-cambio.patch`.
+- Ejecuta **Build Tango APK from committed source** después de guardar los cambios.
+
+Los parches se aplican primero y los archivos completos de `edits/` después; por tanto, el overlay gana si ambos afectan la misma ruta.
+
+## Límites técnicos
+
+- Smali es código Dalvik desensamblado, no el código Kotlin/Java original.
+- Los servicios backend, credenciales, claves privadas y sistemas externos no se recuperan al decodificar.
+- La APK reconstruida usa una firma debug nueva y no puede instalarse como actualización sobre la APK oficial.
+- No cambies el package `com.sgiggle.production`, el nombre, icono, marca ni identidad de Tango salvo que se solicite expresamente.
+- Modifica o redistribuye APK/código de terceros únicamente si tienes autorización.
