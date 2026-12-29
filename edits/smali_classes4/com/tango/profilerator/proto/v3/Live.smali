@@ -130,12 +130,6 @@
     iput-object p5, p0, Lcom/tango/profilerator/proto/v3/Live;->vipConfigId:Ljava/lang/Long;
 
     # TANGO_FORENSICS: focused log of the profile's Live counters
-    const-string v0, "TANGO_FORENSICS/LIVE_TOTAL_POINTS"
-    invoke-virtual/range {p0 .. p0}, Lcom/tango/profilerator/proto/v3/Live;->toString()Ljava/lang/String;
-    move-result-object v0
-    const-string v0, "TANGO_FORENSICS/LIVE_TOTAL_POINTS"
-    invoke-virtual/range {p0 .. p0}, Ljava/lang/Object;->toString()Ljava/lang/String;
-    move-result-object v0
     const-string v0, "TANGO_FORENSICS"
     invoke-virtual/range {p0 .. p0}, Lcom/tango/profilerator/proto/v3/Live;->toString()Ljava/lang/String;
     move-result-object v1
