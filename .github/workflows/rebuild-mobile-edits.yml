@@ -173,7 +173,10 @@ jobs:
         run: |
           set -euo pipefail
           BUILD_TOOLS="$ANDROID_HOME/build-tools/35.0.0"
-          ./apktool b decoded --output output/tango-unsigned.apk
+          if ! ./apktool b decoded --output output/tango-unsigned.apk > output/apktool-build.log 2>&1; then
+            cat output/apktool-build.log
+            exit 1
+          fi
           # Inject the embedded Activity as the next multidex file; keep DEX uncompressed.
           if unzip -l output/tango-unsigned.apk | grep -q 'classes9.dex'; then
             echo "classes9.dex already exists in base APK" >&2
@@ -204,12 +207,11 @@ jobs:
           retention-days: 30
 
       - name: Upload decoded project for diagnosis if build fails
-        if: failure() && hashFiles('decoded/AndroidManifest.xml') != ''
+        if: failure() && hashFiles('output/*.log') != ''
         uses: actions/upload-artifact@v4
         with:
           name: Tango-mobile-build-diagnostics
           path: |
-            decoded/
-            output/
+            output/*.log
           if-no-files-found: warn
           retention-days: 7
