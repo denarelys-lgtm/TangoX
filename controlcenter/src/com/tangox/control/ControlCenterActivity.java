@@ -52,17 +52,19 @@ public final class ControlCenterActivity extends Activity {
         text("TangoX", 30, 0xFFF4EEFF, true);
         text("EMBEDDED CONTROL CENTER", 11, 0xFFB9A7D9, true);
         text("Panel experimental integrado en Tango. Los interruptores guardan preferencias locales; cada módulo requiere instrumentación específica para modificar funciones internas.", 13, 0xFFCBC4D8, false);
-        section("CONTROL DE MÓDULOS");
-        feature("PROFILE FORENSICS", "Registro y análisis local de perfiles", "profileForensics", true);
-        feature("NETWORK TRACE", "Preparado para instrumentación de red", "networkTrace", false);
-        feature("LIVE DIAGNOSTICS", "Marcadores y diagnóstico multimedia", "liveDiagnostics", false);
-        feature("PERFORMANCE HUD", "Métricas locales de memoria y ejecución", "performanceHud", true);
-        feature("UI INSPECTOR", "Inspección experimental de interfaz", "uiInspector", false);
-        feature("EVENT RECORDER", "Registro local de eventos", "eventRecorder", true);
-        feature("CRASH OBSERVATORY", "Registro manual de incidencias", "crashObservatory", true);
-        feature("DEEP LINK LAB", "Pruebas de enlaces profundos", "deepLinkLab", false);
-        feature("THEME ENGINE", "Preferencia de tema experimental", "themeEngine", true);
-        feature("DATA SAVER", "Preferencia experimental de ahorro", "dataSaverEnabled", false);
+        section("MÓDULOS DISPONIBLES");
+        feature("PERFORMANCE SNAPSHOT", "Captura memoria y métricas del proceso Tango al pulsar.", "performanceSnapshot", false, true);
+        feature("EVENT RECORDER", "Registra marcadores locales y cambios de estado en el diario.", "eventRecorder", true, true);
+        feature("CRASH OBSERVATORY", "Permite registrar manualmente una incidencia y copiar el informe.", "crashObservatory", false, true);
+        section("MÓDULOS PENDIENTES DE INSTRUMENTACIÓN");
+        feature("PROFILE FORENSICS", "No conectado al modelo/perfil de Tango: no se activa falsamente.", "profileForensics", false, false);
+        feature("NETWORK TRACE", "Requiere instrumentar el cliente de red de Tango.", "networkTrace", false, false);
+        feature("LIVE DIAGNOSTICS", "Requiere conectar los eventos del reproductor/transmisión.", "liveDiagnostics", false, false);
+        feature("PERFORMANCE HUD", "Requiere un hook de ciclo de vida para mostrarse fuera de este panel.", "performanceHud", false, false);
+        feature("UI INSPECTOR", "Requiere integrar captura de la jerarquía de la pantalla principal.", "uiInspector", false, false);
+        feature("DEEP LINK LAB", "Pruebas manuales desde el enlace tangox://control-center.", "deepLinkLab", false, false);
+        feature("THEME ENGINE", "Requiere conectar el tema con las pantallas de Tango.", "themeEngine", false, false);
+        feature("DATA SAVER", "Requiere conectar la configuración al stack de red de Tango.", "dataSaverEnabled", false, false);
 
         section("ESTADO DEL DISPOSITIVO");
         diagnostics = text("", 13, 0xFFE2DCEE, false);
@@ -77,7 +79,7 @@ public final class ControlCenterActivity extends Activity {
         footer.setGravity(Gravity.CENTER);
     }
 
-    private void feature(String title, String description, final String key, boolean defaultValue) {
+    private void feature(String title, String description, final String key, boolean defaultValue, boolean implemented) {
         LinearLayout card = new LinearLayout(this);
         card.setOrientation(LinearLayout.VERTICAL);
         card.setPadding(dp(14), dp(8), dp(14), dp(8));
@@ -88,20 +90,26 @@ public final class ControlCenterActivity extends Activity {
         Switch toggle = new Switch(this);
         toggle.setText(title);
         toggle.setTextSize(14);
-        toggle.setTextColor(0xFFF4EEFF);
-        toggle.setChecked(getSharedPreferences(PREFS, MODE_PRIVATE).getBoolean(key, defaultValue));
-        toggle.setOnCheckedChangeListener(new android.widget.CompoundButton.OnCheckedChangeListener() {
-            @Override public void onCheckedChanged(android.widget.CompoundButton button, boolean enabled) {
-                getSharedPreferences(PREFS, MODE_PRIVATE).edit().putBoolean(key, enabled).apply();
-                record("FEATURE_FLAG_CHANGED", key + "=" + enabled);
-                refreshEvents();
-            }
-        });
+        toggle.setTextColor(implemented ? 0xFFF4EEFF : 0xFF91889F);
+        toggle.setEnabled(implemented);
+        toggle.setChecked(implemented && getSharedPreferences(PREFS, MODE_PRIVATE).getBoolean(key, defaultValue));
+        if (implemented) {
+            toggle.setOnCheckedChangeListener(new android.widget.CompoundButton.OnCheckedChangeListener() {
+                @Override public void onCheckedChanged(android.widget.CompoundButton button, boolean enabled) {
+                    getSharedPreferences(PREFS, MODE_PRIVATE).edit().putBoolean(key, enabled).apply();
+                    record("FEATURE_STATE_CHANGED", key + "=" + enabled);
+                    if ("performanceSnapshot".equals(key) && enabled) refreshDiagnostics();
+                    if ("eventRecorder".equals(key)) record("EVENT_RECORDER", enabled ? "Recorder enabled" : "Recorder disabled");
+                    if ("crashObservatory".equals(key) && enabled) record("CRASH_OBSERVATORY", "Manual incident recorder enabled");
+                    refreshEvents();
+                }
+            });
+        }
         card.addView(toggle);
         TextView detail = new TextView(this);
-        detail.setText(description);
+        detail.setText((implemented ? "DISPONIBLE · " : "NO CONECTADO · ") + description);
         detail.setTextSize(12);
-        detail.setTextColor(0xFFBDB4CA);
+        detail.setTextColor(implemented ? 0xFFBDB4CA : 0xFFFFC080);
         card.addView(detail);
     }
 
